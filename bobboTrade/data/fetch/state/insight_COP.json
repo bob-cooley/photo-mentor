@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-11-28T09:45:24.459398+00:00",
-  "text": "ConocoPhillips rose 1.3% today, bouncing back after a two-week decline that had pulled the stock down 2.3%. The rebound appears tied to firming oil prices\u2014US crude climbed to $82.24 per barrel and global crude to $91.80\u2014which supports stronger earnings potential for the company's exploration and production business. The stock has been volatile over the past week, swinging between $132 and $137, but today's move aligns with the broader oil price recovery.\n\nThe bounce also follows news that could ease some pressure on energy companies: the failed climate talks at COP31 (which collapsed when governments rejected a fossil fuel reduction deal) may have relieved near-term policy concerns, and the UAE's optimistic growth forecast signals continued demand from a key Middle East market. However, the longer-term headwinds remain\u2014including Saudi Arabia's shift to more disciplined spending\u2014which is why the stock is still down on the two-week view despite today's gain.",
+  "fetchedAt": "2026-11-28T17:56:11.712800+00:00",
+  "text": "ConocoPhillips rose 1.3% today as oil prices stabilized following geopolitical uncertainty in the Middle East. Yesterday's news about potential Iranian military action and U.S. denials created tension around global oil supply, reversing the month-long sell-off driven by expectations of surplus crude production. With U.S. oil trading at $82 and world oil at $92 per barrel, any threat to supply flows\u2014especially through the Strait of Hormuz\u2014supports prices and lifts the stock of a major international oil producer.\n\nThe bounce fits a broader pattern: after falling 2.3% over two weeks on optimism about supply recovery, the stock has recovered most losses as investors reassess geopolitical risks. The collapse of climate talks (which excluded fossil fuels commitments) also removes near-term regulatory pressure, though energy stocks remain volatile as markets weigh Middle East tensions against the structural shift toward oversupply.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 270,
-    "inputTokens": 224438,
-    "outputTokens": 55973,
-    "estimatedCostUsd": 0.504303,
-    "lastCallHour": "2026-11-28T09"
+    "callsThisMonth": 271,
+    "inputTokens": 225302,
+    "outputTokens": 56177,
+    "estimatedCostUsd": 0.506187,
+    "lastCallHour": "2026-11-28T17"
   }
 }
