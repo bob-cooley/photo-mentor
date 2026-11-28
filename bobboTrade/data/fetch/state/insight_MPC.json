@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-11-28T17:56:45.495106+00:00",
-  "text": "Marathon Petroleum bounced back today with a 3.9% gain after a sharp five-day decline that wiped out 6% of its value. The rebound likely reflects relief from escalating geopolitical risk \u2014 after days of falling oil prices as markets priced in a potential Middle East surplus, today's headlines about the Iran war potentially disrupting that outlook (and U.S. denials of Iranian strike claims) reduced the immediate threat of a crude glut. With U.S. refineries running at 97.5% capacity and domestic oil inventories elevated, any hint that global supply tightness might persist helps refiners' margins.\n\nThe bigger picture is that refiners like Marathon have been whipsawed by conflicting signals all month. Oil prices fell sharply in November on expectations of Middle Eastern exports flooding back to market, pressuring refining margins, but today's geopolitical uncertainty is tempering that bearish narrative \u2014 at least temporarily. The company remains down 12.9% over two weeks, so today's bounce is a modest recovery in an extended downtrend driven by oversupply worries.",
+  "fetchedAt": "2026-11-28T23:19:59.787507+00:00",
+  "text": "MPC rebounded 3.9% today after losing 12.85% over the past two weeks, likely driven by renewed geopolitical risk in the Middle East. News that Iran may have attacked a U.S. aircraft carrier and tensions around the Strait of Hormuz are pulling oil prices higher again\u2014Brent crude jumped to $91.80 a barrel\u2014which supports refinery margins and crude demand. With U.S. refineries already running at 97.5% capacity, tighter global oil supplies from regional conflict could mean stronger economics for Marathon's operations.\n\nThe recovery comes after weeks of selling pressure tied to expectations of a Middle East supply surplus, which had driven crude prices down in November. That risk now looks less certain if geopolitical tensions escalate, though it's worth noting that high storage levels across gasoline, diesel, and crude still suggest ample supply in the system\u2014meaning the refinery margin recovery may be modest and subject to reversal if conflict stabilizes.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 273,
-    "inputTokens": 243125,
-    "outputTokens": 59643,
-    "estimatedCostUsd": 0.54134,
-    "lastCallHour": "2026-11-28T17"
+    "callsThisMonth": 274,
+    "inputTokens": 244055,
+    "outputTokens": 59856,
+    "estimatedCostUsd": 0.543335,
+    "lastCallHour": "2026-11-28T23"
   }
 }
