@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-11-16T04:01:49.803216+00:00",
-  "text": "Marathon Petroleum stock has inched up 0.44% today to close at $414.65, extending a strong three-day rally after recovering from a two-week slide. The move appears tied to structural strength in refining margins: US crude is trading at $89.62 per barrel while refineries are running at 95.2% capacity, and critically, heating oil prices have spiked 59% compared to last winter\u2014a direct driver of demand and margins for refineries that produce these products heading into the cold season.\n\nThe broader backdrop has shifted meaningfully since early November. Russia's crude production recovery (which IEA data shows reached 8.73 million barrels daily in October) has pushed global oil markets from undersupply into surplus, which typically pressures crude prices downward\u2014yet heating oil demand remains robust enough to support refinery profitability during winter months. This combination of abundant crude feedstock and seasonal heating demand is the kind of environment where refiners tend to thrive.",
+  "fetchedAt": "2026-11-29T05:04:04.998522+00:00",
+  "text": "Marathon Petroleum bounced back today with a 3.9% gain after losing over 12% in the prior week, likely driven by geopolitical risk creeping back into oil markets. News of potential Iran conflict escalation\u2014including claims of strikes on U.S. military assets in the region\u2014has reversed the November oil selloff that crushed refiner stocks as traders suddenly feared supply disruptions rather than the surplus they'd been pricing in just days earlier.\n\nThe timing matters: U.S. crude fell to $82 per barrel, but global Brent crude sits at $91.80, a spread that reflects Middle East tension premiums. With American refineries humming at 97.5% utilization and product inventories high, any disruption to oil flows from the conflict zone would tighten margins and boost refining economics\u2014exactly what Marathon needs after the week's sharp decline.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 23,
-    "inputTokens": 20348,
-    "outputTokens": 4972,
-    "estimatedCostUsd": 0.045208,
-    "lastCallHour": "2026-11-16T04"
+    "callsThisMonth": 24,
+    "inputTokens": 21278,
+    "outputTokens": 5164,
+    "estimatedCostUsd": 0.047098,
+    "lastCallHour": "2026-11-29T05"
   }
 }

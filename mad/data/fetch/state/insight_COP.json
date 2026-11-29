@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-11-16T04:01:39.916093+00:00",
-  "text": "ConocoPhillips rose 1.6% today to $142.28, continuing a four-day rally that's recovered most of last week's losses. The stock has climbed nearly $6 in five trading days as crude oil prices stabilized around $89\u2013$92 per barrel; energy stocks often track oil prices closely since higher crude supports earnings from production and refining. The rally appears tied to modest oil price stability after the recent weakness, rather than a specific company announcement.\n\nThe broader context matters here: heating oil prices are up 59% year-over-year, which typically signals strong demand from refiners and support for crude prices heading into winter. However, the IEA also reported that Russian crude production is recovering and global oil supply has moved back into surplus, which could put downward pressure on prices longer term\u2014a headwind that may explain why the stock is still down 7.6% over two weeks despite today's gain.",
+  "fetchedAt": "2026-11-29T05:03:54.909312+00:00",
+  "text": "ConocoPhillips gained 1.3% today as oil markets steadied after days of geopolitical uncertainty. The move comes as investors digest conflicting signals: oil prices remain under pressure (US crude at $82/barrel, down from earlier in November) due to expected Middle East supply recovery, but rising tension between Iran and U.S. forces\u2014including disputed claims about strikes on a U.S. aircraft carrier\u2014has introduced new risk that could disrupt that supply recovery and support prices.\n\nThe stock has been volatile over the past week, down 2.3% over two weeks but bouncing back the last few days as these Iran-related headlines have sharpened the focus on geopolitical risk. For a major oil producer, any threat to global oil flows translates into upside potential for prices and earnings, which is likely offsetting investor concerns about the collapsed climate deal (COP31) that rejected binding fossil fuel commitments.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 23,
-    "inputTokens": 19011,
-    "outputTokens": 4545,
-    "estimatedCostUsd": 0.041736,
-    "lastCallHour": "2026-11-16T04"
+    "callsThisMonth": 24,
+    "inputTokens": 19875,
+    "outputTokens": 4747,
+    "estimatedCostUsd": 0.04361,
+    "lastCallHour": "2026-11-29T05"
   }
 }
