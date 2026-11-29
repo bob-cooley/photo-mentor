@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-11-29T20:01:34.344126+00:00",
-  "text": "Marathon Petroleum bounced back 3.9% today after a sharp five-day slide that wiped out 6% of its value. The turnaround comes as geopolitical risk in the Middle East flared up again\u2014Saudi-led coalition strikes on Houthi targets and ongoing Iranian rhetoric about attacking key shipping routes raise the specter of supply disruptions, which typically support oil refiner margins by keeping crude prices elevated and creating uncertainty around fuel supply. US oil is holding at $82/barrel while world oil sits at $91.80, and US refineries are running at 97.5% capacity, suggesting strong demand for refined products despite November's sell-off.\n\nThe stock's recovery also reflects relief that the brief November rally in oil prices\u2014driven by expectations of Middle East surplus supply\u2014has stalled. If Middle East tensions flare into actual supply cuts, refiners benefit from wider spreads between crude input costs and finished fuel output, and the market appears to have priced in some downside risk yesterday that it's now retracing.",
+  "fetchedAt": "2026-11-29T21:02:39.388356+00:00",
+  "text": "Marathon Petroleum bounced 3.9% today, recovering some of the sharp losses from earlier in the week. The bounce likely reflects easing concerns about an oil supply glut \u2014 news over the past two days has highlighted ongoing Middle East tensions (Saudi-led strikes on Houthi targets, U.S.-Iran naval disputes) that could disrupt exports and keep supplies tighter than investors feared just weeks ago. With refineries running at 97.5% capacity and storage levels moderate, a tighter supply picture supports margins for refiners like Marathon.\n\nThe recovery comes after the stock fell 12.85% over two weeks as oil prices sold off in November on expectations of a Middle East supply recovery. If geopolitical risk keeps that recovery from materializing as fully as the market had priced in, it removes one major headwind that has weighed on refiner valuations recently.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 283,
-    "inputTokens": 252481,
-    "outputTokens": 61870,
-    "estimatedCostUsd": 0.561831,
-    "lastCallHour": "2026-11-29T20"
+    "callsThisMonth": 284,
+    "inputTokens": 253418,
+    "outputTokens": 62059,
+    "estimatedCostUsd": 0.563713,
+    "lastCallHour": "2026-11-29T21"
   }
 }

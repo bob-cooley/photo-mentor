@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-11-29T20:01:07.978706+00:00",
-  "text": "ConocoPhillips rose 1.3% today as oil prices stabilized after several days of weakness. The stock had fallen sharply on November 23rd amid reports that Middle East oil exports were recovering and could create a supply surplus\u2014a bearish signal for energy companies. Today's bounce reflects a steadying of that narrative: ongoing Houthi attacks and U.S.-Iran tensions in the region are keeping traders cautious about how quickly those surpluses will actually materialize, supporting crude prices around $82 per barrel domestically.\n\nThe bigger picture is that oil markets are caught between two competing stories. November started with optimism about supply recovery post-conflict, which hurt energy stocks. But fresh reports of regional instability\u2014Saudi strikes on Houthi targets, U.S. naval presence in contested waters\u2014are reminding investors that Middle East supply remains fragile, limiting how low prices can fall.",
+  "fetchedAt": "2026-11-29T21:02:03.374778+00:00",
+  "text": "ConocoPhillips rose 1.3% today as oil prices stabilized and geopolitical tension in the Middle East kept supply concerns front-and-center. The stock has been volatile over the past two weeks (down 2.3% overall), but today's gain follows the sharp dip on November 23rd and comes as global oil holds around $91.80 per barrel while U.S. crude sits at $82.24\u2014a spread that reflects ongoing supply disruption risk from the Iran-backed Houthi attacks on shipping and Saudi-led coalition strikes in the region.\n\nThe broader context is a tug-of-war between bearish and bullish forces for oil refiners and producers. November saw oil prices sell off as markets priced in expectations of Middle East supply returning and creating a glut, but the latest military escalation and rhetoric have punctured that optimism, reminding investors that the conflict remains a wild card that could easily disrupt global exports. For a major producer like ConocoPhillips, that supply uncertainty\u2014even if it pushes prices modestly higher\u2014creates the kind of price stability that markets prefer over a clear collapse or surge.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 282,
-    "inputTokens": 234878,
-    "outputTokens": 58426,
-    "estimatedCostUsd": 0.527008,
-    "lastCallHour": "2026-11-29T20"
+    "callsThisMonth": 283,
+    "inputTokens": 235750,
+    "outputTokens": 58680,
+    "estimatedCostUsd": 0.52915,
+    "lastCallHour": "2026-11-29T21"
   }
 }
