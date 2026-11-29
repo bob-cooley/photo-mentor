@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-11-29T18:01:16.466813+00:00",
-  "text": "ConocoPhillips rose 1.3% today as oil prices stabilized after weeks of volatility tied to Middle East tensions. US crude held around $82 per barrel while Brent stayed above $91, supported by ongoing concerns that escalating Houthi attacks and broader Iran-related conflict could disrupt shipping through key chokepoints\u2014offsetting earlier expectations of a supply glut as Middle Eastern exports normalize. The stock had fallen 2.3% over the prior two weeks as investors briefly bet on surplus oil flooding the market, but today's move reflects a pullback from those optimistic assumptions.\n\nThe broader context here is a seesaw between two competing forces: relief that the global oil market isn't collapsing into oversupply, versus real risks that geopolitical flare-ups in the Persian Gulf remain disruptive to exports. Even minor upticks in crude prices tend to lift major oil producers like this one, since higher prices expand their margins and future cash flow.",
+  "fetchedAt": "2026-11-29T19:02:22.782519+00:00",
+  "text": "ConocoPhillips rose 1.3% today as oil prices stabilized following days of uncertainty about Middle East supply. US crude is trading at $82.24 per barrel, while Brent (global benchmark) sits at $91.8 \u2014 that $9.56 spread reflects persistent concerns about regional disruptions from Iran-backed Houthi attacks on shipping and ongoing military tensions, but the fact that prices held rather than spiked further suggests some relief that an immediate supply crisis hasn't materialized. The stock had fallen 2.3% over the previous two weeks as traders digested headlines about potential oil surpluses returning, so today's bounce reflects cautious optimism that geopolitical risk will keep the market tighter than a pure supply-surplus scenario would suggest.\n\nThe broader context: climate talks collapsed on November 26 without commitments to phase out fossil fuels, which removes one medium-term headwind for oil demand. Combined with Saudi Arabia's recent shift toward more disciplined capital spending rather than aggressive production expansion, the near-term picture for oil prices looks less dire to investors than it did a week ago \u2014 enough to push the stock up despite real tensions persisting in the Persian Gulf.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 280,
-    "inputTokens": 233132,
-    "outputTokens": 57969,
-    "estimatedCostUsd": 0.522977,
-    "lastCallHour": "2026-11-29T18"
+    "callsThisMonth": 281,
+    "inputTokens": 234005,
+    "outputTokens": 58230,
+    "estimatedCostUsd": 0.525155,
+    "lastCallHour": "2026-11-29T19"
   }
 }

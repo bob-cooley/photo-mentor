@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-11-29T18:02:00.916835+00:00",
-  "text": "Marathon Petroleum jumped 3.9% today after sinking nearly 13% over the past two weeks, riding a rebound in crude oil prices and broader refining sentiment. The bounce came as geopolitical tensions in the Middle East\u2014Saudi strikes on Houthi targets and ongoing threats to shipping chokepoints\u2014reignited concerns about potential supply disruptions, lifting crude from its recent lows. U.S. oil is trading at $82 per barrel today, still depressed from November's selloff, but the risk premium from Middle East conflict appears to have steadied the stock after its sharp decline.\n\nRefineries are running at 97.5% capacity with healthy inventory levels across gasoline and diesel, so the company has the operational setup to profit if crude prices hold or move higher. The earlier weakness reflected investor bets on a coming oil surplus as Middle East exports normalize, but escalating conflict rhetoric has tempered those expectations\u2014shifting the near-term narrative back toward tighter supply and better margins for refiners like MPC.",
+  "fetchedAt": "2026-11-29T19:03:19.425951+00:00",
+  "text": "Marathon Petroleum bounced back 3.9% today after a brutal five-day slide that erased 12.85% of its value. The rebound likely reflects a stabilization in oil prices and renewed geopolitical risk premium \u2014 Middle East tensions flared again with fresh Saudi strikes on Houthi targets and Iranian threats to regional shipping, which typically support crude values and refiner margins. US crude sits at $82/barrel while global oil is at $91.80, and with US refineries humming at 97.5% utilization, the company has capacity to profit if margins widen.\n\nThe stock's recent collapse through late November probably reflected investor concern that Middle East supply disruptions were ending, which would flood the market with surplus oil and squeeze refiner profits. Today's geopolitical escalation appears to have reversed that bearish narrative, at least temporarily \u2014 traders are repricing the risk that shipping disruptions and regional conflict could keep supplies tight and maintain the profit spreads refiners depend on.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 281,
-    "inputTokens": 250605,
-    "outputTokens": 61430,
-    "estimatedCostUsd": 0.557755,
-    "lastCallHour": "2026-11-29T18"
+    "callsThisMonth": 282,
+    "inputTokens": 251543,
+    "outputTokens": 61645,
+    "estimatedCostUsd": 0.559768,
+    "lastCallHour": "2026-11-29T19"
   }
 }
