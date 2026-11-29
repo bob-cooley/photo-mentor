@@ -221,12 +221,12 @@ header nav .nav-galleries-note a:focus-visible{color:#00968A;}
   header nav .nav-galleries-lead{font-size:14px;margin-bottom:3px;}
 }
 
-/* Pipe separators between top-level items, desktop only (phone nav is a stacked hamburger list).
-   0.6ch of space each side of the pipe (1ch = one Courier New character). */
+/* Slash separators between top-level items, desktop only (phone nav is a stacked hamburger list).
+   Were pipes "|" until 2026-11-28. 0.6ch of space each side (1ch = one Courier New character). */
 @media (min-width:1000px){
   header nav > ul.primary{column-gap:0;}
   header nav > ul > li + li::before{
-    content:"|";
+    content:"/";
     font-family:"Courier New", Courier, monospace;
     font-size:22px;
     color:#CCCCCC;
