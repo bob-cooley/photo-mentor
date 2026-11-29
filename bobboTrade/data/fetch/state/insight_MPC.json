@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-11-29T19:03:19.425951+00:00",
-  "text": "Marathon Petroleum bounced back 3.9% today after a brutal five-day slide that erased 12.85% of its value. The rebound likely reflects a stabilization in oil prices and renewed geopolitical risk premium \u2014 Middle East tensions flared again with fresh Saudi strikes on Houthi targets and Iranian threats to regional shipping, which typically support crude values and refiner margins. US crude sits at $82/barrel while global oil is at $91.80, and with US refineries humming at 97.5% utilization, the company has capacity to profit if margins widen.\n\nThe stock's recent collapse through late November probably reflected investor concern that Middle East supply disruptions were ending, which would flood the market with surplus oil and squeeze refiner profits. Today's geopolitical escalation appears to have reversed that bearish narrative, at least temporarily \u2014 traders are repricing the risk that shipping disruptions and regional conflict could keep supplies tight and maintain the profit spreads refiners depend on.",
+  "fetchedAt": "2026-11-29T20:01:34.344126+00:00",
+  "text": "Marathon Petroleum bounced back 3.9% today after a sharp five-day slide that wiped out 6% of its value. The turnaround comes as geopolitical risk in the Middle East flared up again\u2014Saudi-led coalition strikes on Houthi targets and ongoing Iranian rhetoric about attacking key shipping routes raise the specter of supply disruptions, which typically support oil refiner margins by keeping crude prices elevated and creating uncertainty around fuel supply. US oil is holding at $82/barrel while world oil sits at $91.80, and US refineries are running at 97.5% capacity, suggesting strong demand for refined products despite November's sell-off.\n\nThe stock's recovery also reflects relief that the brief November rally in oil prices\u2014driven by expectations of Middle East surplus supply\u2014has stalled. If Middle East tensions flare into actual supply cuts, refiners benefit from wider spreads between crude input costs and finished fuel output, and the market appears to have priced in some downside risk yesterday that it's now retracing.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 282,
-    "inputTokens": 251543,
-    "outputTokens": 61645,
-    "estimatedCostUsd": 0.559768,
-    "lastCallHour": "2026-11-29T19"
+    "callsThisMonth": 283,
+    "inputTokens": 252481,
+    "outputTokens": 61870,
+    "estimatedCostUsd": 0.561831,
+    "lastCallHour": "2026-11-29T20"
   }
 }

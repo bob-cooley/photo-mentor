@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-11-29T19:02:22.782519+00:00",
-  "text": "ConocoPhillips rose 1.3% today as oil prices stabilized following days of uncertainty about Middle East supply. US crude is trading at $82.24 per barrel, while Brent (global benchmark) sits at $91.8 \u2014 that $9.56 spread reflects persistent concerns about regional disruptions from Iran-backed Houthi attacks on shipping and ongoing military tensions, but the fact that prices held rather than spiked further suggests some relief that an immediate supply crisis hasn't materialized. The stock had fallen 2.3% over the previous two weeks as traders digested headlines about potential oil surpluses returning, so today's bounce reflects cautious optimism that geopolitical risk will keep the market tighter than a pure supply-surplus scenario would suggest.\n\nThe broader context: climate talks collapsed on November 26 without commitments to phase out fossil fuels, which removes one medium-term headwind for oil demand. Combined with Saudi Arabia's recent shift toward more disciplined capital spending rather than aggressive production expansion, the near-term picture for oil prices looks less dire to investors than it did a week ago \u2014 enough to push the stock up despite real tensions persisting in the Persian Gulf.",
+  "fetchedAt": "2026-11-29T20:01:07.978706+00:00",
+  "text": "ConocoPhillips rose 1.3% today as oil prices stabilized after several days of weakness. The stock had fallen sharply on November 23rd amid reports that Middle East oil exports were recovering and could create a supply surplus\u2014a bearish signal for energy companies. Today's bounce reflects a steadying of that narrative: ongoing Houthi attacks and U.S.-Iran tensions in the region are keeping traders cautious about how quickly those surpluses will actually materialize, supporting crude prices around $82 per barrel domestically.\n\nThe bigger picture is that oil markets are caught between two competing stories. November started with optimism about supply recovery post-conflict, which hurt energy stocks. But fresh reports of regional instability\u2014Saudi strikes on Houthi targets, U.S. naval presence in contested waters\u2014are reminding investors that Middle East supply remains fragile, limiting how low prices can fall.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 281,
-    "inputTokens": 234005,
-    "outputTokens": 58230,
-    "estimatedCostUsd": 0.525155,
-    "lastCallHour": "2026-11-29T19"
+    "callsThisMonth": 282,
+    "inputTokens": 234878,
+    "outputTokens": 58426,
+    "estimatedCostUsd": 0.527008,
+    "lastCallHour": "2026-11-29T20"
   }
 }
