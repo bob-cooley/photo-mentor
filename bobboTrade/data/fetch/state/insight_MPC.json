@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-11-29T15:02:40.343581+00:00",
-  "text": "Marathon Petroleum bounced 3.9% today after a sharp four-day selloff that knocked the stock down 12.8% from its November 19 high. The rebound comes as Middle East tensions flared again\u2014Saudi-led forces struck Houthi targets and Iran made new military claims\u2014which risks disrupting oil supplies through the Strait of Hormuz. With U.S. crude trading at $82 and global crude at $91, the geopolitical risk premium appears to have stabilized investor sentiment after the market had gotten too pessimistic about an incoming oil glut.\n\nThe backdrop here is that oil prices sold off hard in November as traders bet on Middle East supply recovering, flooding markets with cheap barrels. But the renewed conflict rhetoric suggests that surplus may not arrive as smoothly as expected, which matters for a refiner like Marathon\u2014they benefit when crude is plentiful and cheap, but they also need stable supply chains. U.S. refineries are already running flat-out at 97.5% capacity, so any supply disruption would actually pinch their margins rather than help them.",
+  "fetchedAt": "2026-11-29T16:02:53.178636+00:00",
+  "text": "Marathon Petroleum rallied 3.9% today after a brutal five-day sell-off that wiped out 12.9% from its peak. The rebound appears tied to escalating Middle East tensions\u2014fresh Houthi threats and Saudi strikes this week reignited concern that regional conflict could disrupt oil supplies and tighten markets, reversing the late-November narrative that expected oil surpluses would weigh on prices. With US crude holding at $82 and refineries running at 97.5% capacity (near maximum), tighter supply concerns are more immediately valuable to a refiner than the surplus fears that hammered the stock earlier this week.\n\nThe broader backdrop matters too: oil traders spent late November betting on a coming glut as Middle East exports recovered, but the renewed hostilities have made that outlook uncertain again. For a refiner like Marathon, sudden supply tightness can widen profit margins\u2014the difference between what they pay for crude and what they sell refined products for improves when crude gets scarcer or more volatile.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 278,
-    "inputTokens": 247791,
-    "outputTokens": 60787,
-    "estimatedCostUsd": 0.551726,
-    "lastCallHour": "2026-11-29T15"
+    "callsThisMonth": 279,
+    "inputTokens": 248729,
+    "outputTokens": 61011,
+    "estimatedCostUsd": 0.553784,
+    "lastCallHour": "2026-11-29T16"
   }
 }

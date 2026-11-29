@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-11-29T15:01:14.650297+00:00",
-  "text": "ConocoPhillips rose 1.3% today as oil prices stabilized after weeks of volatility tied to Middle East tensions. The stock has recovered from its low point earlier this week (Nov. 23) as geopolitical risks\u2014Saudi-led strikes on Houthi targets and ongoing U.S.-Iran friction\u2014keep investors uncertain about whether the region's oil exports will actually flood the market as some had expected in November. With U.S. crude at $82 and global crude at $91 per barrel, the gap between them reflects that uncertainty.\n\nThe broader context is that oil traders spent most of November betting on a glut as tensions eased, but the past few days have reminded them that Middle East supply remains fragile. For an oil major like this company, that uncertainty cuts both ways\u2014lower oil prices hurt earnings, but supply disruption risks keep prices from falling as far as they otherwise might.",
+  "fetchedAt": "2026-11-29T16:01:59.647409+00:00",
+  "text": "ConocoPhillips rose 1.3% today, extending a recovery from Friday's dip as geopolitical tensions in the Middle East flared again. Reports of Saudi-led strikes on Houthi targets and ongoing threats to regional shipping routes have rekindled concerns about oil supply disruptions, pushing crude prices higher\u2014Brent crude worldwide is now at $91.80 per barrel, up sharply from the lows earlier this week when investors had grown confident about surplus oil coming online.\n\nThe stock has been choppy over two weeks as the market wrestles with conflicting signals: earlier in the week, oil prices sold off on hopes that Middle East exports would recover and ease tight supply, but escalating military tensions have reversed that optimism and reminded traders that the region remains a source of genuine production risk.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 277,
-    "inputTokens": 230513,
-    "outputTokens": 57361,
-    "estimatedCostUsd": 0.517318,
-    "lastCallHour": "2026-11-29T15"
+    "callsThisMonth": 278,
+    "inputTokens": 231386,
+    "outputTokens": 57537,
+    "estimatedCostUsd": 0.519071,
+    "lastCallHour": "2026-11-29T16"
   }
 }
