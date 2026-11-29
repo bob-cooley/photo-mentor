@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-11-28T23:19:59.787507+00:00",
-  "text": "MPC rebounded 3.9% today after losing 12.85% over the past two weeks, likely driven by renewed geopolitical risk in the Middle East. News that Iran may have attacked a U.S. aircraft carrier and tensions around the Strait of Hormuz are pulling oil prices higher again\u2014Brent crude jumped to $91.80 a barrel\u2014which supports refinery margins and crude demand. With U.S. refineries already running at 97.5% capacity, tighter global oil supplies from regional conflict could mean stronger economics for Marathon's operations.\n\nThe recovery comes after weeks of selling pressure tied to expectations of a Middle East supply surplus, which had driven crude prices down in November. That risk now looks less certain if geopolitical tensions escalate, though it's worth noting that high storage levels across gasoline, diesel, and crude still suggest ample supply in the system\u2014meaning the refinery margin recovery may be modest and subject to reversal if conflict stabilizes.",
+  "fetchedAt": "2026-11-29T05:01:40.768434+00:00",
+  "text": "MPC rebounded 3.9% today after a sharp five-day slide that saw the stock drop 12.85% from mid-November. The bounce likely reflects relief that an escalating Iran conflict hasn't yet disrupted global oil supplies\u2014U.S. officials denied Iranian claims of striking the USS Abraham Lincoln, reducing immediate fears of a major Middle East supply shock. With U.S. refineries running at 97.5% capacity and oil storage relatively full at 692 million barrels, the market appears to be pricing in continued stable operations rather than a supply crisis.\n\nThe underlying tension for refiners like MPC remains unresolved: oil prices have fallen this month on expectations of a Middle East supply surplus, which is actually good for refinery margins in the near term, but geopolitical risks still loom. The pending Dangote Refinery IPO in Africa and Saudi Arabia's shift toward more disciplined spending could also add supply and pricing pressure to global refining over coming months, so today's recovery may simply be a pause in a volatile period.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 274,
-    "inputTokens": 244055,
-    "outputTokens": 59856,
-    "estimatedCostUsd": 0.543335,
-    "lastCallHour": "2026-11-28T23"
+    "callsThisMonth": 275,
+    "inputTokens": 244985,
+    "outputTokens": 60084,
+    "estimatedCostUsd": 0.545405,
+    "lastCallHour": "2026-11-29T05"
   }
 }

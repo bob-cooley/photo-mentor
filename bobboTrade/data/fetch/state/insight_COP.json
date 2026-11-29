@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-11-28T23:19:29.142496+00:00",
-  "text": "ConocoPhillips rose 1.3% today as oil prices stabilized and geopolitical tension in the Middle East re-emerged as a threat to supply. The Iran-Israel conflict has been simmering, and today's reports of a potential strike on a U.S. aircraft carrier and renewed tensions around the Strait of Hormuz pushed global oil prices up to $91.80 per barrel\u2014a meaningful level for an oil producer's earnings. This reverses some of November's downward trend, which had been driven by expectations of surplus oil coming online as the region's production recovers.\n\nThe stock had also bounced back from a two-week dip that followed the collapsed U.N. climate talks on November 26, where governments rejected a deal that didn't address fossil fuels directly. That political noise faded quickly, and today's move reflects a more concrete market driver: the prospect of tighter, not looser, oil supply if Middle East tensions escalate.",
+  "fetchedAt": "2026-11-29T04:59:56.206975+00:00",
+  "text": "ConocoPhillips rose 1.3% today as oil prices stabilized after weeks of weakness. US crude has traded in the low $80s, but geopolitical risk in the Middle East\u2014escalating tensions between Iran and the US around the Strait of Hormuz\u2014has introduced uncertainty into supply expectations that had been driving prices lower through November. The uptick today reflects a modest rebound as investors digest the risk that regional conflict could disrupt the oil surplus forecast that sent the sector down earlier this month.\n\nThe stock's broader two-week decline of 2.3% reflects the November selloff across energy stocks as the market priced in expectations of rising oil supply. Today's gain interrupts that trend but doesn't yet reverse it\u2014the actual price remains below where it stood two weeks ago, keeping investors cautious on near-term supply dynamics.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 272,
-    "inputTokens": 226166,
-    "outputTokens": 56389,
-    "estimatedCostUsd": 0.508111,
-    "lastCallHour": "2026-11-28T23"
+    "callsThisMonth": 273,
+    "inputTokens": 227030,
+    "outputTokens": 56573,
+    "estimatedCostUsd": 0.509895,
+    "lastCallHour": "2026-11-29T04"
   }
 }
