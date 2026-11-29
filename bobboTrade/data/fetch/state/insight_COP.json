@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-11-29T13:01:36.018379+00:00",
-  "text": "ConocoPhillips rose 1.3% today, bouncing back after a rough two-week stretch that saw the stock down 2.3%. The bounce tracks with oil prices stabilizing: U.S. crude is trading at $82.24 per barrel, up from the lows that hit the stock earlier this week when it fell to $132.19 on November 23rd. The rebound came as geopolitical tensions in the Middle East\u2014specifically the Iran conflict and threats to shipping through the Strait of Hormuz\u2014offset earlier November weakness tied to expectations of rising oil supply.\n\nThe broader context matters: oil had sold off heavily through November as investors bet on a glut of Middle Eastern crude flooding the market, but escalating Iran-related military tensions are now creating uncertainty about those supply gains. That tension is enough to support prices and pull energy stocks like ConocoPhillips higher, even though longer-term pressure from climate talks collapsing last week (and failing to restrict fossil fuels) hasn't yet translated into sustained upside for the stock.",
+  "fetchedAt": "2026-11-29T14:01:37.438421+00:00",
+  "text": "ConocoPhillips rose 1.3% today as oil prices stabilized following days of uncertainty about Middle East supply disruptions. The collapse of climate talks on November 26th, which failed to restrict fossil fuels, removed a near-term regulatory overhang that had weighed on the stock. Combined with ongoing tensions between Saudi-led forces and Iran-backed Houthis threatening shipping routes, the market appears to be pricing in support for oil demand and reduced downside risk to energy companies.\n\nThe stock has struggled over the past two weeks (down 2.3%) as November saw oil prices retreat on expectations of surplus supply returning to the market. Today's bounce reflects a realization that geopolitical risk in the Middle East\u2014where a significant share of global oil moves through chokepoints like the Strait of Hormuz\u2014makes that surplus scenario less certain and supports a floor under crude prices.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 275,
-    "inputTokens": 228767,
-    "outputTokens": 56969,
-    "estimatedCostUsd": 0.513612,
-    "lastCallHour": "2026-11-29T13"
+    "callsThisMonth": 276,
+    "inputTokens": 229640,
+    "outputTokens": 57163,
+    "estimatedCostUsd": 0.515455,
+    "lastCallHour": "2026-11-29T14"
   }
 }

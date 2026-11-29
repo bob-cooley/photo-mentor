@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-11-29T13:02:04.620121+00:00",
-  "text": "Marathon Petroleum bounced back 3.9% today after a sharp five-day selloff that had knocked the stock down 12.85% from its November 19 high. The rebound likely reflects traders stepping in after the decline, combined with relief that geopolitical tensions in the Middle East\u2014which had spooked oil markets earlier this week\u2014have not yet escalated into a full supply disruption; U.S. refineries are running at 97.5% capacity, suggesting strong demand for refined products at current processing levels.\n\nThe broader context is that oil traders have been caught between conflicting signals: November saw oil prices fall as markets expected Middle East exports to recover and create supply surpluses, but ongoing geopolitical uncertainty around Iran and the USS Abraham Lincoln incident has created a floor under prices and kept refiners' margins stable. For a refiner like Marathon, that stability matters more than absolute price direction\u2014the company profits when it can process crude efficiently, and at 97.5% utilization with healthy inventory levels across gasoline and diesel, the refining environment remains supportive even after this week's volatility.",
+  "fetchedAt": "2026-11-29T14:02:08.133012+00:00",
+  "text": "Marathon Petroleum bounced 3.9% today after a sharp five-day selloff that knocked the stock down 12.85% from earlier in the month. The rebound likely reflects a stabilization in oil markets following heavy selling pressure in late November\u2014U.S. crude has held around $82 per barrel while refineries run at a healthy 97.5% capacity, suggesting the acute supply-glut fears that spooked investors earlier this week may be easing slightly.\n\nThe underlying tension remains geopolitical rather than fundamentals-driven. Oil prices sold off hard in November on expectations of surplus supply as Middle East exports recover, but escalating Houthi attacks on shipping and tit-for-tat claims between the U.S. and Iran keep the risk of supply disruption very much alive. That uncertainty\u2014combined with new refining capacity coming online globally (like Africa's major new refinery IPO)\u2014means volatility is likely to persist for a refiner heavily exposed to both crude costs and refined product margins.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 276,
-    "inputTokens": 245915,
-    "outputTokens": 60324,
-    "estimatedCostUsd": 0.547535,
-    "lastCallHour": "2026-11-29T13"
+    "callsThisMonth": 277,
+    "inputTokens": 246853,
+    "outputTokens": 60546,
+    "estimatedCostUsd": 0.549583,
+    "lastCallHour": "2026-11-29T14"
   }
 }

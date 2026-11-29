@@ -395,6 +395,10 @@
         {
           "name": "Ukrainska Pravda",
           "url": "https://www.pravda.com.ua/eng/news/2026/11/25/8064579/"
+        },
+        {
+          "name": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065211/"
         }
       ],
       "origin": "auto",
@@ -463,6 +467,22 @@
       ],
       "origin": "auto",
       "addedAt": "2026-11-27T06:36:53.625229+00:00"
+    },
+    {
+      "date": "2026-11-28",
+      "facility": "Novoshakhtinsk oil refinery",
+      "attacker": "Ukraine",
+      "attackedNation": "Russia",
+      "attribution": "claimed",
+      "id": "2026-11-28-novoshakhtinsk-oil-refinery-russia",
+      "sources": [
+        {
+          "name": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/11/29/8065211/"
+        }
+      ],
+      "origin": "auto",
+      "addedAt": "2026-11-29T14:02:33.291215+00:00"
     }
   ],
   "processedUrls": {
@@ -563,17 +583,19 @@
     "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations": "2026-11-27T06:36:53.624872+00:00",
     "https://www.bbc.co.uk/news/articles/crx209kwk4kzo": "2026-11-27T06:36:55.045016+00:00",
     "https://www.pravda.com.ua/eng/news/2026/11/28/8065065/": "2026-11-28T09:46:39.348511+00:00",
-    "https://www.pravda.com.ua/eng/news/2026/11/28/8065136/": "2026-11-28T17:57:19.870690+00:00"
+    "https://www.pravda.com.ua/eng/news/2026/11/28/8065136/": "2026-11-28T17:57:19.870690+00:00",
+    "https://www.france24.com/en/europe/20261129-the-week-in-pictures-women-march-against-violence-eu-talks-turn-tense-and-houthis-hit-saudi-oil": "2026-11-29T14:02:31.146594+00:00",
+    "https://www.pravda.com.ua/eng/news/2026/11/29/8065211/": "2026-11-29T14:02:33.290905+00:00"
   },
   "usage": {
     "month": "2026-11",
-    "calls": 39,
-    "inputTokens": 43352,
-    "outputTokens": 5834,
-    "estimatedCostUsd": 0.072522
+    "calls": 41,
+    "inputTokens": 45022,
+    "outputTokens": 6181,
+    "estimatedCostUsd": 0.075927
   },
   "backfillDone": true,
   "backfillComplete": false,
   "lastGdeltOk": true,
-  "lastRunAt": "2026-11-28T17:57:19.870814+00:00"
+  "lastRunAt": "2026-11-29T14:02:33.291357+00:00"
 }
