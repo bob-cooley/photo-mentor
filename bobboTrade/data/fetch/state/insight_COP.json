@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-11-29T17:01:13.778119+00:00",
-  "text": "ConocoPhillips rose 1.3% today as oil prices stabilized after a volatile week driven by Middle East tensions. The U.S. benchmark crude settled at $82.24 per barrel\u2014up from lows earlier in the week when investors feared Middle Eastern supply disruptions from escalating Houthi attacks would be offset by a coming surplus of oil from other regions. With geopolitical risk still present (Saudi-led strikes on Houthi targets, U.S. naval presence in disputed waters), that surplus recovery now looks less certain, supporting energy prices and the stock.\n\nThe stock's recovery from last Sunday's low of $132.19 reflects a gradual repricing: initial pessimism about an oil glut morphed into caution about whether that glut would actually materialize given ongoing regional conflict. The collapse of climate talks on Sunday (which excluded fossil fuels from the final agreement) has also removed some downside pressure on energy stocks that had weighed on sentiment heading into the week.",
+  "fetchedAt": "2026-11-29T18:01:16.466813+00:00",
+  "text": "ConocoPhillips rose 1.3% today as oil prices stabilized after weeks of volatility tied to Middle East tensions. US crude held around $82 per barrel while Brent stayed above $91, supported by ongoing concerns that escalating Houthi attacks and broader Iran-related conflict could disrupt shipping through key chokepoints\u2014offsetting earlier expectations of a supply glut as Middle Eastern exports normalize. The stock had fallen 2.3% over the prior two weeks as investors briefly bet on surplus oil flooding the market, but today's move reflects a pullback from those optimistic assumptions.\n\nThe broader context here is a seesaw between two competing forces: relief that the global oil market isn't collapsing into oversupply, versus real risks that geopolitical flare-ups in the Persian Gulf remain disruptive to exports. Even minor upticks in crude prices tend to lift major oil producers like this one, since higher prices expand their margins and future cash flow.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 279,
-    "inputTokens": 232259,
-    "outputTokens": 57756,
-    "estimatedCostUsd": 0.521039,
-    "lastCallHour": "2026-11-29T17"
+    "callsThisMonth": 280,
+    "inputTokens": 233132,
+    "outputTokens": 57969,
+    "estimatedCostUsd": 0.522977,
+    "lastCallHour": "2026-11-29T18"
   }
 }

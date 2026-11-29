@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-11-29T17:01:57.597338+00:00",
-  "text": "Marathon Petroleum bounced 3.9% today after a sharp five-day selloff, likely reacting to renewed geopolitical risk in the Middle East. Saudi-led strikes against Houthi targets and ongoing tensions over Hormuz shipping lanes created fresh uncertainty about oil supply disruptions\u2014the kind of event that typically supports refiner margins. The company operates at high utilization (97.5% of U.S. refinery capacity is running), which means it benefits when oil supply tightens and prices rise relative to refined product values.\n\nThe rebound also comes after a punishing week where the stock fell 12.8%, driven by November's broad sell-off in oil prices as markets priced in expectations of Middle East supply recovery. Today's jump doesn't erase that loss, but it shows investors rotating back into refiners on the possibility that geopolitical flare-ups could keep that recovery delayed.",
+  "fetchedAt": "2026-11-29T18:02:00.916835+00:00",
+  "text": "Marathon Petroleum jumped 3.9% today after sinking nearly 13% over the past two weeks, riding a rebound in crude oil prices and broader refining sentiment. The bounce came as geopolitical tensions in the Middle East\u2014Saudi strikes on Houthi targets and ongoing threats to shipping chokepoints\u2014reignited concerns about potential supply disruptions, lifting crude from its recent lows. U.S. oil is trading at $82 per barrel today, still depressed from November's selloff, but the risk premium from Middle East conflict appears to have steadied the stock after its sharp decline.\n\nRefineries are running at 97.5% capacity with healthy inventory levels across gasoline and diesel, so the company has the operational setup to profit if crude prices hold or move higher. The earlier weakness reflected investor bets on a coming oil surplus as Middle East exports normalize, but escalating conflict rhetoric has tempered those expectations\u2014shifting the near-term narrative back toward tighter supply and better margins for refiners like MPC.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 280,
-    "inputTokens": 249667,
-    "outputTokens": 61208,
-    "estimatedCostUsd": 0.555707,
-    "lastCallHour": "2026-11-29T17"
+    "callsThisMonth": 281,
+    "inputTokens": 250605,
+    "outputTokens": 61430,
+    "estimatedCostUsd": 0.557755,
+    "lastCallHour": "2026-11-29T18"
   }
 }
