@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-11-29T16:02:53.178636+00:00",
-  "text": "Marathon Petroleum rallied 3.9% today after a brutal five-day sell-off that wiped out 12.9% from its peak. The rebound appears tied to escalating Middle East tensions\u2014fresh Houthi threats and Saudi strikes this week reignited concern that regional conflict could disrupt oil supplies and tighten markets, reversing the late-November narrative that expected oil surpluses would weigh on prices. With US crude holding at $82 and refineries running at 97.5% capacity (near maximum), tighter supply concerns are more immediately valuable to a refiner than the surplus fears that hammered the stock earlier this week.\n\nThe broader backdrop matters too: oil traders spent late November betting on a coming glut as Middle East exports recovered, but the renewed hostilities have made that outlook uncertain again. For a refiner like Marathon, sudden supply tightness can widen profit margins\u2014the difference between what they pay for crude and what they sell refined products for improves when crude gets scarcer or more volatile.",
+  "fetchedAt": "2026-11-29T17:01:57.597338+00:00",
+  "text": "Marathon Petroleum bounced 3.9% today after a sharp five-day selloff, likely reacting to renewed geopolitical risk in the Middle East. Saudi-led strikes against Houthi targets and ongoing tensions over Hormuz shipping lanes created fresh uncertainty about oil supply disruptions\u2014the kind of event that typically supports refiner margins. The company operates at high utilization (97.5% of U.S. refinery capacity is running), which means it benefits when oil supply tightens and prices rise relative to refined product values.\n\nThe rebound also comes after a punishing week where the stock fell 12.8%, driven by November's broad sell-off in oil prices as markets priced in expectations of Middle East supply recovery. Today's jump doesn't erase that loss, but it shows investors rotating back into refiners on the possibility that geopolitical flare-ups could keep that recovery delayed.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 279,
-    "inputTokens": 248729,
-    "outputTokens": 61011,
-    "estimatedCostUsd": 0.553784,
-    "lastCallHour": "2026-11-29T16"
+    "callsThisMonth": 280,
+    "inputTokens": 249667,
+    "outputTokens": 61208,
+    "estimatedCostUsd": 0.555707,
+    "lastCallHour": "2026-11-29T17"
   }
 }
