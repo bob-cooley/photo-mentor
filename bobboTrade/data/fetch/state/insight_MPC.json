@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-11-29T14:02:08.133012+00:00",
-  "text": "Marathon Petroleum bounced 3.9% today after a sharp five-day selloff that knocked the stock down 12.85% from earlier in the month. The rebound likely reflects a stabilization in oil markets following heavy selling pressure in late November\u2014U.S. crude has held around $82 per barrel while refineries run at a healthy 97.5% capacity, suggesting the acute supply-glut fears that spooked investors earlier this week may be easing slightly.\n\nThe underlying tension remains geopolitical rather than fundamentals-driven. Oil prices sold off hard in November on expectations of surplus supply as Middle East exports recover, but escalating Houthi attacks on shipping and tit-for-tat claims between the U.S. and Iran keep the risk of supply disruption very much alive. That uncertainty\u2014combined with new refining capacity coming online globally (like Africa's major new refinery IPO)\u2014means volatility is likely to persist for a refiner heavily exposed to both crude costs and refined product margins.",
+  "fetchedAt": "2026-11-29T15:02:40.343581+00:00",
+  "text": "Marathon Petroleum bounced 3.9% today after a sharp four-day selloff that knocked the stock down 12.8% from its November 19 high. The rebound comes as Middle East tensions flared again\u2014Saudi-led forces struck Houthi targets and Iran made new military claims\u2014which risks disrupting oil supplies through the Strait of Hormuz. With U.S. crude trading at $82 and global crude at $91, the geopolitical risk premium appears to have stabilized investor sentiment after the market had gotten too pessimistic about an incoming oil glut.\n\nThe backdrop here is that oil prices sold off hard in November as traders bet on Middle East supply recovering, flooding markets with cheap barrels. But the renewed conflict rhetoric suggests that surplus may not arrive as smoothly as expected, which matters for a refiner like Marathon\u2014they benefit when crude is plentiful and cheap, but they also need stable supply chains. U.S. refineries are already running flat-out at 97.5% capacity, so any supply disruption would actually pinch their margins rather than help them.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 277,
-    "inputTokens": 246853,
-    "outputTokens": 60546,
-    "estimatedCostUsd": 0.549583,
-    "lastCallHour": "2026-11-29T14"
+    "callsThisMonth": 278,
+    "inputTokens": 247791,
+    "outputTokens": 60787,
+    "estimatedCostUsd": 0.551726,
+    "lastCallHour": "2026-11-29T15"
   }
 }
