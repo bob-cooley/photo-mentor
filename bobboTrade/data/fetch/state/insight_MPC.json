@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-11-29T21:02:39.388356+00:00",
-  "text": "Marathon Petroleum bounced 3.9% today, recovering some of the sharp losses from earlier in the week. The bounce likely reflects easing concerns about an oil supply glut \u2014 news over the past two days has highlighted ongoing Middle East tensions (Saudi-led strikes on Houthi targets, U.S.-Iran naval disputes) that could disrupt exports and keep supplies tighter than investors feared just weeks ago. With refineries running at 97.5% capacity and storage levels moderate, a tighter supply picture supports margins for refiners like Marathon.\n\nThe recovery comes after the stock fell 12.85% over two weeks as oil prices sold off in November on expectations of a Middle East supply recovery. If geopolitical risk keeps that recovery from materializing as fully as the market had priced in, it removes one major headwind that has weighed on refiner valuations recently.",
+  "fetchedAt": "2026-11-29T22:06:26.435028+00:00",
+  "text": "Marathon's stock bounced 3.9% today, recovering some of the sharp 12.8% drop over the past two weeks. The rebound likely reflects relief that oil prices haven't collapsed further despite November's selloff\u2014crude is holding around $82 per barrel domestically and $91.80 globally\u2014and that U.S. refineries are running at 97.5% capacity, keeping demand for processed fuel strong. After falling nearly $22 in five trading days, the stock may simply have found technical support.\n\nThe broader context is messier for refiners: oil prices have sold off because traders expect Middle East supply to recover soon, which would pressure margins. But ongoing geopolitical tension\u2014Saudi strikes on Houthis, U.S.-Iran friction over the USS Abraham Lincoln incident\u2014keeps that recovery uncertain. Meanwhile, a massive new refinery (Dangote in Africa) is coming to market, adding long-term competitive pressure on global refining capacity and margins.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 284,
-    "inputTokens": 253418,
-    "outputTokens": 62059,
-    "estimatedCostUsd": 0.563713,
-    "lastCallHour": "2026-11-29T21"
+    "callsThisMonth": 285,
+    "inputTokens": 254355,
+    "outputTokens": 62271,
+    "estimatedCostUsd": 0.56571,
+    "lastCallHour": "2026-11-29T22"
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-11-29T21:02:03.374778+00:00",
-  "text": "ConocoPhillips rose 1.3% today as oil prices stabilized and geopolitical tension in the Middle East kept supply concerns front-and-center. The stock has been volatile over the past two weeks (down 2.3% overall), but today's gain follows the sharp dip on November 23rd and comes as global oil holds around $91.80 per barrel while U.S. crude sits at $82.24\u2014a spread that reflects ongoing supply disruption risk from the Iran-backed Houthi attacks on shipping and Saudi-led coalition strikes in the region.\n\nThe broader context is a tug-of-war between bearish and bullish forces for oil refiners and producers. November saw oil prices sell off as markets priced in expectations of Middle East supply returning and creating a glut, but the latest military escalation and rhetoric have punctured that optimism, reminding investors that the conflict remains a wild card that could easily disrupt global exports. For a major producer like ConocoPhillips, that supply uncertainty\u2014even if it pushes prices modestly higher\u2014creates the kind of price stability that markets prefer over a clear collapse or surge.",
+  "fetchedAt": "2026-11-29T22:06:00.607082+00:00",
+  "text": "ConocoPhillips rose 1.3% today, bouncing back after a rough week that saw the stock fall 2.3% over two weeks. The bounce appears tied to rising geopolitical risk in the Middle East\u2014Iranian and Houthi forces have escalated attacks on regional shipping and military targets, raising concerns that oil supply could face disruption. This reverses the narrative that dominated November: traders had been betting on a recovery in Middle Eastern oil exports that would flood the market with cheap crude and squeeze energy companies' margins.\n\nThe stock's recovery is fragile, though. US oil is trading at $82 per barrel while global oil sits at $91\u2014that $9 spread reflects real uncertainty about whether Middle East supply will actually stay constrained or normalize. If the geopolitical tensions ease without triggering actual supply cuts, the surplus-oil scenario returns and pressures the stock again.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 283,
-    "inputTokens": 235750,
-    "outputTokens": 58680,
-    "estimatedCostUsd": 0.52915,
-    "lastCallHour": "2026-11-29T21"
+    "callsThisMonth": 284,
+    "inputTokens": 236622,
+    "outputTokens": 58874,
+    "estimatedCostUsd": 0.530992,
+    "lastCallHour": "2026-11-29T22"
   }
 }
