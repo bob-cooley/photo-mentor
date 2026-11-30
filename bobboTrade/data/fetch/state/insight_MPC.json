@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-11-30T19:04:30.227021+00:00",
-  "text": "Marathon Petroleum gained 2.65% today after a brutal two-week slide of nearly 11%, bouncing back as oil prices stabilized and refinery utilization remained strong at 97.5%. The recovery came on the same day oil markets steadied following November's sharp 20% monthly decline \u2014 driven by OPEC uncertainty (Iraq considering leaving, the UAE already out) and growing expectations of oversupply once Middle East production normalizes. With U.S. oil sitting at $82 per barrel and domestic refineries running near full capacity, the bounce likely reflects some stabilization after the month's heavy selling.\n\nThe broader backdrop remains unsettled: geopolitical risk in the Strait of Hormuz (three tanker mine strikes) is offsetting the downward pressure from anticipated oil surplus, leaving refiners like Marathon caught between lower crude costs and genuine supply-chain uncertainty. Storage levels remain elevated across gasoline and diesel, which typically weighs on refiner margins when inventories are ample.",
+  "fetchedAt": "2026-11-30T20:01:45.290794+00:00",
+  "text": "Marathon Petroleum stock rose 1.9% today, recouping some of last week's sharp 11.6% decline. The bounce came as oil prices stabilized after a brutal month\u2014crude fell sharply in November on expectations that Middle East supply would recover once regional tensions eased. Today's modest gain likely reflects investor relief that the worst of the selloff may be behind the stock, though crude prices remain under pressure and refineries are running near full capacity (97.5%), leaving limited upside from volume growth.\n\nThe bigger picture is that refiners like Marathon face conflicting winds. On one hand, oil prices are lower, which can help refining margins if they don't fall too fast. On the other hand, the November oil rout was driven by expectations of looming supply surpluses\u2014the opposite environment for a refiner's profitability. Ongoing Middle East tensions (tanker strikes, Houthi attacks, OPEC rifts) add uncertainty, but investors appear to be betting that the worst of the crude price shock is priced in.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 293,
-    "inputTokens": 261827,
-    "outputTokens": 64083,
-    "estimatedCostUsd": 0.582242,
-    "lastCallHour": "2026-11-30T19"
+    "callsThisMonth": 294,
+    "inputTokens": 262752,
+    "outputTokens": 64311,
+    "estimatedCostUsd": 0.584307,
+    "lastCallHour": "2026-11-30T20"
   }
 }

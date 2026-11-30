@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-11-30T19:02:42.456338+00:00",
-  "text": "COP shares rebounded 1.37% today, recouping some of the losses from earlier in the week, as oil prices steadied after a rough November. US crude is trading at $82.24 per barrel and Brent at $91.80, still down sharply for the month (roughly 20% lower) as traders worry about an impending surplus of Middle East oil now that production may be stabilizing. The stock had fallen 2.5% over two weeks as these surplus concerns weighed on the sector, but today's modest recovery reflects a bit of stabilization and some relief that geopolitical tensions\u2014including reports of tankers hitting mines in the Strait of Hormuz\u2014could still disrupt that supply picture.\n\nThe broader context is genuine uncertainty at OPEC. Iraq is reportedly considering leaving the group, following the UAE's exit earlier in the year, which has raised questions about OPEC's ability to coordinate production cuts to support prices. That fracturing, combined with early-November climate talks that failed to address fossil fuels, creates a mixed backdrop: energy demand is not collapsing, but the supply-side dynamics that have supported oil prices are becoming shakier.",
+  "fetchedAt": "2026-11-30T20:01:17.404222+00:00",
+  "text": "ConocoPhillips rose 1.4% today to close at $138.75, recovering modestly from a broader two-week decline. The bounce aligns with stabilizing oil prices\u2014US crude held at $82.24 per barrel after falling sharply in November\u2014and reassurance from OPEC's Saudi Energy Minister that the cartel remains intact despite Iraq's potential exit and the UAE's earlier departure. These statements suggest the worst-case scenario of a complete OPEC breakdown may be off the table, at least for now.\n\nThe stock's recovery also reflects growing tension around Middle Eastern shipping: a third tanker hit a naval mine in the Strait of Hormuz this week, a critical chokepoint for global oil exports. While oil prices have fallen this month on expectations of supply surplus, any escalation in regional conflict or blockade could quickly reverse that surplus and tighten markets again\u2014something energy investors were pricing in with today's small rebound.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 292,
-    "inputTokens": 243586,
-    "outputTokens": 60694,
-    "estimatedCostUsd": 0.547056,
-    "lastCallHour": "2026-11-30T19"
+    "callsThisMonth": 293,
+    "inputTokens": 244447,
+    "outputTokens": 60902,
+    "estimatedCostUsd": 0.548957,
+    "lastCallHour": "2026-11-30T20"
   }
 }
