@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-11-30T15:01:43.966346+00:00",
-  "text": "ConocoPhillips rose 2.2% today as oil prices stabilized after a volatile month. U.S. crude is trading at $82.24 per barrel, and while November saw oil prices fall roughly 20% due to concerns about surplus supplies flooding the market, today's gain suggests investors are finding some ground beneath the selloff. The stock has recovered from its late-November lows, climbing about $7.65 since November 24th.\n\nThe rebound reflects conflicting forces in the oil market right now. On one hand, OPEC+ rifts and expectations of Middle East export recovery have pressured prices lower all month. On the other hand, ongoing geopolitical risks \u2014 tanker strikes in the Strait of Hormuz and continued Middle East conflict \u2014 remind markets that supply disruptions remain a real threat, which supports a floor under crude prices. With U.S. oil trading nearly $10 below global prices, there's also a domestic supply discount working into the picture for U.S.-based producers.",
+  "fetchedAt": "2026-11-30T16:01:08.237930+00:00",
+  "text": "ConocoPhillips rose 1.7% today to $139.11, recovering from a weak patch over the past two weeks. The bounce came as oil prices stabilized after November's sharp 20% monthly decline\u2014a sell-off driven by expectations of returning Middle East supply and OPEC+ divisions. Today's gain reflects some steadying after that pessimistic repricing, with Brent crude holding above $91 per barrel despite ongoing geopolitical tensions in the Strait of Hormuz.\n\nThe stock remains down 2.2% over two weeks because the broader oil market has been skeptical about supply tightness going forward. While tanker strikes and regional conflict continue, investors are now pricing in a world where Middle East production recovers, which would weigh on prices and company revenues. The failed climate negotiations last week (ironically also abbreviated COP) provided no headwind to oil demand, but the market's focus has shifted from supply fears to supply abundance\u2014a headwind for refiners and producers that persists even on days when prices stabilize.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 288,
-    "inputTokens": 240108,
-    "outputTokens": 59782,
-    "estimatedCostUsd": 0.539018,
-    "lastCallHour": "2026-11-30T15"
+    "callsThisMonth": 289,
+    "inputTokens": 240979,
+    "outputTokens": 60012,
+    "estimatedCostUsd": 0.541039,
+    "lastCallHour": "2026-11-30T16"
   }
 }
