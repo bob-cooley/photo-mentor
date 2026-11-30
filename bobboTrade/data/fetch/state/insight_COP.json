@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-11-30T14:01:26.126321+00:00",
-  "text": "ConocoPhillips rose 1.3% today as oil prices stabilized after a volatile week. The stock had fallen 2.3% over the previous two weeks amid a broader November selloff in crude\u2014Brent oil fell roughly 20% for the month as markets grew confident that Middle East supply disruptions would ease and global oil surpluses would return. Today's bounce reflects a modest recovery in both U.S. crude (at $82/barrel) and global prices (at $91.80/barrel), along with renewed geopolitical risk: a third tanker struck a naval mine in the Strait of Hormuz this week, and ongoing regional conflict between Saudi-led forces and Iran-backed Houthi groups continues to threaten shipping lanes and supply stability.\n\nThe underlying tension for energy stocks remains unresolved\u2014markets are caught between structural supply recovery and persistent Middle East risk. If supply disruptions fade and OPEC+ coordination weakens (as recent rifts suggest), prices could face further pressure, but any escalation in regional conflict or mine strikes could quickly reverse the bearish sentiment that dominated November.",
+  "fetchedAt": "2026-11-30T15:01:43.966346+00:00",
+  "text": "ConocoPhillips rose 2.2% today as oil prices stabilized after a volatile month. U.S. crude is trading at $82.24 per barrel, and while November saw oil prices fall roughly 20% due to concerns about surplus supplies flooding the market, today's gain suggests investors are finding some ground beneath the selloff. The stock has recovered from its late-November lows, climbing about $7.65 since November 24th.\n\nThe rebound reflects conflicting forces in the oil market right now. On one hand, OPEC+ rifts and expectations of Middle East export recovery have pressured prices lower all month. On the other hand, ongoing geopolitical risks \u2014 tanker strikes in the Strait of Hormuz and continued Middle East conflict \u2014 remind markets that supply disruptions remain a real threat, which supports a floor under crude prices. With U.S. oil trading nearly $10 below global prices, there's also a domestic supply discount working into the picture for U.S.-based producers.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 287,
-    "inputTokens": 239237,
-    "outputTokens": 59559,
-    "estimatedCostUsd": 0.537032,
-    "lastCallHour": "2026-11-30T14"
+    "callsThisMonth": 288,
+    "inputTokens": 240108,
+    "outputTokens": 59782,
+    "estimatedCostUsd": 0.539018,
+    "lastCallHour": "2026-11-30T15"
   }
 }

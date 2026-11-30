@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-11-30T14:01:56.789945+00:00",
-  "text": "Marathon Petroleum bounced back 3.9% today after a brutal five-day slide that wiped out 6% of its value. The rally comes as oil refineries are running at a very high 97.5% capacity, and crude inventories remain elevated at 692 million barrels\u2014meaning there's steady demand for refining work even as oil prices have weakened. Oil's steep November decline (down roughly 20% for the month) had hammered refiner margins, but today's rebound suggests the market found a floor or saw some stabilizing factor.\n\nThe backdrop remains genuinely messy: OPEC+ is fracturing over production policy, shipping through the Strait of Hormuz is under threat from Iranian-backed attacks, and there's talk of a potential oil supply surplus emerging next year if Middle East exports recover. For a refiner, lower oil prices are double-edged\u2014worse margins on the crude they buy, but cheaper feedstock. The 97.5% utilization rate suggests MPC is running full tilt to capture whatever margin exists, which may be why today's modest oil price uptick sparked a decent stock bounce after last week's selloff.",
+  "fetchedAt": "2026-11-30T15:02:50.515675+00:00",
+  "text": "Marathon Petroleum rallied 2.3% today, bouncing back after a brutal two-week decline that saw the stock lose 11%. The recovery appears tied to oil prices stabilizing and refineries running at very high capacity (97.5%) even as crude inventories remain elevated\u2014suggesting demand is holding up despite the month-long selloff in energy prices. Today's move reverses some of last week's sharp losses, though the stock remains well below where it was two weeks ago.\n\nThe November price collapse for oil (down roughly 20% for the month) has pressured refiners as margins tighten when crude gets cheaper faster than refined products sell down. However, geopolitical friction in the Middle East\u2014tanker strikes in the Strait of Hormuz and ongoing regional conflict\u2014is creating uncertainty about future supply disruptions, which may be keeping some buyers in the energy sector from abandoning it entirely.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 288,
-    "inputTokens": 257161,
-    "outputTokens": 63000,
-    "estimatedCostUsd": 0.572161,
-    "lastCallHour": "2026-11-30T14"
+    "callsThisMonth": 289,
+    "inputTokens": 258095,
+    "outputTokens": 63195,
+    "estimatedCostUsd": 0.57407,
+    "lastCallHour": "2026-11-30T15"
   }
 }
