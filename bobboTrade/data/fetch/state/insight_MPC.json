@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-11-29T22:06:26.435028+00:00",
-  "text": "Marathon's stock bounced 3.9% today, recovering some of the sharp 12.8% drop over the past two weeks. The rebound likely reflects relief that oil prices haven't collapsed further despite November's selloff\u2014crude is holding around $82 per barrel domestically and $91.80 globally\u2014and that U.S. refineries are running at 97.5% capacity, keeping demand for processed fuel strong. After falling nearly $22 in five trading days, the stock may simply have found technical support.\n\nThe broader context is messier for refiners: oil prices have sold off because traders expect Middle East supply to recover soon, which would pressure margins. But ongoing geopolitical tension\u2014Saudi strikes on Houthis, U.S.-Iran friction over the USS Abraham Lincoln incident\u2014keeps that recovery uncertain. Meanwhile, a massive new refinery (Dangote in Africa) is coming to market, adding long-term competitive pressure on global refining capacity and margins.",
+  "fetchedAt": "2026-11-30T03:56:48.765250+00:00",
+  "text": "Marathon Petroleum stock jumped nearly 4% today, bouncing back after a brutal two-week slide of nearly 13%. The rebound came as a third tanker struck a naval mine in the Strait of Hormuz, reigniting concerns about Middle East supply disruptions and pushing oil prices higher\u2014US crude closed around $82 per barrel today. For a refiner like Marathon, tighter crude supplies and higher oil prices typically narrow the profit margins they earn from turning crude into gasoline and diesel, but the market appears to be pricing in enough supply-chain risk that investors are rotating back into energy stocks.\n\nThe broader context: oil prices have been falling through November as traders bet on a glut of Middle Eastern exports emerging in coming months, which had dragged refinery stocks down along with crude. These geopolitical tensions and new warnings of ongoing regional conflict are now challenging that bullish supply narrative, pulling the stock up off its lows\u2014though it remains well below where it was two weeks ago.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 285,
-    "inputTokens": 254355,
-    "outputTokens": 62271,
-    "estimatedCostUsd": 0.56571,
-    "lastCallHour": "2026-11-29T22"
+    "callsThisMonth": 286,
+    "inputTokens": 255289,
+    "outputTokens": 62484,
+    "estimatedCostUsd": 0.567709,
+    "lastCallHour": "2026-11-30T03"
   }
 }
