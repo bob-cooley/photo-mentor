@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-11-30T18:01:10.871883+00:00",
-  "text": "ConocoPhillips rose 1.4% today after three days of decline, riding a modest recovery in oil prices as November closed out. The stock had fallen 2.5% over the past two weeks amid a broader monthly selloff\u2014oil prices are down roughly 20% for November despite today's small uptick. The recovery appears tied to shifting geopolitical risk: a third tanker hit a naval mine in the Strait of Hormuz, and there are growing worries that an Iran war could disrupt the expected return of surplus oil supply that had driven prices down earlier in the month.\n\nUnderlying the week-to-week chop is a real tension between two forces. OPEC cohesion is fracturing (Iraq eyeing an exit, the UAE already gone), and the market had priced in an oil glut by year-end, pushing prices lower. But military incidents in the Persian Gulf\u2014a critical chokepoint for global oil\u2014and war risk keep threatening to reverse that narrative, creating sharp swings for energy stocks betting on where supply actually lands.",
+  "fetchedAt": "2026-11-30T19:02:42.456338+00:00",
+  "text": "COP shares rebounded 1.37% today, recouping some of the losses from earlier in the week, as oil prices steadied after a rough November. US crude is trading at $82.24 per barrel and Brent at $91.80, still down sharply for the month (roughly 20% lower) as traders worry about an impending surplus of Middle East oil now that production may be stabilizing. The stock had fallen 2.5% over two weeks as these surplus concerns weighed on the sector, but today's modest recovery reflects a bit of stabilization and some relief that geopolitical tensions\u2014including reports of tankers hitting mines in the Strait of Hormuz\u2014could still disrupt that supply picture.\n\nThe broader context is genuine uncertainty at OPEC. Iraq is reportedly considering leaving the group, following the UAE's exit earlier in the year, which has raised questions about OPEC's ability to coordinate production cuts to support prices. That fracturing, combined with early-November climate talks that failed to address fossil fuels, creates a mixed backdrop: energy demand is not collapsing, but the supply-side dynamics that have supported oil prices are becoming shakier.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 291,
-    "inputTokens": 242718,
-    "outputTokens": 60438,
-    "estimatedCostUsd": 0.544908,
-    "lastCallHour": "2026-11-30T18"
+    "callsThisMonth": 292,
+    "inputTokens": 243586,
+    "outputTokens": 60694,
+    "estimatedCostUsd": 0.547056,
+    "lastCallHour": "2026-11-30T19"
   }
 }
