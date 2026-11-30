@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-11-30T03:56:20.722943+00:00",
-  "text": "ConocoPhillips rose 1.3% today as oil prices stabilized following a week of geopolitical turbulence in the Middle East. A series of tanker strikes and military escalations in the Strait of Hormuz\u2014a critical shipping chokepoint for global oil\u2014have reminded markets that supply disruptions remain a real risk, undercutting the pessimism that sent the stock down 2.3% over the past two weeks. With US crude around $82 and global oil at $91, the company benefits when shipping tensions keep the floor under prices.\n\nThe rebound also reflects a shift in trader sentiment: earlier this week, expectations of a glut of returning Middle Eastern oil pushed prices lower, but the latest naval incidents have made that surplus scenario less certain. Oil refiners and producers like this one profit when geopolitical friction maintains price support, even as climate talks (which concluded on the 26th) continue to highlight long-term headwinds to fossil fuel demand.",
+  "fetchedAt": "2026-11-30T13:02:30.750364+00:00",
+  "text": "ConocoPhillips rose 1.3% today as oil markets recovered slightly from November's steep decline. The stock had fallen 2.3% over the past two weeks as crude prices\u2014Brent at $91.80 and U.S. crude at $82.24\u2014suffered their worst month since June, dropping about 20% as OPEC+ rifts signaled potential oversupply. Today's modest gain reflects some stabilization after that selling pressure, though prices remain well below where they were a month ago.\n\nThe recovery is fragile, caught between two opposing forces. Supply concerns from ongoing Middle East tensions\u2014including Iranian mines hitting tankers in the Strait of Hormuz and Houthi attacks on shipping\u2014push prices higher, but those gains are being offset by expectations that Middle Eastern oil exports will soon flood back online, ending months of tight supply. This tug-of-war, combined with the collapse of fossil-fuel language at climate talks over the weekend, leaves oil explorers and producers facing an uncertain near-term outlook.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 285,
-    "inputTokens": 237493,
-    "outputTokens": 59089,
-    "estimatedCostUsd": 0.532938,
-    "lastCallHour": "2026-11-30T03"
+    "callsThisMonth": 286,
+    "inputTokens": 238365,
+    "outputTokens": 59317,
+    "estimatedCostUsd": 0.53495,
+    "lastCallHour": "2026-11-30T13"
   }
 }
