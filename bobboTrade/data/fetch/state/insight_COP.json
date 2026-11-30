@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-11-30T17:01:19.265587+00:00",
-  "text": "ConocoPhillips rose 1.5% today after bouncing back from a rough November. Oil prices have been under pressure all month\u2014down about 20% as OPEC+ fractures and markets bet on supply returning to normal in the Middle East\u2014but the stock has recovered over the past week as traders appear to have priced in the downside. The tanker strikes in the Strait of Hormuz and ongoing conflict in the region add a floor under oil prices by keeping shipping lanes risky and unpredictable.\n\nThe broader dynamic is a tug-of-war: weaker demand and OPEC disagreements pushing prices lower, but geopolitical risk in the Persian Gulf keeping them from falling further. The gap between U.S. oil ($82/barrel) and global oil ($92/barrel) reflects that uncertainty\u2014buyers worry about losing Middle East supply despite current gluts elsewhere.",
+  "fetchedAt": "2026-11-30T18:01:10.871883+00:00",
+  "text": "ConocoPhillips rose 1.4% today after three days of decline, riding a modest recovery in oil prices as November closed out. The stock had fallen 2.5% over the past two weeks amid a broader monthly selloff\u2014oil prices are down roughly 20% for November despite today's small uptick. The recovery appears tied to shifting geopolitical risk: a third tanker hit a naval mine in the Strait of Hormuz, and there are growing worries that an Iran war could disrupt the expected return of surplus oil supply that had driven prices down earlier in the month.\n\nUnderlying the week-to-week chop is a real tension between two forces. OPEC cohesion is fracturing (Iraq eyeing an exit, the UAE already gone), and the market had priced in an oil glut by year-end, pushing prices lower. But military incidents in the Persian Gulf\u2014a critical chokepoint for global oil\u2014and war risk keep threatening to reverse that narrative, creating sharp swings for energy stocks betting on where supply actually lands.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 290,
-    "inputTokens": 241850,
-    "outputTokens": 60207,
-    "estimatedCostUsd": 0.542885,
-    "lastCallHour": "2026-11-30T17"
+    "callsThisMonth": 291,
+    "inputTokens": 242718,
+    "outputTokens": 60438,
+    "estimatedCostUsd": 0.544908,
+    "lastCallHour": "2026-11-30T18"
   }
 }

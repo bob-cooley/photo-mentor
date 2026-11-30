@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-11-30T17:02:25.565782+00:00",
-  "text": "MPC rose 2.45% today, bouncing back after a brutal two-week slide of 11%. The recovery came on the same day oil prices edged higher and refineries continued running at very high capacity (97.5%), but the broader picture is that crude fell nearly 20% in November as markets bet on OPEC+ fractures and a coming oil supply surplus from Middle East recovery. That month-long decline hammered the stock hard, and today's gain appears to be a modest technical rebound rather than a shift in that bearish trend.\n\nThe geopolitical noise\u2014tanker mine strikes in the Strait of Hormuz and ongoing Iran-backed attacks\u2014hasn't been enough to offset the supply-glut narrative dominating November. With oil inventories full (692 million barrels in storage) and refineries already maxed out, there's limited near-term upside for a refiner even if shipping lanes stay volatile.",
+  "fetchedAt": "2026-11-30T18:02:46.752904+00:00",
+  "text": "Marathon Petroleum bounced 2.3% today, reversing a sharp four-day decline that had taken the stock down 11% in two weeks. The rebound came as oil markets stabilized on November 30th amid conflicting signals\u2014while crude prices fell roughly 20% for the month on expectations of Middle East supply recovery, fresh geopolitical tensions (a third tanker hit by a mine in the Strait of Hormuz, ongoing Houthi strikes) and talk of OPEC fracturing kept downside in check. With U.S. refineries running at 97.5% capacity and oil storage relatively high, the stock's recovery appears tied to the halt in oil's November selloff rather than any company-specific catalyst.\n\nThe two-week decline reflects a broader rotation out of refining stocks as markets priced in a potential oil supply glut from the Middle East. Today's bounce suggests traders found a floor, at least temporarily, as geopolitical risks and OPEC cohesion concerns remind the market that surplus supply is far from guaranteed.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 291,
-    "inputTokens": 259963,
-    "outputTokens": 63638,
-    "estimatedCostUsd": 0.578153,
-    "lastCallHour": "2026-11-30T17"
+    "callsThisMonth": 292,
+    "inputTokens": 260895,
+    "outputTokens": 63868,
+    "estimatedCostUsd": 0.580235,
+    "lastCallHour": "2026-11-30T18"
   }
 }
