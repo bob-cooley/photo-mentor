@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-11-30T20:01:45.290794+00:00",
-  "text": "Marathon Petroleum stock rose 1.9% today, recouping some of last week's sharp 11.6% decline. The bounce came as oil prices stabilized after a brutal month\u2014crude fell sharply in November on expectations that Middle East supply would recover once regional tensions eased. Today's modest gain likely reflects investor relief that the worst of the selloff may be behind the stock, though crude prices remain under pressure and refineries are running near full capacity (97.5%), leaving limited upside from volume growth.\n\nThe bigger picture is that refiners like Marathon face conflicting winds. On one hand, oil prices are lower, which can help refining margins if they don't fall too fast. On the other hand, the November oil rout was driven by expectations of looming supply surpluses\u2014the opposite environment for a refiner's profitability. Ongoing Middle East tensions (tanker strikes, Houthi attacks, OPEC rifts) add uncertainty, but investors appear to be betting that the worst of the crude price shock is priced in.",
+  "fetchedAt": "2026-11-30T21:01:49.931124+00:00",
+  "text": "Marathon Petroleum bounced back today, gaining over 3%, after losing roughly 10% over the past two weeks. The recovery comes as U.S. crude fell to $82 per barrel\u2014its worst month since March 2020\u2014but refinery utilization remains elevated at 97.5%, supporting margins. With oil prices depressed by expectations of a supply surplus, refiners like Marathon can still profit when crude inputs are cheap and they're running at full capacity.\n\nThe stock's two-week decline and today's modest rebound reflect a tug-of-war between headwinds and tailwinds. Lower oil prices crimp the value of refined products on the market, but geopolitical risks in the Middle East\u2014tanker strikes in the Strait of Hormuz and ongoing regional conflict\u2014create uncertainty about whether that expected surplus will actually materialize, keeping some floor under energy shares.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 294,
-    "inputTokens": 262752,
-    "outputTokens": 64311,
-    "estimatedCostUsd": 0.584307,
-    "lastCallHour": "2026-11-30T20"
+    "callsThisMonth": 295,
+    "inputTokens": 263674,
+    "outputTokens": 64503,
+    "estimatedCostUsd": 0.586189,
+    "lastCallHour": "2026-11-30T21"
   }
 }

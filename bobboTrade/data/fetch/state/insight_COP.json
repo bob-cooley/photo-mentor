@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-11-30T20:01:17.404222+00:00",
-  "text": "ConocoPhillips rose 1.4% today to close at $138.75, recovering modestly from a broader two-week decline. The bounce aligns with stabilizing oil prices\u2014US crude held at $82.24 per barrel after falling sharply in November\u2014and reassurance from OPEC's Saudi Energy Minister that the cartel remains intact despite Iraq's potential exit and the UAE's earlier departure. These statements suggest the worst-case scenario of a complete OPEC breakdown may be off the table, at least for now.\n\nThe stock's recovery also reflects growing tension around Middle Eastern shipping: a third tanker hit a naval mine in the Strait of Hormuz this week, a critical chokepoint for global oil exports. While oil prices have fallen this month on expectations of supply surplus, any escalation in regional conflict or blockade could quickly reverse that surplus and tighten markets again\u2014something energy investors were pricing in with today's small rebound.",
+  "fetchedAt": "2026-11-30T21:01:18.754483+00:00",
+  "text": "ConocoPhillips rose 1.2% today to close at $138.49, bouncing back after a rough two weeks that saw the stock drop 2.7% from late November. The recovery comes as oil prices stabilized\u2014U.S. crude closed the month at $82.24 a barrel after posting its worst monthly performance since March 2020 in November. While the broader energy sector faced headwinds from falling crude prices and concerns about global oil oversupply, today's modest gain suggests some steadying in investor sentiment as the month turned.\n\nThe oil market remains unsettled by conflicting forces. Shipping incidents in the Strait of Hormuz and ongoing Middle East tensions had traders watching for supply disruptions, but those concerns were outweighed by expectations of rising oil supply coming online as regional conflicts ease. OPEC's stability has also come into question with reports of members considering exits, adding to downward pressure on prices through late November. For a major oil producer like ConocoPhillips, the stock's recovery today appears to reflect a floor being found after weeks of crude weakness, rather than any new bullish catalyst.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 293,
-    "inputTokens": 244447,
-    "outputTokens": 60902,
-    "estimatedCostUsd": 0.548957,
-    "lastCallHour": "2026-11-30T20"
+    "callsThisMonth": 294,
+    "inputTokens": 245305,
+    "outputTokens": 61150,
+    "estimatedCostUsd": 0.551055,
+    "lastCallHour": "2026-11-30T21"
   }
 }
