@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-11-30T13:03:29.330377+00:00",
-  "text": "Marathon Petroleum stock bounced back 3.9% today after a brutal five-day selloff that wiped out 6% of its value through November 25th. The timing aligns with oil price volatility and conflicting signals in the energy market: while Brent crude is on track for a 20% monthly decline due to OPEC+ tensions and expectations of surplus supply, geopolitical risks in the Middle East\u2014a third tanker hitting a mine in the Strait of Hormuz and ongoing Iran-backed attacks\u2014are creating uncertainty that could disrupt that surplus. Refineries are running at 97.5% capacity with healthy product inventories, so the bounce likely reflects traders reassessing whether Middle East supply disruptions could offset the downward pressure from the monthly oil price slump.\n\nThe two-week decline reflects a classic refiner squeeze: oil prices fell sharply in November, but the geopolitical tail-risks (shipping hazards, regional conflict) are preventing a clean move lower that would let refiners lock in margin gains. Today's rally suggests the market is pricing in renewed concern about supply tightness from these Middle East risks after earlier in the week betting more heavily on the surplus-supply story.",
+  "fetchedAt": "2026-11-30T14:01:56.789945+00:00",
+  "text": "Marathon Petroleum bounced back 3.9% today after a brutal five-day slide that wiped out 6% of its value. The rally comes as oil refineries are running at a very high 97.5% capacity, and crude inventories remain elevated at 692 million barrels\u2014meaning there's steady demand for refining work even as oil prices have weakened. Oil's steep November decline (down roughly 20% for the month) had hammered refiner margins, but today's rebound suggests the market found a floor or saw some stabilizing factor.\n\nThe backdrop remains genuinely messy: OPEC+ is fracturing over production policy, shipping through the Strait of Hormuz is under threat from Iranian-backed attacks, and there's talk of a potential oil supply surplus emerging next year if Middle East exports recover. For a refiner, lower oil prices are double-edged\u2014worse margins on the crude they buy, but cheaper feedstock. The 97.5% utilization rate suggests MPC is running full tilt to capture whatever margin exists, which may be why today's modest oil price uptick sparked a decent stock bounce after last week's selloff.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 287,
-    "inputTokens": 256225,
-    "outputTokens": 62746,
-    "estimatedCostUsd": 0.569955,
-    "lastCallHour": "2026-11-30T13"
+    "callsThisMonth": 288,
+    "inputTokens": 257161,
+    "outputTokens": 63000,
+    "estimatedCostUsd": 0.572161,
+    "lastCallHour": "2026-11-30T14"
   }
 }

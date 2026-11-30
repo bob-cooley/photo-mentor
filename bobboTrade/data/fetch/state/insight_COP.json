@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-11-30T13:02:30.750364+00:00",
-  "text": "ConocoPhillips rose 1.3% today as oil markets recovered slightly from November's steep decline. The stock had fallen 2.3% over the past two weeks as crude prices\u2014Brent at $91.80 and U.S. crude at $82.24\u2014suffered their worst month since June, dropping about 20% as OPEC+ rifts signaled potential oversupply. Today's modest gain reflects some stabilization after that selling pressure, though prices remain well below where they were a month ago.\n\nThe recovery is fragile, caught between two opposing forces. Supply concerns from ongoing Middle East tensions\u2014including Iranian mines hitting tankers in the Strait of Hormuz and Houthi attacks on shipping\u2014push prices higher, but those gains are being offset by expectations that Middle Eastern oil exports will soon flood back online, ending months of tight supply. This tug-of-war, combined with the collapse of fossil-fuel language at climate talks over the weekend, leaves oil explorers and producers facing an uncertain near-term outlook.",
+  "fetchedAt": "2026-11-30T14:01:26.126321+00:00",
+  "text": "ConocoPhillips rose 1.3% today as oil prices stabilized after a volatile week. The stock had fallen 2.3% over the previous two weeks amid a broader November selloff in crude\u2014Brent oil fell roughly 20% for the month as markets grew confident that Middle East supply disruptions would ease and global oil surpluses would return. Today's bounce reflects a modest recovery in both U.S. crude (at $82/barrel) and global prices (at $91.80/barrel), along with renewed geopolitical risk: a third tanker struck a naval mine in the Strait of Hormuz this week, and ongoing regional conflict between Saudi-led forces and Iran-backed Houthi groups continues to threaten shipping lanes and supply stability.\n\nThe underlying tension for energy stocks remains unresolved\u2014markets are caught between structural supply recovery and persistent Middle East risk. If supply disruptions fade and OPEC+ coordination weakens (as recent rifts suggest), prices could face further pressure, but any escalation in regional conflict or mine strikes could quickly reverse the bearish sentiment that dominated November.",
   "status": "ok",
   "usage": {
     "month": "2026-11",
-    "callsThisMonth": 286,
-    "inputTokens": 238365,
-    "outputTokens": 59317,
-    "estimatedCostUsd": 0.53495,
-    "lastCallHour": "2026-11-30T13"
+    "callsThisMonth": 287,
+    "inputTokens": 239237,
+    "outputTokens": 59559,
+    "estimatedCostUsd": 0.537032,
+    "lastCallHour": "2026-11-30T14"
   }
 }
