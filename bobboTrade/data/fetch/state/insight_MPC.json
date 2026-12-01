@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-01T19:01:59.869674+00:00",
-  "text": "Marathon Petroleum stock jumped 1.88% today, extending a sharp recovery from lows hit earlier this week. The move follows a geopolitical flare-up: Houthis fired cruise missiles at Riyadh on December 1st, escalating Middle East tensions and raising the risk of disruption to global oil supplies. For a refiner, this kind of threat to supply chains and potential price volatility can be supportive, since it creates uncertainty that can keep energy costs elevated and spreads wider.\n\nThe stock's rebound from a 5.86% two-week decline also reflects a reversal in the broader oil narrative. Through late November, U.S. crude fell sharply on expectations that Middle East production would ramp back up, flooding markets with surplus supply\u2014a headwind for refinery margins. The military escalation has thrown that bullish supply outlook into doubt, which may be enough to stabilize energy prices and refiner profitability after weeks of weakness.",
+  "fetchedAt": "2026-12-01T20:02:03.676456+00:00",
+  "text": "Marathon Petroleum stock rose 2.3% today, bouncing back sharply after a five-day slump that had knocked it down 5.5% over two weeks. The recovery tracks a reversal in oil market sentiment: crude prices have plummeted this month\u2014posting their worst monthly performance since March 2020\u2014but escalating geopolitical risk in the Middle East, including fresh Houthi missile strikes toward Saudi Arabia and reports of additional tanker mine strikes in the Strait of Hormuz, has reminded traders that supply disruptions remain a real threat despite the recent selloff.\n\nThe rebound also reflects tighter refinery economics underneath the surface. U.S. refineries are running at 97.5% capacity with crude inventories at a moderate 692 million barrels, meaning any sustained supply shock from Iran-linked attacks or OPEC cohesion breaks would immediately tighten margins for processors like Marathon. The market had priced in a glut; today's headlines suggest that glut isn't guaranteed.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 7,
-    "inputTokens": 6512,
-    "outputTokens": 1542,
-    "estimatedCostUsd": 0.014222,
-    "lastCallHour": "2026-12-01T19"
+    "callsThisMonth": 8,
+    "inputTokens": 7442,
+    "outputTokens": 1765,
+    "estimatedCostUsd": 0.016267,
+    "lastCallHour": "2026-12-01T20"
   }
 }

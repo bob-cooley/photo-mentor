@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-01T19:01:30.066707+00:00",
-  "text": "ConocoPhillips rose 1.4% today as oil prices rebounded sharply on escalating geopolitical tensions in the Middle East. Houthi cruise missile attacks on Saudi Arabia and reports of additional tankers hitting mines in the Strait of Hormuz spooked markets this morning, pushing crude prices higher despite last month's steep selloff. For an oil producer like ConocoPhillips, higher crude prices directly improve profit margins on barrels they extract and sell.\n\nThe stock's climb extends a steady four-day rally that began right after U.S. oil slumped to its worst month since March 2020 in late November. That selloff had priced in expectations of surplus supply once Middle Eastern exports recovered; today's geopolitical flare-up has reversed that narrative, at least temporarily, reminding markets that war risk remains a live factor in oil markets.",
+  "fetchedAt": "2026-12-01T20:01:22.674737+00:00",
+  "text": "ConocoPhillips rose 1.5% today as oil prices stabilized following weeks of decline. US crude has lost significant ground in November (the worst monthly drop since March 2020), but today's move higher reflects a shift in sentiment: escalating geopolitical tensions\u2014including Houthi missile strikes toward Saudi Arabia and reports of a third tanker hitting a mine in the Strait of Hormuz\u2014are raising concerns that Middle East oil exports may not recover as quickly as recent weeks had suggested. With Brent crude at $91.80 and persistent supply-chain disruption risks, oil majors like ConocoPhillips are rebounding after the sell-off.\n\nThe stock also sits at the top of a steady climb over the past week, up roughly 6% since late November as the market recalibrates. Earlier optimism about a coming oil surplus\u2014which drove prices down\u2014is running into the reality of geopolitical instability in one of the world's most critical energy corridors, adding a floor under crude valuations and supporting energy sector recovery.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 7,
-    "inputTokens": 6076,
-    "outputTokens": 1474,
-    "estimatedCostUsd": 0.013446,
-    "lastCallHour": "2026-12-01T19"
+    "callsThisMonth": 8,
+    "inputTokens": 6944,
+    "outputTokens": 1707,
+    "estimatedCostUsd": 0.015479,
+    "lastCallHour": "2026-12-01T20"
   }
 }
