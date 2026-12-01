@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-01T15:03:27.042932+00:00",
-  "text": "Marathon Petroleum stock jumped 3.4% today, reversing most of its two-week decline, as oil prices stabilized and refinery margins improved. U.S. crude climbed to $82.24 a barrel today after posting its biggest monthly loss in November, while U.S. refineries are running at 97.5% capacity \u2014 near maximum utilization. With tight refinery operations and crude prices holding, the company's ability to convert cheap oil into fuel products becomes more profitable, which typically lifts refiner stocks sharply on these kinds of days.\n\nThe move also reflects relief that Middle East supply disruptions aren't worsening yet. Despite Houthi missile attacks on Saudi Arabia and a third tanker hitting a mine in the Strait of Hormuz, global oil markets priced in expectations of Middle East supply recovery in coming months \u2014 which had pushed crude down in November. Today's rebound suggests investors are stepping back in, treating the geopolitical risks as manageable rather than a supply cliff, which removes pressure on prices and steadies the refining margin story.",
+  "fetchedAt": "2026-12-01T16:00:57.290918+00:00",
+  "text": "Marathon Petroleum rallied 3.3% today, reversing a two-week downtrend, as oil prices stabilized after November's sharp losses and geopolitical tensions resurfaced in the Middle East. U.S. crude sits at $82/barrel after posting its biggest monthly loss since March 2020, but fresh reports of Houthi missile strikes on Saudi Arabia and a third tanker hitting a mine in the Strait of Hormuz signaled renewed supply-chain risk\u2014the kind of disruption that typically tightens refined products markets and lifts refiner margins. With U.S. refineries running at 97.5% capacity, any perceived threat to crude flows can improve the spread between crude input costs and finished fuel prices, benefiting processors like this company.\n\nThe move also comes as market expectations that have shifted. Late November saw investors price in a coming surplus of Middle East oil once supply recovered; today's escalation headlines appear to have dampened those surplus expectations, at least for now, keeping crude underpinned and refinery economics more attractive than they looked a few days ago.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 3,
-    "inputTokens": 2792,
-    "outputTokens": 653,
-    "estimatedCostUsd": 0.006057,
-    "lastCallHour": "2026-12-01T15"
+    "callsThisMonth": 4,
+    "inputTokens": 3722,
+    "outputTokens": 891,
+    "estimatedCostUsd": 0.008177,
+    "lastCallHour": "2026-12-01T16"
   }
 }
