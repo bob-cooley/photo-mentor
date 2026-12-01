@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-01T16:00:57.290918+00:00",
-  "text": "Marathon Petroleum rallied 3.3% today, reversing a two-week downtrend, as oil prices stabilized after November's sharp losses and geopolitical tensions resurfaced in the Middle East. U.S. crude sits at $82/barrel after posting its biggest monthly loss since March 2020, but fresh reports of Houthi missile strikes on Saudi Arabia and a third tanker hitting a mine in the Strait of Hormuz signaled renewed supply-chain risk\u2014the kind of disruption that typically tightens refined products markets and lifts refiner margins. With U.S. refineries running at 97.5% capacity, any perceived threat to crude flows can improve the spread between crude input costs and finished fuel prices, benefiting processors like this company.\n\nThe move also comes as market expectations that have shifted. Late November saw investors price in a coming surplus of Middle East oil once supply recovered; today's escalation headlines appear to have dampened those surplus expectations, at least for now, keeping crude underpinned and refinery economics more attractive than they looked a few days ago.",
+  "fetchedAt": "2026-12-01T17:01:52.776160+00:00",
+  "text": "Today's stock price jumped 2.4% after falling nearly 5% over the past two weeks, driven by a sharp reversal in oil market sentiment. Fresh geopolitical risk \u2014 Iran-backed Houthis firing cruise missiles toward Saudi Arabia and a third tanker striking a naval mine in the Strait of Hormuz \u2014 has abruptly challenged the narrative of falling oil prices and recovering supply that had dominated late November. US crude sits at $82/barrel, but the escalation in Middle East conflict has created uncertainty about whether global supply will actually recover as expected, lifting energy stocks that had been beaten down during the month's selloff.\n\nThe refiner is also benefiting from historically tight operating conditions: US refineries are running at 97.5% capacity, the highest practical utilization rate, while oil in storage remains lean at 692 million barrels. These factors support margins if geopolitical risk keeps crude prices elevated or volatile rather than drifting steadily lower as November's trend suggested.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 4,
-    "inputTokens": 3722,
-    "outputTokens": 891,
-    "estimatedCostUsd": 0.008177,
-    "lastCallHour": "2026-12-01T16"
+    "callsThisMonth": 5,
+    "inputTokens": 4652,
+    "outputTokens": 1106,
+    "estimatedCostUsd": 0.010182,
+    "lastCallHour": "2026-12-01T17"
   }
 }
