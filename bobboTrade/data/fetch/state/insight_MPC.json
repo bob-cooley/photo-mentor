@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-01T20:02:03.676456+00:00",
-  "text": "Marathon Petroleum stock rose 2.3% today, bouncing back sharply after a five-day slump that had knocked it down 5.5% over two weeks. The recovery tracks a reversal in oil market sentiment: crude prices have plummeted this month\u2014posting their worst monthly performance since March 2020\u2014but escalating geopolitical risk in the Middle East, including fresh Houthi missile strikes toward Saudi Arabia and reports of additional tanker mine strikes in the Strait of Hormuz, has reminded traders that supply disruptions remain a real threat despite the recent selloff.\n\nThe rebound also reflects tighter refinery economics underneath the surface. U.S. refineries are running at 97.5% capacity with crude inventories at a moderate 692 million barrels, meaning any sustained supply shock from Iran-linked attacks or OPEC cohesion breaks would immediately tighten margins for processors like Marathon. The market had priced in a glut; today's headlines suggest that glut isn't guaranteed.",
+  "fetchedAt": "2026-12-01T21:02:16.302710+00:00",
+  "text": "The stock rose 2.2% today as oil prices stabilized and refinery operations remained near full capacity. US crude oil sits at $82.24 per barrel after November's sharp selloff, and US refineries are running at 97.5% capacity with strong fuel inventories\u2014a healthy backdrop for Marathon's refining margins. The recovery follows a brutal two-week decline triggered by November's oil crash as traders priced in a potential surplus of Middle Eastern crude once exports normalize.\n\nGeopolitical risk remains a live factor: Houthi missile attacks on Saudi Arabia, tanker strikes in the Strait of Hormuz, and signs of OPEC strain could disrupt that expected surplus at any moment, keeping oil price volatility high. For a refiner like Marathon, stable or rising oil costs combined with full-capacity operations create better earnings conditions than the sharp price declines that drove the stock down 5.5% over the past two weeks.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 8,
-    "inputTokens": 7442,
-    "outputTokens": 1765,
-    "estimatedCostUsd": 0.016267,
-    "lastCallHour": "2026-12-01T20"
+    "callsThisMonth": 9,
+    "inputTokens": 8372,
+    "outputTokens": 1971,
+    "estimatedCostUsd": 0.018227,
+    "lastCallHour": "2026-12-01T21"
   }
 }
