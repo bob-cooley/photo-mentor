@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-01T15:02:07.121599+00:00",
-  "text": "ConocoPhillips rose 1.42% today, closing at $140.45, as geopolitical tension in the Middle East shifted market sentiment. The escalation of Houthi attacks toward Saudi Arabia\u2014occurring as a broader Iran-backed conflict disrupts regional energy supplies\u2014lifted oil prices and reduced concerns about an impending surplus of crude that had weighed on the sector in recent weeks. This reversal of the bearish supply outlook reversed the stock's earlier weakness; it had dropped only 0.05% over two weeks despite U.S. crude posting its worst month since March 2020.\n\nThe move reflects a classic energy market dynamic: when Middle East disruptions loom larger, the risk of supply shortages outweighs near-term demand concerns, supporting prices and benefiting producers like ConocoPhillips. Reports of tanker strikes in the Strait of Hormuz and questions about OPEC stability compound the uncertainty around future supply, shifting investor focus away from the November sell-off driven by expectations of rising production and toward geopolitical risk.",
+  "fetchedAt": "2026-12-01T16:06:30.831770+00:00",
+  "text": "ConocoPhillips jumped 1.9% today as oil prices stabilized and geopolitical tensions in the Middle East flared again. The stock has climbed $8.94 (6.8%) over the past week, tracking a steady recovery in crude\u2014US oil is now at $82.24 per barrel after November's sharp selloff. Today's move coincides with fresh reports of Houthi missile attacks on Saudi Arabia and a third tanker hitting a naval mine in the Strait of Hormuz, both reminders that regional conflict still poses real supply risks to global energy markets.\n\nThe underlying story is a shift in what investors are pricing into oil. Late November saw crude sell off heavily as traders bet the Iran-Israel war wouldn't disrupt Middle East exports enough to prevent an oil surplus. But escalating attacks and shipping disruptions are now pushing back against that optimism, steadying prices and supporting energy stocks after a bruising month.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 3,
-    "inputTokens": 2604,
-    "outputTokens": 689,
-    "estimatedCostUsd": 0.006049,
-    "lastCallHour": "2026-12-01T15"
+    "callsThisMonth": 4,
+    "inputTokens": 3472,
+    "outputTokens": 895,
+    "estimatedCostUsd": 0.007947,
+    "lastCallHour": "2026-12-01T16"
   }
 }
