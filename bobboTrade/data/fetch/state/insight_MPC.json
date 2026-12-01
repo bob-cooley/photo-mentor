@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-01T17:01:52.776160+00:00",
-  "text": "Today's stock price jumped 2.4% after falling nearly 5% over the past two weeks, driven by a sharp reversal in oil market sentiment. Fresh geopolitical risk \u2014 Iran-backed Houthis firing cruise missiles toward Saudi Arabia and a third tanker striking a naval mine in the Strait of Hormuz \u2014 has abruptly challenged the narrative of falling oil prices and recovering supply that had dominated late November. US crude sits at $82/barrel, but the escalation in Middle East conflict has created uncertainty about whether global supply will actually recover as expected, lifting energy stocks that had been beaten down during the month's selloff.\n\nThe refiner is also benefiting from historically tight operating conditions: US refineries are running at 97.5% capacity, the highest practical utilization rate, while oil in storage remains lean at 692 million barrels. These factors support margins if geopolitical risk keeps crude prices elevated or volatile rather than drifting steadily lower as November's trend suggested.",
+  "fetchedAt": "2026-12-01T18:02:47.854801+00:00",
+  "text": "Marathon Petroleum rose 1.8% today, breaking a five-day slide that had sent the stock down 5.9% over two weeks. The rebound comes as oil prices stabilized after November's sharp selloff\u2014U.S. crude is now at $82 per barrel\u2014and as refineries operate at nearly full capacity (97.5%), which supports margins and profitability for refiners like MPC. The stock had fallen as investors worried that Middle Eastern oil exports would flood back onto the market, but escalating tensions including Houthis firing missiles at Saudi Arabia and three tankers hitting mines in the Strait of Hormuz are now reinforcing concerns that supply disruptions could persist longer than expected.\n\nThe underlying tension for refiners is real: oil sold off hard in November on expectations of surplus supply, but geopolitical risk keeps threatening those assumptions. With inventories of crude, gasoline, and diesel all relatively high, refiners benefit when crude stays stable or when war-driven supply fears keep it elevated enough to support operating margins.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 5,
-    "inputTokens": 4652,
-    "outputTokens": 1106,
-    "estimatedCostUsd": 0.010182,
-    "lastCallHour": "2026-12-01T17"
+    "callsThisMonth": 6,
+    "inputTokens": 5582,
+    "outputTokens": 1331,
+    "estimatedCostUsd": 0.012237,
+    "lastCallHour": "2026-12-01T18"
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-01T17:01:23.347817+00:00",
-  "text": "ConocoPhillips rose nearly 1.9% today as oil prices climbed sharply, with U.S. crude jumping to $82.24 per barrel and world crude at $91.80 per barrel. The catalyst was immediate: a fresh escalation in Middle East tensions as Iran-backed Houthis fired cruise missiles toward Riyadh today, reigniting geopolitical risk in a region that handles roughly a third of global seaborne oil. This reverses the downward pressure from late November, when falling oil prices had dragged the stock down despite overall market gains.\n\nThe broader context matters here\u2014oil had fallen hard in November as markets bet on a recovery in Middle East supply, but today's military action threatens that thesis. Added to existing supply disruptions like mines in the Strait of Hormuz keeping tanker traffic below prewar levels, the geopolitical risk premium has re-entered oil prices, which benefits an integrated energy producer like ConocoPhillips.",
+  "fetchedAt": "2026-12-01T18:01:33.739218+00:00",
+  "text": "ConocoPhillips rose 1.6% today as geopolitical tensions in the Middle East flared again\u2014Houthis fired cruise missiles toward Riyadh and a third tanker struck a naval mine in the Strait of Hormuz. These incidents underscore the risk that global oil supply could face fresh disruptions, which props up prices for major oil producers even as crude has posted its worst month since March 2020.\n\nThe stock has climbed nearly $8 (6%) over the past week despite broader oil weakness in November. That disconnect reflects how geopolitical risk can support energy stocks independent of near-term price trends\u2014investors are pricing in the possibility that escalating conflict could reverse the recent surplus expectations that have weighed on oil prices and sentiment in the sector.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 5,
-    "inputTokens": 4340,
-    "outputTokens": 1111,
-    "estimatedCostUsd": 0.009895,
-    "lastCallHour": "2026-12-01T17"
+    "callsThisMonth": 6,
+    "inputTokens": 5208,
+    "outputTokens": 1281,
+    "estimatedCostUsd": 0.011613,
+    "lastCallHour": "2026-12-01T18"
   }
 }
