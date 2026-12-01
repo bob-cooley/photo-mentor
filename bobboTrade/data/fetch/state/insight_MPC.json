@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-01T13:05:03.063378+00:00",
-  "text": "Marathon Petroleum bounced 3.3% today after a brutal two-week slide of over 10%, likely responding to escalating geopolitical tensions in the Middle East\u2014new Houthi missile attacks on Saudi Arabia and a third tanker hitting a naval mine in the Strait of Hormuz. These disruptions could tighten global oil supply just as markets had been pricing in a coming surplus, which temporarily reversed the downward pressure on crude prices and refiner margins.\n\nThe stock had been hammered as U.S. oil posted its biggest monthly loss since March 2020 in November, with investors betting on recovering Middle East exports flooding the market with cheap supply. Today's bounce reflects a quick repricing\u2014if geopolitical risk now keeps that surplus from materializing as readily as expected, refiners like Marathon face better economics than the past week's prices implied.",
+  "fetchedAt": "2026-12-01T14:03:52.265891+00:00",
+  "text": "Marathon Petroleum bounced 3.3% today, reversing four straight days of losses that had knocked the stock down 10% in two weeks. The rebound comes as geopolitical tensions in the Middle East flared again\u2014Houthis fired cruise missiles toward Riyadh and a third tanker struck a mine in the Strait of Hormuz\u2014events that typically tighten oil supplies and support refiner margins. While U.S. crude remains weak (down sharply in November), these supply disruption risks appear to have steadied investor concern that a flood of returning Middle Eastern oil could crush refining profits.\n\nThe timing matters: the stock had fallen alongside a November oil selloff as markets bet the Iran conflict would wind down and release pent-up supply back into the market. Today's escalation reversed that trade, at least temporarily, reminding the market that geopolitical risk to global supply remains real\u2014and that for a large refiner like this one, supply tightness is better for the bottom line than the glut investors were pricing in a few days ago.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 1,
-    "inputTokens": 931,
-    "outputTokens": 187,
-    "estimatedCostUsd": 0.001866,
-    "lastCallHour": "2026-12-01T13"
+    "callsThisMonth": 2,
+    "inputTokens": 1862,
+    "outputTokens": 420,
+    "estimatedCostUsd": 0.003962,
+    "lastCallHour": "2026-12-01T14"
   }
 }

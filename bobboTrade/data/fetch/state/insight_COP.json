@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-01T13:02:28.795712+00:00",
-  "text": "ConocoPhillips rose 1.23% today as oil prices stabilized after a sharp November decline. U.S. crude closed at $82.24 a barrel, and while that's down sharply from earlier in the year, today's move higher follows a week of recovery\u2014the stock climbed from $132.19 on November 23rd to $138.48 today. The rebound appears tied to escalating geopolitical tensions: Iran-backed Houthis fired cruise missiles at Riyadh yesterday, and a third tanker hit a naval mine in the Strait of Hormuz, both disrupting the perception of a smooth return to normal Middle East oil exports that had driven prices down in late November.\n\nThe broader context is a collision between two forces: oil prices fell hard in November as traders bet the Iran conflict would resolve and Middle East supply would normalize, but new military incidents are now challenging that optimism. With OPEC's cohesion also in question (Iraq considering exit, UAE already gone), any further supply disruption could limit the downside pressure on crude that had weighed on the stock earlier in the month.",
+  "fetchedAt": "2026-12-01T14:01:42.715180+00:00",
+  "text": "ConocoPhillips rose 1.23% today as oil prices stabilized after a sharp November decline. U.S. crude is trading at $82.24 a barrel following the month's biggest loss since March 2020, but today's gain reflects a modest rebound and renewed geopolitical risk \u2014 Iran-backed Houthis fired cruise missiles toward Riyadh, and a third tanker struck a naval mine in the Strait of Hormuz, both reminders that Middle East supply disruptions remain a real threat despite the recent sell-off.\n\nThe stock's recovery comes as investors recalibrate their oil outlook. November saw prices collapse on expectations that Middle East exports would recover and create a supply surplus, but escalating conflict and shipping disruptions now cast doubt on that view. The gap between U.S. crude ($82) and world prices ($92) reflects this uncertainty \u2014 global buyers are still pricing in supply tightness outside the U.S.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 1,
-    "inputTokens": 868,
-    "outputTokens": 248,
-    "estimatedCostUsd": 0.002108,
-    "lastCallHour": "2026-12-01T13"
+    "callsThisMonth": 2,
+    "inputTokens": 1736,
+    "outputTokens": 458,
+    "estimatedCostUsd": 0.004026,
+    "lastCallHour": "2026-12-01T14"
   }
 }
