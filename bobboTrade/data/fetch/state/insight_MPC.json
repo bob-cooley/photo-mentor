@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-01T18:02:47.854801+00:00",
-  "text": "Marathon Petroleum rose 1.8% today, breaking a five-day slide that had sent the stock down 5.9% over two weeks. The rebound comes as oil prices stabilized after November's sharp selloff\u2014U.S. crude is now at $82 per barrel\u2014and as refineries operate at nearly full capacity (97.5%), which supports margins and profitability for refiners like MPC. The stock had fallen as investors worried that Middle Eastern oil exports would flood back onto the market, but escalating tensions including Houthis firing missiles at Saudi Arabia and three tankers hitting mines in the Strait of Hormuz are now reinforcing concerns that supply disruptions could persist longer than expected.\n\nThe underlying tension for refiners is real: oil sold off hard in November on expectations of surplus supply, but geopolitical risk keeps threatening those assumptions. With inventories of crude, gasoline, and diesel all relatively high, refiners benefit when crude stays stable or when war-driven supply fears keep it elevated enough to support operating margins.",
+  "fetchedAt": "2026-12-01T19:01:59.869674+00:00",
+  "text": "Marathon Petroleum stock jumped 1.88% today, extending a sharp recovery from lows hit earlier this week. The move follows a geopolitical flare-up: Houthis fired cruise missiles at Riyadh on December 1st, escalating Middle East tensions and raising the risk of disruption to global oil supplies. For a refiner, this kind of threat to supply chains and potential price volatility can be supportive, since it creates uncertainty that can keep energy costs elevated and spreads wider.\n\nThe stock's rebound from a 5.86% two-week decline also reflects a reversal in the broader oil narrative. Through late November, U.S. crude fell sharply on expectations that Middle East production would ramp back up, flooding markets with surplus supply\u2014a headwind for refinery margins. The military escalation has thrown that bullish supply outlook into doubt, which may be enough to stabilize energy prices and refiner profitability after weeks of weakness.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 6,
-    "inputTokens": 5582,
-    "outputTokens": 1331,
-    "estimatedCostUsd": 0.012237,
-    "lastCallHour": "2026-12-01T18"
+    "callsThisMonth": 7,
+    "inputTokens": 6512,
+    "outputTokens": 1542,
+    "estimatedCostUsd": 0.014222,
+    "lastCallHour": "2026-12-01T19"
   }
 }
