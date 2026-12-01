@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-01T14:03:52.265891+00:00",
-  "text": "Marathon Petroleum bounced 3.3% today, reversing four straight days of losses that had knocked the stock down 10% in two weeks. The rebound comes as geopolitical tensions in the Middle East flared again\u2014Houthis fired cruise missiles toward Riyadh and a third tanker struck a mine in the Strait of Hormuz\u2014events that typically tighten oil supplies and support refiner margins. While U.S. crude remains weak (down sharply in November), these supply disruption risks appear to have steadied investor concern that a flood of returning Middle Eastern oil could crush refining profits.\n\nThe timing matters: the stock had fallen alongside a November oil selloff as markets bet the Iran conflict would wind down and release pent-up supply back into the market. Today's escalation reversed that trade, at least temporarily, reminding the market that geopolitical risk to global supply remains real\u2014and that for a large refiner like this one, supply tightness is better for the bottom line than the glut investors were pricing in a few days ago.",
+  "fetchedAt": "2026-12-01T15:03:27.042932+00:00",
+  "text": "Marathon Petroleum stock jumped 3.4% today, reversing most of its two-week decline, as oil prices stabilized and refinery margins improved. U.S. crude climbed to $82.24 a barrel today after posting its biggest monthly loss in November, while U.S. refineries are running at 97.5% capacity \u2014 near maximum utilization. With tight refinery operations and crude prices holding, the company's ability to convert cheap oil into fuel products becomes more profitable, which typically lifts refiner stocks sharply on these kinds of days.\n\nThe move also reflects relief that Middle East supply disruptions aren't worsening yet. Despite Houthi missile attacks on Saudi Arabia and a third tanker hitting a mine in the Strait of Hormuz, global oil markets priced in expectations of Middle East supply recovery in coming months \u2014 which had pushed crude down in November. Today's rebound suggests investors are stepping back in, treating the geopolitical risks as manageable rather than a supply cliff, which removes pressure on prices and steadies the refining margin story.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 2,
-    "inputTokens": 1862,
-    "outputTokens": 420,
-    "estimatedCostUsd": 0.003962,
-    "lastCallHour": "2026-12-01T14"
+    "callsThisMonth": 3,
+    "inputTokens": 2792,
+    "outputTokens": 653,
+    "estimatedCostUsd": 0.006057,
+    "lastCallHour": "2026-12-01T15"
   }
 }

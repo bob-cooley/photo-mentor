@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-01T14:01:42.715180+00:00",
-  "text": "ConocoPhillips rose 1.23% today as oil prices stabilized after a sharp November decline. U.S. crude is trading at $82.24 a barrel following the month's biggest loss since March 2020, but today's gain reflects a modest rebound and renewed geopolitical risk \u2014 Iran-backed Houthis fired cruise missiles toward Riyadh, and a third tanker struck a naval mine in the Strait of Hormuz, both reminders that Middle East supply disruptions remain a real threat despite the recent sell-off.\n\nThe stock's recovery comes as investors recalibrate their oil outlook. November saw prices collapse on expectations that Middle East exports would recover and create a supply surplus, but escalating conflict and shipping disruptions now cast doubt on that view. The gap between U.S. crude ($82) and world prices ($92) reflects this uncertainty \u2014 global buyers are still pricing in supply tightness outside the U.S.",
+  "fetchedAt": "2026-12-01T15:02:07.121599+00:00",
+  "text": "ConocoPhillips rose 1.42% today, closing at $140.45, as geopolitical tension in the Middle East shifted market sentiment. The escalation of Houthi attacks toward Saudi Arabia\u2014occurring as a broader Iran-backed conflict disrupts regional energy supplies\u2014lifted oil prices and reduced concerns about an impending surplus of crude that had weighed on the sector in recent weeks. This reversal of the bearish supply outlook reversed the stock's earlier weakness; it had dropped only 0.05% over two weeks despite U.S. crude posting its worst month since March 2020.\n\nThe move reflects a classic energy market dynamic: when Middle East disruptions loom larger, the risk of supply shortages outweighs near-term demand concerns, supporting prices and benefiting producers like ConocoPhillips. Reports of tanker strikes in the Strait of Hormuz and questions about OPEC stability compound the uncertainty around future supply, shifting investor focus away from the November sell-off driven by expectations of rising production and toward geopolitical risk.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 2,
-    "inputTokens": 1736,
-    "outputTokens": 458,
-    "estimatedCostUsd": 0.004026,
-    "lastCallHour": "2026-12-01T14"
+    "callsThisMonth": 3,
+    "inputTokens": 2604,
+    "outputTokens": 689,
+    "estimatedCostUsd": 0.006049,
+    "lastCallHour": "2026-12-01T15"
   }
 }
