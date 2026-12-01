@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-11-30T21:01:49.931124+00:00",
-  "text": "Marathon Petroleum bounced back today, gaining over 3%, after losing roughly 10% over the past two weeks. The recovery comes as U.S. crude fell to $82 per barrel\u2014its worst month since March 2020\u2014but refinery utilization remains elevated at 97.5%, supporting margins. With oil prices depressed by expectations of a supply surplus, refiners like Marathon can still profit when crude inputs are cheap and they're running at full capacity.\n\nThe stock's two-week decline and today's modest rebound reflect a tug-of-war between headwinds and tailwinds. Lower oil prices crimp the value of refined products on the market, but geopolitical risks in the Middle East\u2014tanker strikes in the Strait of Hormuz and ongoing regional conflict\u2014create uncertainty about whether that expected surplus will actually materialize, keeping some floor under energy shares.",
+  "fetchedAt": "2026-12-01T13:05:03.063378+00:00",
+  "text": "Marathon Petroleum bounced 3.3% today after a brutal two-week slide of over 10%, likely responding to escalating geopolitical tensions in the Middle East\u2014new Houthi missile attacks on Saudi Arabia and a third tanker hitting a naval mine in the Strait of Hormuz. These disruptions could tighten global oil supply just as markets had been pricing in a coming surplus, which temporarily reversed the downward pressure on crude prices and refiner margins.\n\nThe stock had been hammered as U.S. oil posted its biggest monthly loss since March 2020 in November, with investors betting on recovering Middle East exports flooding the market with cheap supply. Today's bounce reflects a quick repricing\u2014if geopolitical risk now keeps that surplus from materializing as readily as expected, refiners like Marathon face better economics than the past week's prices implied.",
   "status": "ok",
   "usage": {
-    "month": "2026-11",
-    "callsThisMonth": 295,
-    "inputTokens": 263674,
-    "outputTokens": 64503,
-    "estimatedCostUsd": 0.586189,
-    "lastCallHour": "2026-11-30T21"
+    "month": "2026-12",
+    "callsThisMonth": 1,
+    "inputTokens": 931,
+    "outputTokens": 187,
+    "estimatedCostUsd": 0.001866,
+    "lastCallHour": "2026-12-01T13"
   }
 }

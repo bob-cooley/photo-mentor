@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-11-30T21:01:18.754483+00:00",
-  "text": "ConocoPhillips rose 1.2% today to close at $138.49, bouncing back after a rough two weeks that saw the stock drop 2.7% from late November. The recovery comes as oil prices stabilized\u2014U.S. crude closed the month at $82.24 a barrel after posting its worst monthly performance since March 2020 in November. While the broader energy sector faced headwinds from falling crude prices and concerns about global oil oversupply, today's modest gain suggests some steadying in investor sentiment as the month turned.\n\nThe oil market remains unsettled by conflicting forces. Shipping incidents in the Strait of Hormuz and ongoing Middle East tensions had traders watching for supply disruptions, but those concerns were outweighed by expectations of rising oil supply coming online as regional conflicts ease. OPEC's stability has also come into question with reports of members considering exits, adding to downward pressure on prices through late November. For a major oil producer like ConocoPhillips, the stock's recovery today appears to reflect a floor being found after weeks of crude weakness, rather than any new bullish catalyst.",
+  "fetchedAt": "2026-12-01T13:02:28.795712+00:00",
+  "text": "ConocoPhillips rose 1.23% today as oil prices stabilized after a sharp November decline. U.S. crude closed at $82.24 a barrel, and while that's down sharply from earlier in the year, today's move higher follows a week of recovery\u2014the stock climbed from $132.19 on November 23rd to $138.48 today. The rebound appears tied to escalating geopolitical tensions: Iran-backed Houthis fired cruise missiles at Riyadh yesterday, and a third tanker hit a naval mine in the Strait of Hormuz, both disrupting the perception of a smooth return to normal Middle East oil exports that had driven prices down in late November.\n\nThe broader context is a collision between two forces: oil prices fell hard in November as traders bet the Iran conflict would resolve and Middle East supply would normalize, but new military incidents are now challenging that optimism. With OPEC's cohesion also in question (Iraq considering exit, UAE already gone), any further supply disruption could limit the downside pressure on crude that had weighed on the stock earlier in the month.",
   "status": "ok",
   "usage": {
-    "month": "2026-11",
-    "callsThisMonth": 294,
-    "inputTokens": 245305,
-    "outputTokens": 61150,
-    "estimatedCostUsd": 0.551055,
-    "lastCallHour": "2026-11-30T21"
+    "month": "2026-12",
+    "callsThisMonth": 1,
+    "inputTokens": 868,
+    "outputTokens": 248,
+    "estimatedCostUsd": 0.002108,
+    "lastCallHour": "2026-12-01T13"
   }
 }
