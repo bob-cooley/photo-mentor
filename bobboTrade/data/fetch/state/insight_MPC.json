@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-02T16:02:09.889754+00:00",
-  "text": "Marathon Petroleum stock gained 0.6% today to close at $382.05, extending a recovery that's picked up speed over the past three trading days after falling sharply earlier in the month. The bounce comes as U.S. crude oil holds around $82 per barrel and U.S. refineries are running at 97.5% capacity \u2014 near maximum utilization \u2014 which helps refiners like Marathon profit from processing oil into fuel. The House passage of the BAAJA permitting bill on December 1st also removed uncertainty around energy sector projects, providing tailwind for a capital-intensive refiner.\n\nThe stock is still down 3.4% over the past two weeks, though, because November saw the biggest monthly crude oil loss since March 2020, and Middle East tensions \u2014 including Iran-backed Houthi missile attacks and ongoing U.S.-Iran conflict \u2014 have created unpredictable swings in global energy supplies. Refiners benefit from high utilization rates and steady throughput, but persistent geopolitical risk and crude's recent downward pressure have kept broader momentum cautious.",
+  "fetchedAt": "2026-12-02T17:01:57.898917+00:00",
+  "text": "Marathon Petroleum shares fell slightly today, extending a broader decline over the past two weeks. The company operates refineries that benefit when crude oil prices are elevated, but U.S. crude has dropped sharply\u2014posting its worst month since March 2020 in November\u2014which narrows the profit margin refiners capture. At $82.24 per barrel, domestic oil prices remain relatively soft, even as refineries run near full capacity at 97.5 percent, suggesting demand isn't pulling prices higher.\n\nThe underlying pressure comes from geopolitical uncertainty weighing on the global energy market. While Middle East tensions involving Iran, the Houthis, and Saudi Arabia persist\u2014events that would normally support oil prices\u2014market participants are discounting those risks against the reality of Iranian oil still reaching markets despite U.S. efforts to block it. OPEC's internal cohesion is also fragmenting, with the UAE having already left the cartel, which undermines the group's ability to support prices through production discipline.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 14,
-    "inputTokens": 12993,
-    "outputTokens": 3059,
-    "estimatedCostUsd": 0.028288,
-    "lastCallHour": "2026-12-02T16"
+    "callsThisMonth": 15,
+    "inputTokens": 13917,
+    "outputTokens": 3275,
+    "estimatedCostUsd": 0.030292,
+    "lastCallHour": "2026-12-02T17"
   }
 }

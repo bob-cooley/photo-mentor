@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-02T16:01:35.249076+00:00",
-  "text": "ConocoPhillips rose 1.5% today to $142.09, continuing a steady climb over the past week as oil prices stabilized after November's sharp losses. U.S. crude is trading at $82.24 per barrel\u2014down significantly from recent highs but holding ground after posting its worst month since March 2020. The uptick follows passage of the BAAJA permitting bill on December 1st, which removes regulatory hurdles for energy projects and signals political momentum for the sector.\n\nThe broader context here is mixed geopolitical risk offset by regulatory tailwinds. While Iran-backed Houthi attacks on Saudi Arabia and ongoing U.S.-Iran tensions create supply disruption risks, those same tensions have been priced into oil for months. What's new is the permitting win and signs that OPEC, despite internal cracks (Iraq potentially leaving, the UAE's earlier exit), remains intact enough to support prices. For a major oil producer like ConocoPhillips, easier permitting and stable crude around $82 are more immediately supportive than the geopolitical overhang is constraining.",
+  "fetchedAt": "2026-12-02T17:01:22.553424+00:00",
+  "text": "COP rose 1.34% today to close at $141.88, extending a steady climb over the past week as oil prices stabilized and permitting legislation moved forward. The House passed the BAAJA bill on December 1st, a permitting measure the energy sector has been pushing for, which removes a regulatory headwind for major producers like ConocoPhillips. At the same time, U.S. crude held around $82 per barrel today after November's sharp monthly decline, suggesting the market found a floor after weeks of selling pressure.\n\nThe broader backdrop remains volatile: geopolitical tensions in the Gulf (Iran-backed Houthis firing missiles, ongoing U.S.-led military operations) continue to create supply risk and keep global oil prices elevated near $92 per barrel, even as U.S. crude trades lower. OPEC cohesion concerns and questions about Saudi production strategy are adding uncertainty, but for now the combination of regulatory wins and stable crude prices has supported the stock's upward momentum.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 14,
-    "inputTokens": 12114,
-    "outputTokens": 3006,
-    "estimatedCostUsd": 0.027144,
-    "lastCallHour": "2026-12-02T16"
+    "callsThisMonth": 15,
+    "inputTokens": 12974,
+    "outputTokens": 3226,
+    "estimatedCostUsd": 0.029104,
+    "lastCallHour": "2026-12-02T17"
   }
 }
