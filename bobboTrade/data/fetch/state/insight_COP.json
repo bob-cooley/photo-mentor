@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-02T01:08:29.122753+00:00",
-  "text": "ConocoPhillips rose 1.1% today as oil prices stabilized and geopolitical risks spiked. U.S. crude held steady around $82 per barrel after posting its worst month since March 2020, but escalating tensions in the Middle East\u2014including Houthi missile attacks on Saudi Arabia and Iranian mines in the Strait of Hormuz\u2014raised concerns about potential supply disruptions. The passage of the BAAJA permitting bill also provided a tailwind for the energy sector, removing regulatory uncertainty for major producers.\n\nThe stock's climb over the past week (up nearly 6% since November 23rd) reflects a rebound from oversold conditions after crude's sharp November decline and growing recognition that geopolitical flashpoints could tighten global energy supplies going forward, offsetting near-term demand weakness.",
+  "fetchedAt": "2026-12-02T13:03:03.724526+00:00",
+  "text": "ConocoPhillips rose 1.1% today to $140, continuing a steady climb over the past week that's added roughly $8 to the stock since late November. The move likely reflects the House passing the BAAJA permitting bill on December 1st, a priority for major energy companies that simplifies project approvals \u2014 a concrete regulatory win for the sector. Oil prices themselves have been under pressure (U.S. crude down sharply in November, now around $82/barrel), so the stock's strength appears driven more by improved permitting clarity than commodity tailwinds.\n\nThe broader backdrop is mixed for oil majors: Middle East tensions from the Iran conflict and Houthi attacks on Saudi Arabia keep global supply risks alive, yet OPEC's fracturing (UAE's exit, questions about Iraq) and weak recent prices suggest the market isn't pricing in a supply crisis. For a large integrated producer like ConocoPhillips, easier permitting for new projects matters more in the near term than volatile geopolitical headlines.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 10,
-    "inputTokens": 8674,
-    "outputTokens": 2109,
-    "estimatedCostUsd": 0.019219,
-    "lastCallHour": "2026-12-02T01"
+    "callsThisMonth": 11,
+    "inputTokens": 9534,
+    "outputTokens": 2333,
+    "estimatedCostUsd": 0.021199,
+    "lastCallHour": "2026-12-02T13"
   }
 }
