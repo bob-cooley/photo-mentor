@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-02T18:01:20.469334+00:00",
-  "text": "ConocoPhillips gained 0.9% today as oil prices stabilized after a sharp November decline. U.S. crude closed at $82.24 per barrel, up from the month's lows, and the stock has climbed steadily over the past week\u2014rising from $134.64 on November 24th to $141.26 today. The recovery partly reflects relief that the House passed the BAAJA permitting bill on December 1st, which the energy sector had actively sought and which removes uncertainty around project approvals.\n\nBroader geopolitical risk continues to loom: Houthi missiles fired toward Riyadh and ongoing disruptions to oil shipments through the blockade keep upward pressure on crude prices, while OPEC's internal fracturing raises questions about production discipline. These crosscurrents\u2014regulatory clarity from the permitting bill weighed against supply-side volatility\u2014appear to be supporting the stock's recent upward move even as global energy markets remain unstable.",
+  "fetchedAt": "2026-12-02T19:01:25.997880+00:00",
+  "text": "ConocoPhillips rose 0.51% today to $140.72, continuing a steady climb over the past week that's added nearly 5% since late November. The move tracks with U.S. crude holding above $86 per barrel and global oil at $91.80\u2014both meaningful levels after crude posted its worst month since March 2020 in November. The passage of the BAAJA permitting bill on December 1st, which the energy sector had actively sought, likely provided tailwind for energy stocks more broadly as it removes regulatory friction for future projects.\n\nThe backdrop remains volatile: escalating Middle East tensions (Houthis firing missiles toward Riyadh, ongoing U.S.-Iran conflict) have disrupted supply routes, while OPEC itself faces fracturing as members like the UAE have already departed and Iraq is considering leaving. That structural uncertainty in global oil markets, combined with the domestic permitting win, appears to be supporting the stock even as crude wrestles with competing forces of geopolitical disruption versus weakening near-term demand signals.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 16,
-    "inputTokens": 13833,
-    "outputTokens": 3446,
-    "estimatedCostUsd": 0.031063,
-    "lastCallHour": "2026-12-02T18"
+    "callsThisMonth": 17,
+    "inputTokens": 14694,
+    "outputTokens": 3677,
+    "estimatedCostUsd": 0.033079,
+    "lastCallHour": "2026-12-02T19"
   }
 }

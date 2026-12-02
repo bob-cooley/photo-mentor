@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-02T18:01:50.557364+00:00",
-  "text": "Marathon Petroleum stock fell slightly today after climbing nearly $25 over the prior two trading days. The modest decline comes as oil prices have weakened significantly\u2014U.S. crude lost ground through November and closed yesterday around $82 per barrel\u2014which pressures refining margins and reduces the value of refined products like gasoline and diesel. Despite refineries running at high capacity (97.5%), the softer crude backdrop and recent geopolitical uncertainty around Middle Eastern supply disruptions appear to be weighing on investor sentiment.\n\nThe stock's broader two-week decline of 4% reflects deeper concerns in the energy sector: OPEC's fracturing unity, escalating Iran-linked tensions disrupting shipping lanes, and crude's sharp November losses all create a cloudier outlook for refining profitability even with strong operational utilization. The recent permitting win for the energy sector offers some longer-term tailwind, but near-term oil weakness is the dominant driver of the recent pullback.",
+  "fetchedAt": "2026-12-02T19:02:05.541249+00:00",
+  "text": "Marathon Petroleum stock edged down 0.14% today to $379.32, a tiny move that reflects the broader steadiness in energy markets after a volatile two-week period. U.S. crude oil is trading at $86.72 per barrel\u2014down sharply over the past month despite geopolitical tension in the Middle East\u2014and U.S. refineries are running at 97.8% capacity with healthy product inventories. The stock's modest decline today doesn't appear driven by any specific company news; instead, it tracks the slight downward pressure on oil prices and refining margins that has characterized the last few weeks.\n\nThe larger context is the tension between supply disruptions (Iran sanctions, Houthi attacks, questions about OPEC's unity) and the fundamental pullback in crude prices through November\u2014the biggest monthly loss since the pandemic crash of 2020. For a refiner like this one, lower oil prices can help margins on fuel production, but they also signal weakening demand. The passing of the BAAJA permitting bill on December 1st was a positive for energy infrastructure, yet it hasn't reversed the recent downward drift in both crude and the stock.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 16,
-    "inputTokens": 14841,
-    "outputTokens": 3484,
-    "estimatedCostUsd": 0.032261,
-    "lastCallHour": "2026-12-02T18"
+    "callsThisMonth": 17,
+    "inputTokens": 15765,
+    "outputTokens": 3740,
+    "estimatedCostUsd": 0.034465,
+    "lastCallHour": "2026-12-02T19"
   }
 }
