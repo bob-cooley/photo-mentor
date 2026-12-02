@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-02T21:01:36.120362+00:00",
-  "text": "ConocoPhillips rose 0.49% today to $140.68, continuing a steady climb over the past week as oil prices stabilized at higher levels. The stock has gained 0.86% over two weeks despite U.S. crude posting its worst month since March 2020 in November\u2014suggesting the market is pricing in recovery ahead. The global oil price of $98.28 per barrel remains well above the U.S. benchmark of $86.72, reflecting ongoing geopolitical risk premiums from Middle East tensions, particularly Iran-backed Houthi attacks on Saudi Arabia and regional shipping lanes.\n\nThe permitting reform wins in Congress (the BAAJA bill passed on December 1st) may also be supporting energy stocks. While Trump administration signals about accepting renewable energy after permitting reform could theoretically weigh on long-term oil demand, the immediate effect appears positive for established energy producers\u2014the bill reduces regulatory uncertainty across the sector, and large-cap oil companies like ConocoPhillips benefit from clarity on where capital can flow over the next decade.",
+  "fetchedAt": "2026-12-02T23:49:13.722963+00:00",
+  "text": "ConocoPhillips rose 0.49% today to $140.68, continuing a steady climb over the past week as oil prices stabilized at higher levels. The stock has gained about 2.3% since late November, tracking closely with crude oil's recovery\u2014U.S. crude is currently at $86.72 per barrel, up from the sharp monthly losses the market saw in November. This modest daily gain reflects the broader energy sector's response to stabilizing commodity prices rather than any company-specific news.\n\nThe geopolitical backdrop remains a key factor supporting oil prices. Ongoing military tensions in the Middle East\u2014including escalating Houthi missile attacks toward Saudi Arabia and broader Iran-related conflict\u2014continue to create supply-side uncertainty that keeps crude prices elevated despite the renewable energy policy shifts announced this week by the Trump administration.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 19,
-    "inputTokens": 16390,
-    "outputTokens": 4100,
-    "estimatedCostUsd": 0.03689,
-    "lastCallHour": "2026-12-02T21"
+    "callsThisMonth": 20,
+    "inputTokens": 17240,
+    "outputTokens": 4281,
+    "estimatedCostUsd": 0.038645,
+    "lastCallHour": "2026-12-02T23"
   }
 }

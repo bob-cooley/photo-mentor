@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-02T21:02:10.506530+00:00",
-  "text": "Marathon Petroleum fell slightly today, continuing a broader two-week decline despite refineries running at nearly 98% capacity. The move appears tied to the significant softening in oil prices\u2014crude has posted its worst monthly performance in nearly seven years, and that weakness is likely pressuring refiner margins (the spread between what refiners pay for crude and what they sell refined products for). With U.S. oil at $86.72 per barrel and demand signals weakening, the refining outlook has dimmed even as utilization rates remain high.\n\nThe backdrop is mixed for energy producers and refiners. While geopolitical tensions in the Middle East\u2014including escalating Houthi missile attacks and ongoing Iran conflict\u2014typically support oil prices, those gains have been overwhelmed by broader market forces pushing crude lower. Separately, Trump administration signals that it may stop blocking renewable energy projects, combined with the recent permitting reforms, could add longer-term headwinds to fossil fuel demand, though that's a slower-moving concern than the immediate crude price weakness.",
+  "fetchedAt": "2026-12-02T23:49:40.261157+00:00",
+  "text": "Marathon Petroleum's stock fell slightly today after climbing nearly 4% over the past two trading days. The move is modest and comes as oil prices sit in a middling zone\u2014U.S. crude at $86.72 per barrel is well below the global price of $98.28, suggesting weak domestic demand or ample supply, while U.S. refineries are running at a healthy 97.8% capacity. The stock's near-flat day fits a pattern: after a sharp two-week decline of 4.26%, the company appears to be consolidating rather than breaking lower decisively.\n\nThe underlying tension for refiners is becoming clearer in the news flow. While the Trump administration has signaled openness to renewable energy permitting reforms and continues to focus on oil and gas expansion, geopolitical disruptions in the Middle East\u2014including Houthi missile fire toward Saudi Arabia and Iran tensions\u2014remain a wildcard that could disrupt global oil supply at any moment. At the same time, U.S. crude just posted its biggest monthly loss since March 2020, which typically pressures refiner margins if it signals faltering fuel demand.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 19,
-    "inputTokens": 17587,
-    "outputTokens": 4196,
-    "estimatedCostUsd": 0.038567,
-    "lastCallHour": "2026-12-02T21"
+    "callsThisMonth": 20,
+    "inputTokens": 18500,
+    "outputTokens": 4444,
+    "estimatedCostUsd": 0.04072,
+    "lastCallHour": "2026-12-02T23"
   }
 }
