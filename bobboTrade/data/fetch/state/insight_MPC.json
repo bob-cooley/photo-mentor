@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-02T19:02:05.541249+00:00",
-  "text": "Marathon Petroleum stock edged down 0.14% today to $379.32, a tiny move that reflects the broader steadiness in energy markets after a volatile two-week period. U.S. crude oil is trading at $86.72 per barrel\u2014down sharply over the past month despite geopolitical tension in the Middle East\u2014and U.S. refineries are running at 97.8% capacity with healthy product inventories. The stock's modest decline today doesn't appear driven by any specific company news; instead, it tracks the slight downward pressure on oil prices and refining margins that has characterized the last few weeks.\n\nThe larger context is the tension between supply disruptions (Iran sanctions, Houthi attacks, questions about OPEC's unity) and the fundamental pullback in crude prices through November\u2014the biggest monthly loss since the pandemic crash of 2020. For a refiner like this one, lower oil prices can help margins on fuel production, but they also signal weakening demand. The passing of the BAAJA permitting bill on December 1st was a positive for energy infrastructure, yet it hasn't reversed the recent downward drift in both crude and the stock.",
+  "fetchedAt": "2026-12-02T20:02:02.656552+00:00",
+  "text": "Marathon Petroleum fell slightly today as oil prices weakened and the broader energy sector faced headwinds. U.S. crude is trading at $86.72 a barrel, down significantly through November, while refinery operations remain robust at 97.8 percent utilization. The company's stock has been volatile over the past two weeks, dropping 4.5 percent overall despite a small recovery yesterday\u2014today's decline continues a wavering trend as traders recalibrate to softer crude prices and mixed signals from energy policy.\n\nThe oil market is caught between structural crosscurrents: Middle East tensions (Iranian conflict, Houthi missile activity) have kept global prices elevated at $98 a barrel, but U.S. crude remains weak, possibly due to rising inventories (693 million barrels in storage) and shifting policy clarity around renewable energy. For a refiner like Marathon, lower crude prices typically compress margins if product prices fall faster, while full refinery utilization shows ongoing demand\u2014but the lack of a clear directional signal in commodities is likely keeping the stock under pressure.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 17,
-    "inputTokens": 15765,
-    "outputTokens": 3740,
-    "estimatedCostUsd": 0.034465,
-    "lastCallHour": "2026-12-02T19"
+    "callsThisMonth": 18,
+    "inputTokens": 16676,
+    "outputTokens": 3974,
+    "estimatedCostUsd": 0.036546,
+    "lastCallHour": "2026-12-02T20"
   }
 }

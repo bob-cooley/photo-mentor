@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-02T19:01:25.997880+00:00",
-  "text": "ConocoPhillips rose 0.51% today to $140.72, continuing a steady climb over the past week that's added nearly 5% since late November. The move tracks with U.S. crude holding above $86 per barrel and global oil at $91.80\u2014both meaningful levels after crude posted its worst month since March 2020 in November. The passage of the BAAJA permitting bill on December 1st, which the energy sector had actively sought, likely provided tailwind for energy stocks more broadly as it removes regulatory friction for future projects.\n\nThe backdrop remains volatile: escalating Middle East tensions (Houthis firing missiles toward Riyadh, ongoing U.S.-Iran conflict) have disrupted supply routes, while OPEC itself faces fracturing as members like the UAE have already departed and Iraq is considering leaving. That structural uncertainty in global oil markets, combined with the domestic permitting win, appears to be supporting the stock even as crude wrestles with competing forces of geopolitical disruption versus weakening near-term demand signals.",
+  "fetchedAt": "2026-12-02T20:01:31.205761+00:00",
+  "text": "COP stock fell a small fraction today to $139.84, after jumping sharply yesterday on the House's passage of permitting reform that benefits energy companies. The retreat is modest and comes as oil prices remain under pressure\u2014U.S. crude is at $86.72 a barrel, down significantly through November. While geopolitical risks persist (Houthis attacking Saudi Arabia, Iran tensions), they haven't prevented the broader slide in oil prices, which typically weigh on integrated oil companies like ConocoPhillips.\n\nThe backdrop is a clash of forces: permitting reform passed by Congress supports future energy projects and production, but that's being offset by softening crude demand or rising supply concerns that knocked oil down sharply in November. Yesterday's rally showed traders betting on the reform bill; today's pullback suggests they're taking profits or recalibrating as oil weakness persists.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 17,
-    "inputTokens": 14694,
-    "outputTokens": 3677,
-    "estimatedCostUsd": 0.033079,
-    "lastCallHour": "2026-12-02T19"
+    "callsThisMonth": 18,
+    "inputTokens": 15542,
+    "outputTokens": 3867,
+    "estimatedCostUsd": 0.034877,
+    "lastCallHour": "2026-12-02T20"
   }
 }
