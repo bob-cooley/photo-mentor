@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-02T15:03:51.324289+00:00",
-  "text": "MPC gained 1.14% today, continuing a rally that's added nearly 11% over the past six trading days. The stock is responding to a combination of tight refining conditions and permitting tailwinds: U.S. refineries are running at 97.5% capacity, gasoline and diesel inventories are relatively lean (217.7 million and 105.6 million barrels respectively), and the House passed the BAAJA permitting bill on December 1st\u2014a win for energy infrastructure projects that the sector has sought. These conditions support margins for refiners like MPC by keeping utilization high and crude throughput profitable.\n\nThe broader backdrop has stabilized after earlier geopolitical uncertainty. Oil prices fell sharply in November (the biggest monthly drop since March 2020) as Middle East tensions appeared to ease and market expectations shifted, but U.S. crude has since steadied around $82/barrel. The permitting bill passage signals reduced regulatory risk for energy projects going forward, which removes a drag that had weighed on the sector weeks earlier.",
+  "fetchedAt": "2026-12-02T16:02:09.889754+00:00",
+  "text": "Marathon Petroleum stock gained 0.6% today to close at $382.05, extending a recovery that's picked up speed over the past three trading days after falling sharply earlier in the month. The bounce comes as U.S. crude oil holds around $82 per barrel and U.S. refineries are running at 97.5% capacity \u2014 near maximum utilization \u2014 which helps refiners like Marathon profit from processing oil into fuel. The House passage of the BAAJA permitting bill on December 1st also removed uncertainty around energy sector projects, providing tailwind for a capital-intensive refiner.\n\nThe stock is still down 3.4% over the past two weeks, though, because November saw the biggest monthly crude oil loss since March 2020, and Middle East tensions \u2014 including Iran-backed Houthi missile attacks and ongoing U.S.-Iran conflict \u2014 have created unpredictable swings in global energy supplies. Refiners benefit from high utilization rates and steady throughput, but persistent geopolitical risk and crude's recent downward pressure have kept broader momentum cautious.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 13,
-    "inputTokens": 12069,
-    "outputTokens": 2822,
-    "estimatedCostUsd": 0.026179,
-    "lastCallHour": "2026-12-02T15"
+    "callsThisMonth": 14,
+    "inputTokens": 12993,
+    "outputTokens": 3059,
+    "estimatedCostUsd": 0.028288,
+    "lastCallHour": "2026-12-02T16"
   }
 }

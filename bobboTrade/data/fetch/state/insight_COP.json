@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-02T15:01:34.131354+00:00",
-  "text": "ConocoPhillips rose 1.3% today to $141.87, continuing a steady climb over the past week that's added nearly 1.7% since late November. The stock has benefited from a permitting bill that passed the House on December 1st\u2014a significant win for the energy sector that removes obstacles to major project development. Even though U.S. crude prices have been soft (currently $82 per barrel), the broader regulatory tailwind and investor optimism about energy infrastructure appear to be driving the gains.\n\nThe backdrop here matters: while November saw crude post its worst monthly loss since March 2020, oil markets remain volatile due to Middle East tensions\u2014Iran-backed forces continue to escalate attacks, and there's uncertainty about OPEC's stability as members question the group's future. For a large integrated producer like ConocoPhillips, the permitting victory offers a clearer path to expand operations despite near-term commodity price weakness, which likely explains why the stock is moving up even as crude prices drift lower.",
+  "fetchedAt": "2026-12-02T16:01:35.249076+00:00",
+  "text": "ConocoPhillips rose 1.5% today to $142.09, continuing a steady climb over the past week as oil prices stabilized after November's sharp losses. U.S. crude is trading at $82.24 per barrel\u2014down significantly from recent highs but holding ground after posting its worst month since March 2020. The uptick follows passage of the BAAJA permitting bill on December 1st, which removes regulatory hurdles for energy projects and signals political momentum for the sector.\n\nThe broader context here is mixed geopolitical risk offset by regulatory tailwinds. While Iran-backed Houthi attacks on Saudi Arabia and ongoing U.S.-Iran tensions create supply disruption risks, those same tensions have been priced into oil for months. What's new is the permitting win and signs that OPEC, despite internal cracks (Iraq potentially leaving, the UAE's earlier exit), remains intact enough to support prices. For a major oil producer like ConocoPhillips, easier permitting and stable crude around $82 are more immediately supportive than the geopolitical overhang is constraining.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 13,
-    "inputTokens": 11254,
-    "outputTokens": 2761,
-    "estimatedCostUsd": 0.025059,
-    "lastCallHour": "2026-12-02T15"
+    "callsThisMonth": 14,
+    "inputTokens": 12114,
+    "outputTokens": 3006,
+    "estimatedCostUsd": 0.027144,
+    "lastCallHour": "2026-12-02T16"
   }
 }
