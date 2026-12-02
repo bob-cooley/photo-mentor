@@ -1,7 +1,7 @@
 {
   "payload": {
     "ticker": "COP",
-    "fetchedAt": "2026-12-02T13:02:48.458265+00:00",
+    "fetchedAt": "2026-12-02T16:06:12.110334+00:00",
     "source": "finance.yahoo.com",
     "windowDays": 60,
     "status": "ok",
