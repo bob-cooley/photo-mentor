@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-02T17:01:57.898917+00:00",
-  "text": "Marathon Petroleum shares fell slightly today, extending a broader decline over the past two weeks. The company operates refineries that benefit when crude oil prices are elevated, but U.S. crude has dropped sharply\u2014posting its worst month since March 2020 in November\u2014which narrows the profit margin refiners capture. At $82.24 per barrel, domestic oil prices remain relatively soft, even as refineries run near full capacity at 97.5 percent, suggesting demand isn't pulling prices higher.\n\nThe underlying pressure comes from geopolitical uncertainty weighing on the global energy market. While Middle East tensions involving Iran, the Houthis, and Saudi Arabia persist\u2014events that would normally support oil prices\u2014market participants are discounting those risks against the reality of Iranian oil still reaching markets despite U.S. efforts to block it. OPEC's internal cohesion is also fragmenting, with the UAE having already left the cartel, which undermines the group's ability to support prices through production discipline.",
+  "fetchedAt": "2026-12-02T18:01:50.557364+00:00",
+  "text": "Marathon Petroleum stock fell slightly today after climbing nearly $25 over the prior two trading days. The modest decline comes as oil prices have weakened significantly\u2014U.S. crude lost ground through November and closed yesterday around $82 per barrel\u2014which pressures refining margins and reduces the value of refined products like gasoline and diesel. Despite refineries running at high capacity (97.5%), the softer crude backdrop and recent geopolitical uncertainty around Middle Eastern supply disruptions appear to be weighing on investor sentiment.\n\nThe stock's broader two-week decline of 4% reflects deeper concerns in the energy sector: OPEC's fracturing unity, escalating Iran-linked tensions disrupting shipping lanes, and crude's sharp November losses all create a cloudier outlook for refining profitability even with strong operational utilization. The recent permitting win for the energy sector offers some longer-term tailwind, but near-term oil weakness is the dominant driver of the recent pullback.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 15,
-    "inputTokens": 13917,
-    "outputTokens": 3275,
-    "estimatedCostUsd": 0.030292,
-    "lastCallHour": "2026-12-02T17"
+    "callsThisMonth": 16,
+    "inputTokens": 14841,
+    "outputTokens": 3484,
+    "estimatedCostUsd": 0.032261,
+    "lastCallHour": "2026-12-02T18"
   }
 }

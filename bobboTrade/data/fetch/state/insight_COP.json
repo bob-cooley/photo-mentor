@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-02T17:01:22.553424+00:00",
-  "text": "COP rose 1.34% today to close at $141.88, extending a steady climb over the past week as oil prices stabilized and permitting legislation moved forward. The House passed the BAAJA bill on December 1st, a permitting measure the energy sector has been pushing for, which removes a regulatory headwind for major producers like ConocoPhillips. At the same time, U.S. crude held around $82 per barrel today after November's sharp monthly decline, suggesting the market found a floor after weeks of selling pressure.\n\nThe broader backdrop remains volatile: geopolitical tensions in the Gulf (Iran-backed Houthis firing missiles, ongoing U.S.-led military operations) continue to create supply risk and keep global oil prices elevated near $92 per barrel, even as U.S. crude trades lower. OPEC cohesion concerns and questions about Saudi production strategy are adding uncertainty, but for now the combination of regulatory wins and stable crude prices has supported the stock's upward momentum.",
+  "fetchedAt": "2026-12-02T18:01:20.469334+00:00",
+  "text": "ConocoPhillips gained 0.9% today as oil prices stabilized after a sharp November decline. U.S. crude closed at $82.24 per barrel, up from the month's lows, and the stock has climbed steadily over the past week\u2014rising from $134.64 on November 24th to $141.26 today. The recovery partly reflects relief that the House passed the BAAJA permitting bill on December 1st, which the energy sector had actively sought and which removes uncertainty around project approvals.\n\nBroader geopolitical risk continues to loom: Houthi missiles fired toward Riyadh and ongoing disruptions to oil shipments through the blockade keep upward pressure on crude prices, while OPEC's internal fracturing raises questions about production discipline. These crosscurrents\u2014regulatory clarity from the permitting bill weighed against supply-side volatility\u2014appear to be supporting the stock's recent upward move even as global energy markets remain unstable.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 15,
-    "inputTokens": 12974,
-    "outputTokens": 3226,
-    "estimatedCostUsd": 0.029104,
-    "lastCallHour": "2026-12-02T17"
+    "callsThisMonth": 16,
+    "inputTokens": 13833,
+    "outputTokens": 3446,
+    "estimatedCostUsd": 0.031063,
+    "lastCallHour": "2026-12-02T18"
   }
 }
