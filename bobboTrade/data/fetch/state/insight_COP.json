@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-02T20:01:31.205761+00:00",
-  "text": "COP stock fell a small fraction today to $139.84, after jumping sharply yesterday on the House's passage of permitting reform that benefits energy companies. The retreat is modest and comes as oil prices remain under pressure\u2014U.S. crude is at $86.72 a barrel, down significantly through November. While geopolitical risks persist (Houthis attacking Saudi Arabia, Iran tensions), they haven't prevented the broader slide in oil prices, which typically weigh on integrated oil companies like ConocoPhillips.\n\nThe backdrop is a clash of forces: permitting reform passed by Congress supports future energy projects and production, but that's being offset by softening crude demand or rising supply concerns that knocked oil down sharply in November. Yesterday's rally showed traders betting on the reform bill; today's pullback suggests they're taking profits or recalibrating as oil weakness persists.",
+  "fetchedAt": "2026-12-02T21:01:36.120362+00:00",
+  "text": "ConocoPhillips rose 0.49% today to $140.68, continuing a steady climb over the past week as oil prices stabilized at higher levels. The stock has gained 0.86% over two weeks despite U.S. crude posting its worst month since March 2020 in November\u2014suggesting the market is pricing in recovery ahead. The global oil price of $98.28 per barrel remains well above the U.S. benchmark of $86.72, reflecting ongoing geopolitical risk premiums from Middle East tensions, particularly Iran-backed Houthi attacks on Saudi Arabia and regional shipping lanes.\n\nThe permitting reform wins in Congress (the BAAJA bill passed on December 1st) may also be supporting energy stocks. While Trump administration signals about accepting renewable energy after permitting reform could theoretically weigh on long-term oil demand, the immediate effect appears positive for established energy producers\u2014the bill reduces regulatory uncertainty across the sector, and large-cap oil companies like ConocoPhillips benefit from clarity on where capital can flow over the next decade.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 18,
-    "inputTokens": 15542,
-    "outputTokens": 3867,
-    "estimatedCostUsd": 0.034877,
-    "lastCallHour": "2026-12-02T20"
+    "callsThisMonth": 19,
+    "inputTokens": 16390,
+    "outputTokens": 4100,
+    "estimatedCostUsd": 0.03689,
+    "lastCallHour": "2026-12-02T21"
   }
 }

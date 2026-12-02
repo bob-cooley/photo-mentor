@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-02T20:02:02.656552+00:00",
-  "text": "Marathon Petroleum fell slightly today as oil prices weakened and the broader energy sector faced headwinds. U.S. crude is trading at $86.72 a barrel, down significantly through November, while refinery operations remain robust at 97.8 percent utilization. The company's stock has been volatile over the past two weeks, dropping 4.5 percent overall despite a small recovery yesterday\u2014today's decline continues a wavering trend as traders recalibrate to softer crude prices and mixed signals from energy policy.\n\nThe oil market is caught between structural crosscurrents: Middle East tensions (Iranian conflict, Houthi missile activity) have kept global prices elevated at $98 a barrel, but U.S. crude remains weak, possibly due to rising inventories (693 million barrels in storage) and shifting policy clarity around renewable energy. For a refiner like Marathon, lower crude prices typically compress margins if product prices fall faster, while full refinery utilization shows ongoing demand\u2014but the lack of a clear directional signal in commodities is likely keeping the stock under pressure.",
+  "fetchedAt": "2026-12-02T21:02:10.506530+00:00",
+  "text": "Marathon Petroleum fell slightly today, continuing a broader two-week decline despite refineries running at nearly 98% capacity. The move appears tied to the significant softening in oil prices\u2014crude has posted its worst monthly performance in nearly seven years, and that weakness is likely pressuring refiner margins (the spread between what refiners pay for crude and what they sell refined products for). With U.S. oil at $86.72 per barrel and demand signals weakening, the refining outlook has dimmed even as utilization rates remain high.\n\nThe backdrop is mixed for energy producers and refiners. While geopolitical tensions in the Middle East\u2014including escalating Houthi missile attacks and ongoing Iran conflict\u2014typically support oil prices, those gains have been overwhelmed by broader market forces pushing crude lower. Separately, Trump administration signals that it may stop blocking renewable energy projects, combined with the recent permitting reforms, could add longer-term headwinds to fossil fuel demand, though that's a slower-moving concern than the immediate crude price weakness.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 18,
-    "inputTokens": 16676,
-    "outputTokens": 3974,
-    "estimatedCostUsd": 0.036546,
-    "lastCallHour": "2026-12-02T20"
+    "callsThisMonth": 19,
+    "inputTokens": 17587,
+    "outputTokens": 4196,
+    "estimatedCostUsd": 0.038567,
+    "lastCallHour": "2026-12-02T21"
   }
 }
