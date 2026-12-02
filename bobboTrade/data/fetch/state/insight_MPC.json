@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-02T14:01:52.003984+00:00",
-  "text": "Marathon Petroleum gained 2.2% today after bouncing back from a rough two-week stretch. The stock has recovered sharply from last Tuesday's $346 low, reclaiming most of those losses\u2014a rebound driven by oil prices stabilizing and U.S. refineries running at 97.5% capacity, among the highest utilization rates. Refineries operate profitably when they're running full tilt and oil prices are within a workable range, which appears to be the case now after U.S. crude fell sharply in November but has found a floor around $82 per barrel.\n\nThe broader context is mixed. While permitting reforms passed on December 1st provide tailwinds for energy infrastructure, geopolitical friction\u2014Iran-backed attacks on Saudi Arabia and U.S. naval operations in the region\u2014continues to rattle the market and keep crude prices elevated relative to recent trends. The two-week decline reflects uncertainty baked into the sector; today's rebound suggests investors are betting that tight refinery operations and stable crude pricing will support earnings, at least in the near term.",
+  "fetchedAt": "2026-12-02T15:03:51.324289+00:00",
+  "text": "MPC gained 1.14% today, continuing a rally that's added nearly 11% over the past six trading days. The stock is responding to a combination of tight refining conditions and permitting tailwinds: U.S. refineries are running at 97.5% capacity, gasoline and diesel inventories are relatively lean (217.7 million and 105.6 million barrels respectively), and the House passed the BAAJA permitting bill on December 1st\u2014a win for energy infrastructure projects that the sector has sought. These conditions support margins for refiners like MPC by keeping utilization high and crude throughput profitable.\n\nThe broader backdrop has stabilized after earlier geopolitical uncertainty. Oil prices fell sharply in November (the biggest monthly drop since March 2020) as Middle East tensions appeared to ease and market expectations shifted, but U.S. crude has since steadied around $82/barrel. The permitting bill passage signals reduced regulatory risk for energy projects going forward, which removes a drag that had weighed on the sector weeks earlier.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 12,
-    "inputTokens": 11146,
-    "outputTokens": 2592,
-    "estimatedCostUsd": 0.024106,
-    "lastCallHour": "2026-12-02T14"
+    "callsThisMonth": 13,
+    "inputTokens": 12069,
+    "outputTokens": 2822,
+    "estimatedCostUsd": 0.026179,
+    "lastCallHour": "2026-12-02T15"
   }
 }
