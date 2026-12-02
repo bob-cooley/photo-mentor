@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-02T13:05:09.964443+00:00",
-  "text": "Marathon Petroleum bounced back today, gaining 2.2% after a rough two-week slide of 5.5%. The timing aligns with a House-passed energy permitting bill and talk of potential restrictions on U.S. military funding related to Iran \u2014 both developments that reduce near-term geopolitical risk to energy supplies. U.S. crude oil also stabilized after posting its worst month since March 2020 in November, and refineries are running at 97.5% capacity, suggesting strong demand for refined products.\n\nThe stock's recovery fits into a broader steadying of oil markets after weeks of concerns about Middle East conflict disrupting supplies. With oil storage relatively stable and refining capacity fully utilized, there's less immediate pressure on margins from oversupply \u2014 the main headwind that likely drove the five-day decline from November 25th onward.",
+  "fetchedAt": "2026-12-02T14:01:52.003984+00:00",
+  "text": "Marathon Petroleum gained 2.2% today after bouncing back from a rough two-week stretch. The stock has recovered sharply from last Tuesday's $346 low, reclaiming most of those losses\u2014a rebound driven by oil prices stabilizing and U.S. refineries running at 97.5% capacity, among the highest utilization rates. Refineries operate profitably when they're running full tilt and oil prices are within a workable range, which appears to be the case now after U.S. crude fell sharply in November but has found a floor around $82 per barrel.\n\nThe broader context is mixed. While permitting reforms passed on December 1st provide tailwinds for energy infrastructure, geopolitical friction\u2014Iran-backed attacks on Saudi Arabia and U.S. naval operations in the region\u2014continues to rattle the market and keep crude prices elevated relative to recent trends. The two-week decline reflects uncertainty baked into the sector; today's rebound suggests investors are betting that tight refinery operations and stable crude pricing will support earnings, at least in the near term.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 11,
-    "inputTokens": 10222,
-    "outputTokens": 2354,
-    "estimatedCostUsd": 0.021992,
-    "lastCallHour": "2026-12-02T13"
+    "callsThisMonth": 12,
+    "inputTokens": 11146,
+    "outputTokens": 2592,
+    "estimatedCostUsd": 0.024106,
+    "lastCallHour": "2026-12-02T14"
   }
 }

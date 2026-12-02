@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-02T13:03:03.724526+00:00",
-  "text": "ConocoPhillips rose 1.1% today to $140, continuing a steady climb over the past week that's added roughly $8 to the stock since late November. The move likely reflects the House passing the BAAJA permitting bill on December 1st, a priority for major energy companies that simplifies project approvals \u2014 a concrete regulatory win for the sector. Oil prices themselves have been under pressure (U.S. crude down sharply in November, now around $82/barrel), so the stock's strength appears driven more by improved permitting clarity than commodity tailwinds.\n\nThe broader backdrop is mixed for oil majors: Middle East tensions from the Iran conflict and Houthi attacks on Saudi Arabia keep global supply risks alive, yet OPEC's fracturing (UAE's exit, questions about Iraq) and weak recent prices suggest the market isn't pricing in a supply crisis. For a large integrated producer like ConocoPhillips, easier permitting for new projects matters more in the near term than volatile geopolitical headlines.",
+  "fetchedAt": "2026-12-02T14:01:24.059202+00:00",
+  "text": "ConocoPhillips rose 1.1% today to $140, capping a steady five-day climb of about $3.50 since late November. The timing aligns with passage of the BAAJA permitting bill on December 1st, which the energy sector has actively sought \u2014 faster permitting could unlock new production projects for a major oil company. At the same time, U.S. crude prices have stabilized around $82 per barrel after November's sharp monthly decline, removing immediate downward pressure on the stock.\n\nThe broader backdrop remains turbulent: Middle East tensions (Iran-backed Houthis firing missiles, ongoing U.S.-Iran conflict) and OPEC cohesion concerns (Iraq considering exit, UAE already gone) continue to create supply-side uncertainty. That geopolitical risk premium, combined with the permitting win for the energy industry, appears to have shifted sentiment from the bearish tone that dominated November.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 11,
-    "inputTokens": 9534,
-    "outputTokens": 2333,
-    "estimatedCostUsd": 0.021199,
-    "lastCallHour": "2026-12-02T13"
+    "callsThisMonth": 12,
+    "inputTokens": 10394,
+    "outputTokens": 2537,
+    "estimatedCostUsd": 0.023079,
+    "lastCallHour": "2026-12-02T14"
   }
 }
