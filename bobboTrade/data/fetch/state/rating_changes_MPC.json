@@ -1,7 +1,7 @@
 {
   "payload": {
     "ticker": "MPC",
-    "fetchedAt": "2026-12-01T19:11:44.648435+00:00",
+    "fetchedAt": "2026-12-02T01:09:13.993085+00:00",
     "source": "finance.yahoo.com",
     "windowDays": 60,
     "status": "ok",
@@ -95,16 +95,6 @@
         "targetAction": "Raises",
         "targetFrom": 304.0,
         "targetTo": 457.0
-      },
-      {
-        "date": "2026-10-02",
-        "firm": "B of A Securities",
-        "kind": "maintained",
-        "fromGrade": "Neutral",
-        "toGrade": "Neutral",
-        "targetAction": "Raises",
-        "targetFrom": 410.0,
-        "targetTo": 426.0
       }
     ]
   }
