@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-03T20:01:44.838772+00:00",
-  "text": "ConocoPhillips stock fell 2.2% today to $137.60, erasing most of the gains built up over the past three trading days. The timing coincides with news that President Trump will sign permit reform legislation today\u2014a move that might seem pro-energy on the surface, but the market appears to have priced in this win already, and the stock's sharp drop suggests investors are now weighing offsetting headwinds, particularly Iran's threat to retaliate against energy infrastructure across the Middle East if its facilities are targeted, which could disrupt global oil supplies and create geopolitical risk for major oil producers.\n\nThe broader picture shows oil prices diverging: US crude sits at $86.72 per barrel while global Brent crude is at $98.28\u2014a wide gap that reflects both energy market uncertainty and geopolitical tension. While permitting reform removes regulatory hurdles for future projects, the Iran escalation risk and ongoing questions about U.S. military involvement in the region appear to be weighing more heavily on sentiment today than the legislative tailwind.",
+  "fetchedAt": "2026-12-03T21:02:10.138017+00:00",
+  "text": "ConocoPhillips fell 2.25% today after climbing nearly 5% over the previous four trading days. The drop came despite what might seem like favorable news: Trump signed a permit reform law (BAAJA) on December 3rd that streamlines environmental reviews for energy projects\u2014a win for oil companies. However, the same day brought escalating Iran tensions, with Iran threatening to retaliate against energy infrastructure across the Middle East if its own facilities were hit. That geopolitical risk\u2014which could disrupt global oil supply\u2014may have outweighed the permitting tailwind, especially as crude prices show mixed signals (US oil at $86.72/barrel is relatively stable, but global oil sits at $98.28/barrel, suggesting uneven market sentiment).\n\nThe sell-off also reflects the complexity of the current energy landscape. While permit reform helps oil and gas expansion, the Trump administration is simultaneously signaling it will stop blocking renewable energy after Congress passed the reform bill. For a major integrated oil company like this one, competition from renewables and uncertainty around long-term energy demand can weigh on sentiment, even when near-term regulatory hurdles are cleared.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 28,
-    "inputTokens": 23996,
-    "outputTokens": 6112,
-    "estimatedCostUsd": 0.054556,
-    "lastCallHour": "2026-12-03T20"
+    "callsThisMonth": 29,
+    "inputTokens": 24827,
+    "outputTokens": 6362,
+    "estimatedCostUsd": 0.056637,
+    "lastCallHour": "2026-12-03T21"
   }
 }
