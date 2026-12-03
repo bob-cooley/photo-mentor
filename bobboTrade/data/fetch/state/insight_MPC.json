@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-03T18:03:22.786634+00:00",
-  "text": "Marathon Petroleum stock has climbed 0.4% today and 1.7% over two weeks, riding a sharp rally since late November. The move reflects two tailwinds for refiners right now: US crude oil sitting at $86.72 a barrel while global crude trades higher at $98.28, creating a spread that refiners profit from, and American refineries humming at 97.8% capacity utilization, meaning the company is running at near-maximum rates when demand is strong enough to support it.\n\nThe underlying support comes from escalating Middle East tensions\u2014Iran threats to strike regional energy infrastructure, Houthi missile fire toward Saudi Arabia, and an ongoing U.S.-led conflict that's disrupted global supply chains. These geopolitical risks have kept oil prices elevated and energy supplies uncertain, which typically benefits refiners who can convert crude into fuel and profit from the difference between what they pay for oil and what they sell refined products for.",
+  "fetchedAt": "2026-12-03T19:03:00.199665+00:00",
+  "text": "Marathon Petroleum's stock ticked up 0.31% today and has climbed 1.62% over two weeks, riding a wave of geopolitical tension in the Middle East that's kept oil prices elevated. U.S. crude is trading at $86.72 a barrel and global oil at $98.28, well above recent lows, while American refineries are running at 97.5% capacity \u2014 a sign the company is operating near full throttle to process available crude. The escalating Iran-backed conflict, including Houthi missile strikes toward Saudi Arabia and Iran's threats of energy infrastructure retaliation, has sustained the risk premium on oil prices that benefits refiners like Marathon.\n\nThe broader backdrop also includes a Trump administration signal to stop blocking renewable energy permitting after Congress passed reform, which could ease some long-term pressure on oil demand. However, in the near term, the geopolitical disruption risk and constrained global oil supply are what's driving the stronger price environment Marathon operates in.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 26,
-    "inputTokens": 23962,
-    "outputTokens": 5734,
-    "estimatedCostUsd": 0.052632,
-    "lastCallHour": "2026-12-03T18"
+    "callsThisMonth": 27,
+    "inputTokens": 24872,
+    "outputTokens": 5952,
+    "estimatedCostUsd": 0.054632,
+    "lastCallHour": "2026-12-03T19"
   }
 }
