@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-03T15:06:05.148459+00:00",
-  "text": "Marathon Petroleum fell slightly today after climbing sharply over the previous two days. The pullback comes as geopolitical tensions in the Middle East\u2014particularly Iran's threats of retaliation against energy infrastructure and escalating Houthi missile strikes\u2014create uncertainty about regional oil supply disruptions. While U.S. crude is trading at $86.72 per barrel and refineries are running at 97.5% capacity, the market appears to be digesting whether these threats will actually materialize into tighter global oil supplies.\n\nThe stock has gained about 9% over two weeks despite today's dip, which suggests investors are still pricing in support from tight refinery operations and elevated global oil prices (Brent crude at $98.28). However, the recent shift in energy policy\u2014the Trump administration's signal to allow renewable energy development and Senate moves to restrict Iran-related military funding\u2014adds a layer of longer-term uncertainty about energy demand and geopolitical posture that may be tempering enthusiasm.",
+  "fetchedAt": "2026-12-03T16:00:54.575236+00:00",
+  "text": "Marathon Petroleum shares fell slightly today as regional oil tensions remain unsettled but haven't translated into supply disruptions that would directly boost refining margins. Despite Iran's threats of retaliation against Middle Eastern energy sites and escalating Houthi missile activity toward Saudi Arabia, U.S. crude oil prices held relatively steady at $86.72 per barrel, and U.S. refineries are running at 97.8% capacity with ample crude and product inventories\u2014conditions that don't create urgency for refinery output or pricing power.\n\nThe stock's small decline also reflects mixed signals for the refining sector: while permitting reforms passed by Congress could support longer-term energy production, the Trump administration's new openness to renewable energy after initially opposing it signals a less uniform pro-oil policy environment. For a refiner like this one, margins depend on the spread between crude input costs and finished fuel prices, which hasn't widened enough today to offset modest profit-taking after the stock's 8% gain over two weeks.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 23,
-    "inputTokens": 21232,
-    "outputTokens": 5080,
-    "estimatedCostUsd": 0.046632,
-    "lastCallHour": "2026-12-03T15"
+    "callsThisMonth": 24,
+    "inputTokens": 22142,
+    "outputTokens": 5301,
+    "estimatedCostUsd": 0.048647,
+    "lastCallHour": "2026-12-03T16"
   }
 }
