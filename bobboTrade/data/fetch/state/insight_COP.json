@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-03T15:03:42.505910+00:00",
-  "text": "ConocoPhillips fell 1.6% today after climbing $5.67 (4%) over the prior four trading days. The drop came as Iran threatened retaliation against energy infrastructure across the Middle East if its own facilities were targeted, raising uncertainty about regional oil supply disruptions. This threat arrived the same day Houthi forces fired cruise missiles toward Riyadh, underscoring escalating tensions in a region already destabilized by broader conflict.\n\nThe stock's recent run-up had been fueled by a tightening geopolitical risk premium\u2014Brent crude (world oil price) sits at $98 versus U.S. crude at $82, a $16 spread suggesting markets are pricing in Middle East supply concerns. Today's pullback likely reflects profit-taking after the four-day rally and profit-taking as headlines shifted from clean energy policy headwinds (which had been pressuring broader energy stocks) to actual military rhetoric that briefly seemed to cement higher crude prices.",
+  "fetchedAt": "2026-12-03T16:06:54.957593+00:00",
+  "text": "ConocoPhillips fell 2.1% today to close at $137.68, giving back gains from the past two trading days. The drop came as geopolitical tension in the Middle East intensified\u2014Iran threatened to target energy infrastructure across the region if its own facilities were hit, and Houthi forces fired cruise missiles toward Saudi Arabia. While crude oil prices remain firm (U.S. crude at $86.72/barrel), the escalating risk of direct strikes on energy facilities creates uncertainty about supply disruption, which can weigh on oil stocks even when prices haven't collapsed.\n\nThe sell-off also reflects a shift in the broader energy policy backdrop. The Trump administration signaled it will allow renewable energy projects to move forward after Congress passed permitting reform, marking a potential pivot from earlier efforts to block wind and solar expansion. For a major oil and gas producer like ConocoPhillips, signs that renewable energy may gain more political backing\u2014even as the company benefits from regional energy chaos\u2014can trigger caution among investors weighing the sector's longer-term headwinds.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 23,
-    "inputTokens": 19782,
-    "outputTokens": 4954,
-    "estimatedCostUsd": 0.044552,
-    "lastCallHour": "2026-12-03T15"
+    "callsThisMonth": 24,
+    "inputTokens": 20628,
+    "outputTokens": 5187,
+    "estimatedCostUsd": 0.046563,
+    "lastCallHour": "2026-12-03T16"
   }
 }
