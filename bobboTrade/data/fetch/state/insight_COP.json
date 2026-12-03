@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-03T17:01:47.471987+00:00",
-  "text": "ConocoPhillips fell 1.74% today after climbing $5.67 (4%) over the prior four trading days. The decline follows Iran's threat to retaliate against energy infrastructure across the Middle East if its own facilities are targeted, alongside escalating Houthi attacks on Saudi Arabia. While these geopolitical risks typically support oil prices (US crude is at $86.72/barrel, global at $98.28), today's sell-off suggests investors are pricing in concern that a wider regional conflict could disrupt supply chains or demand\u2014or that the market is taking profits after a sharp recent run-up.\n\nThe stock's recent strength came as energy permitting reforms advanced through Congress and military pressure on Iran's oil exports intensified, both factors that had supported oil majors. Today's reversal reflects the tension inherent in that position: the same escalation that tightens global oil supply also carries real downside risk if conflict spreads or if political pressure\u2014evident in Senate moves to curb Iran-related military spending\u2014shifts U.S. policy direction.",
+  "fetchedAt": "2026-12-03T18:02:01.069347+00:00",
+  "text": "ConocoPhillips fell 1.79% today after climbing steeply over the previous four trading days (up 3.6% from November 25 to December 2). The pullback came as geopolitical tensions in the Middle East\u2014specifically Iran's threats to target energy infrastructure across the region if its own facilities are hit\u2014created uncertainty about oil supply disruptions. While global oil prices remain elevated at $98.28 per barrel, the stock's sharp reversal suggests investors are taking profits after a strong run, or reconsidering the durability of supply concerns amid ongoing regional conflict.\n\nThe broader context here is mixed signals for energy companies. Senate Democrats are moving to restrict funding for military operations against Iran, which could ease some geopolitical risk, while the Trump administration's shift toward allowing renewable energy projects (after congressional permitting reform) signals a willingness to coexist with clean energy rather than block it outright. For an oil producer, that shift removes one tailwind\u2014that the administration would aggressively suppress renewables\u2014and replaces it with more conventional competition.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 25,
-    "inputTokens": 21474,
-    "outputTokens": 5419,
-    "estimatedCostUsd": 0.048569,
-    "lastCallHour": "2026-12-03T17"
+    "callsThisMonth": 26,
+    "inputTokens": 22320,
+    "outputTokens": 5651,
+    "estimatedCostUsd": 0.050575,
+    "lastCallHour": "2026-12-03T18"
   }
 }

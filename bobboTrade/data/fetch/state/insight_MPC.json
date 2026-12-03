@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-03T17:02:20.678742+00:00",
-  "text": "The stock edged up 0.06% today to close at $378.98, capping a strong two-week rally of 1.37%. The move reflects the broader energy sector's reaction to heightened Middle East tensions: Iran's threat to retaliate against energy infrastructure and escalating Houthi attacks on Saudi Arabia raise the real risk of regional supply disruptions, which typically pushes oil prices higher and benefits refiners who process crude into fuel. With U.S. refineries already running at 97.8% capacity and crude inventories relatively tight at 692.6 million barrels, any actual disruption to Middle Eastern supplies would tighten the market further.\n\nThe stock has also benefited from permitting wins for the broader energy sector\u2014the House passed a permitting reform bill on December 1st, and the Trump administration signaled it would ease restrictions on renewables while continuing to push oil and gas expansion. These policy tailwinds, combined with the geopolitical premium on oil, have supported refiner margins over the past week.",
+  "fetchedAt": "2026-12-03T18:03:22.786634+00:00",
+  "text": "Marathon Petroleum stock has climbed 0.4% today and 1.7% over two weeks, riding a sharp rally since late November. The move reflects two tailwinds for refiners right now: US crude oil sitting at $86.72 a barrel while global crude trades higher at $98.28, creating a spread that refiners profit from, and American refineries humming at 97.8% capacity utilization, meaning the company is running at near-maximum rates when demand is strong enough to support it.\n\nThe underlying support comes from escalating Middle East tensions\u2014Iran threats to strike regional energy infrastructure, Houthi missile fire toward Saudi Arabia, and an ongoing U.S.-led conflict that's disrupted global supply chains. These geopolitical risks have kept oil prices elevated and energy supplies uncertain, which typically benefits refiners who can convert crude into fuel and profit from the difference between what they pay for oil and what they sell refined products for.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 25,
-    "inputTokens": 23052,
-    "outputTokens": 5528,
-    "estimatedCostUsd": 0.050692,
-    "lastCallHour": "2026-12-03T17"
+    "callsThisMonth": 26,
+    "inputTokens": 23962,
+    "outputTokens": 5734,
+    "estimatedCostUsd": 0.052632,
+    "lastCallHour": "2026-12-03T18"
   }
 }
