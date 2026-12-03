@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-03T19:03:00.199665+00:00",
-  "text": "Marathon Petroleum's stock ticked up 0.31% today and has climbed 1.62% over two weeks, riding a wave of geopolitical tension in the Middle East that's kept oil prices elevated. U.S. crude is trading at $86.72 a barrel and global oil at $98.28, well above recent lows, while American refineries are running at 97.5% capacity \u2014 a sign the company is operating near full throttle to process available crude. The escalating Iran-backed conflict, including Houthi missile strikes toward Saudi Arabia and Iran's threats of energy infrastructure retaliation, has sustained the risk premium on oil prices that benefits refiners like Marathon.\n\nThe broader backdrop also includes a Trump administration signal to stop blocking renewable energy permitting after Congress passed reform, which could ease some long-term pressure on oil demand. However, in the near term, the geopolitical disruption risk and constrained global oil supply are what's driving the stronger price environment Marathon operates in.",
+  "fetchedAt": "2026-12-03T20:02:30.202709+00:00",
+  "text": "Marathon Petroleum fell slightly today after climbing steeply over the previous two trading days. The stock had jumped nearly $8 on December 1st and held most of those gains through December 2nd, likely riding momentum from the House passing a permitting reform bill that energy companies wanted \u2014 a bill Trump is now scheduled to sign today. Today's small pullback appears to be a modest profit-taking moment after a sharp two-day rally, not a reversal of the underlying positive sentiment around faster project approvals for refineries and energy infrastructure.\n\nThe refining environment remains strong: refineries are running at 97.8% capacity, and U.S. crude is holding in the mid-$80s per barrel while global crude sits near $98, keeping margins healthy. That said, geopolitical risk around Iran \u2014 which threatened retaliation against energy infrastructure if its own sites are hit \u2014 could weigh on the sector if regional tensions escalate further, though the data doesn't show that concern breaking through yet.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 27,
-    "inputTokens": 24872,
-    "outputTokens": 5952,
-    "estimatedCostUsd": 0.054632,
-    "lastCallHour": "2026-12-03T19"
+    "callsThisMonth": 28,
+    "inputTokens": 25766,
+    "outputTokens": 6167,
+    "estimatedCostUsd": 0.056601,
+    "lastCallHour": "2026-12-03T20"
   }
 }

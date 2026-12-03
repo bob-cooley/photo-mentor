@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-03T19:02:12.064481+00:00",
-  "text": "ConocoPhillips fell 1.76% today to $138.21, giving back gains from the past two trading days after hitting a recent high of $140.68 on December 2nd. The drop came as geopolitical tensions in the Middle East escalated\u2014Iran threatened retaliation against energy infrastructure across the region if its own facilities were targeted, and Iran-backed Houthis fired cruise missiles toward Saudi Arabia as fighting intensified. These escalations raise the risk of disruptions to global oil supplies, which can create uncertainty for major energy producers even when higher oil prices might theoretically benefit them.\n\nThe sell-off also follows a shift in political winds: the Trump administration signaled it will stop blocking renewable energy after Congress passed permitting reform, and Democrats moved to restrict funding for U.S. military operations against Iran. Together, these suggest potential headwinds for oil and gas expansion that ConocoPhillips had been banking on under the new administration, even as crude prices remain elevated (U.S. oil at $86.72 per barrel).",
+  "fetchedAt": "2026-12-03T20:01:44.838772+00:00",
+  "text": "ConocoPhillips stock fell 2.2% today to $137.60, erasing most of the gains built up over the past three trading days. The timing coincides with news that President Trump will sign permit reform legislation today\u2014a move that might seem pro-energy on the surface, but the market appears to have priced in this win already, and the stock's sharp drop suggests investors are now weighing offsetting headwinds, particularly Iran's threat to retaliate against energy infrastructure across the Middle East if its facilities are targeted, which could disrupt global oil supplies and create geopolitical risk for major oil producers.\n\nThe broader picture shows oil prices diverging: US crude sits at $86.72 per barrel while global Brent crude is at $98.28\u2014a wide gap that reflects both energy market uncertainty and geopolitical tension. While permitting reform removes regulatory hurdles for future projects, the Iran escalation risk and ongoing questions about U.S. military involvement in the region appear to be weighing more heavily on sentiment today than the legislative tailwind.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 27,
-    "inputTokens": 23166,
-    "outputTokens": 5881,
-    "estimatedCostUsd": 0.052571,
-    "lastCallHour": "2026-12-03T19"
+    "callsThisMonth": 28,
+    "inputTokens": 23996,
+    "outputTokens": 6112,
+    "estimatedCostUsd": 0.054556,
+    "lastCallHour": "2026-12-03T20"
   }
 }
