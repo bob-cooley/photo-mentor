@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-03T13:01:25.070720+00:00",
-  "text": "ConocoPhillips rose 0.49% to $140.68 today, continuing a steady climb over the past week that's added 4.5% since late November. The move tracks with crude oil prices holding firm\u2014U.S. oil at $82.24 and global crude at $91.80\u2014underpinned by real geopolitical risk: Iran threatened regional retaliation against energy infrastructure if its own facilities are targeted, and Iran-backed Houthis have escalated missile strikes toward Saudi Arabia. For an oil major like ConocoPhillips, geopolitical tension that threatens Middle Eastern supply keeps the floor under crude prices, which supports earnings.\n\nThe broader trend here is a tug-of-war between supply risk and energy policy headwinds. While the Trump administration signaled it will stop blocking renewable energy after Congress passed permitting reform, the same Congress passed the BAAJA bill to fast-track permits for the energy sector\u2014and Middle East instability is doing more for oil prices right now than any domestic policy shift.",
+  "fetchedAt": "2026-12-03T14:01:32.141812+00:00",
+  "text": "ConocoPhillips rose 0.5% today as crude oil prices strengthened on geopolitical risk. The global oil price sits at $107 per barrel\u2014a substantial premium to U.S. domestic crude at $82\u2014driven by escalating tensions in the Middle East: Iran has threatened to target energy infrastructure across the region if its facilities are hit, and Iran-backed Houthis have fired cruise missiles toward Saudi Arabia. This kind of supply-disruption risk typically pushes oil prices higher, which benefits oil producers like ConocoPhillips.\n\nThe stock's steady climb over the past week (up 4.4% from $134.64 to $140.68) reflects a confluence of factors favoring energy producers: the geopolitical premium on oil, Congressional passage of energy permitting reform, and\u2014perhaps counterintuitively\u2014the Trump administration signaling it will stop blocking renewable energy projects. That last piece suggests a broader deregulatory environment for large-scale infrastructure projects, which could benefit oil and gas companies' expansion plans.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 21,
-    "inputTokens": 18088,
-    "outputTokens": 4510,
-    "estimatedCostUsd": 0.040638,
-    "lastCallHour": "2026-12-03T13"
+    "callsThisMonth": 22,
+    "inputTokens": 18936,
+    "outputTokens": 4738,
+    "estimatedCostUsd": 0.042626,
+    "lastCallHour": "2026-12-03T14"
   }
 }

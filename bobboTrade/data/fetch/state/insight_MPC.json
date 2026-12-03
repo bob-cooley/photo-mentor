@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-03T13:01:54.302019+00:00",
-  "text": "Marathon Petroleum stock edged down 0.3% today to close at $378.74, a modest decline after two straight days of gains. The move reflects mixed signals in the oil market: U.S. crude held steady around $82 per barrel, but escalating Iran-related tensions \u2014 including Iranian threats of regional retaliation and Houthi missile fire toward Saudi Arabia \u2014 create uncertainty about Middle East supply disruptions that could affect refining economics going forward.\n\nThe refining backdrop remains supportive for the industry overall: U.S. refineries are running at 97.5% capacity with relatively tight gasoline and diesel inventories, which typically supports refiner margins. However, the two-week downtrend (-4.26%) suggests investors may be pricing in concern that geopolitical risk premiums in oil prices could collapse if tensions ease, or conversely, that any supply disruption could dampen fuel demand and refining activity.",
+  "fetchedAt": "2026-12-03T14:02:03.772169+00:00",
+  "text": "Marathon Petroleum shares fell slightly today, extending a broader two-week decline. The move came as geopolitical tensions in the Middle East intensified\u2014Iran threatened regional energy infrastructure retaliation and Iran-backed forces fired missiles toward Saudi Arabia\u2014but these headline risks were partly offset by strong refinery operating conditions (refineries running at 97.5%) and robust crude oil prices globally ($107/barrel Brent). The stock has been volatile over the past week, swinging between $346 and $380, suggesting investors are still weighing competing factors.\n\nThe underlying tension is structural: oil prices remain elevated due to Middle East conflict concerns, which should support refiner margins, but uncertainty about whether the conflict will actually disrupt supply\u2014or whether the Trump administration's moves to open permitting for renewable energy will eventually pressure energy demand\u2014is creating hesitation. Refineries are running at peak capacity, capturing the most value from available crude, yet investors aren't pricing in a clear resolution to either the geopolitical or energy-transition uncertainty.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 21,
-    "inputTokens": 19411,
-    "outputTokens": 4647,
-    "estimatedCostUsd": 0.042646,
-    "lastCallHour": "2026-12-03T13"
+    "callsThisMonth": 22,
+    "inputTokens": 20322,
+    "outputTokens": 4866,
+    "estimatedCostUsd": 0.044652,
+    "lastCallHour": "2026-12-03T14"
   }
 }
