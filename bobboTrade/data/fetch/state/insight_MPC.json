@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-03T16:00:54.575236+00:00",
-  "text": "Marathon Petroleum shares fell slightly today as regional oil tensions remain unsettled but haven't translated into supply disruptions that would directly boost refining margins. Despite Iran's threats of retaliation against Middle Eastern energy sites and escalating Houthi missile activity toward Saudi Arabia, U.S. crude oil prices held relatively steady at $86.72 per barrel, and U.S. refineries are running at 97.8% capacity with ample crude and product inventories\u2014conditions that don't create urgency for refinery output or pricing power.\n\nThe stock's small decline also reflects mixed signals for the refining sector: while permitting reforms passed by Congress could support longer-term energy production, the Trump administration's new openness to renewable energy after initially opposing it signals a less uniform pro-oil policy environment. For a refiner like this one, margins depend on the spread between crude input costs and finished fuel prices, which hasn't widened enough today to offset modest profit-taking after the stock's 8% gain over two weeks.",
+  "fetchedAt": "2026-12-03T17:02:20.678742+00:00",
+  "text": "The stock edged up 0.06% today to close at $378.98, capping a strong two-week rally of 1.37%. The move reflects the broader energy sector's reaction to heightened Middle East tensions: Iran's threat to retaliate against energy infrastructure and escalating Houthi attacks on Saudi Arabia raise the real risk of regional supply disruptions, which typically pushes oil prices higher and benefits refiners who process crude into fuel. With U.S. refineries already running at 97.8% capacity and crude inventories relatively tight at 692.6 million barrels, any actual disruption to Middle Eastern supplies would tighten the market further.\n\nThe stock has also benefited from permitting wins for the broader energy sector\u2014the House passed a permitting reform bill on December 1st, and the Trump administration signaled it would ease restrictions on renewables while continuing to push oil and gas expansion. These policy tailwinds, combined with the geopolitical premium on oil, have supported refiner margins over the past week.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 24,
-    "inputTokens": 22142,
-    "outputTokens": 5301,
-    "estimatedCostUsd": 0.048647,
-    "lastCallHour": "2026-12-03T16"
+    "callsThisMonth": 25,
+    "inputTokens": 23052,
+    "outputTokens": 5528,
+    "estimatedCostUsd": 0.050692,
+    "lastCallHour": "2026-12-03T17"
   }
 }

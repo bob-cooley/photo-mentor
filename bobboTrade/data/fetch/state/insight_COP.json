@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-03T16:06:54.957593+00:00",
-  "text": "ConocoPhillips fell 2.1% today to close at $137.68, giving back gains from the past two trading days. The drop came as geopolitical tension in the Middle East intensified\u2014Iran threatened to target energy infrastructure across the region if its own facilities were hit, and Houthi forces fired cruise missiles toward Saudi Arabia. While crude oil prices remain firm (U.S. crude at $86.72/barrel), the escalating risk of direct strikes on energy facilities creates uncertainty about supply disruption, which can weigh on oil stocks even when prices haven't collapsed.\n\nThe sell-off also reflects a shift in the broader energy policy backdrop. The Trump administration signaled it will allow renewable energy projects to move forward after Congress passed permitting reform, marking a potential pivot from earlier efforts to block wind and solar expansion. For a major oil and gas producer like ConocoPhillips, signs that renewable energy may gain more political backing\u2014even as the company benefits from regional energy chaos\u2014can trigger caution among investors weighing the sector's longer-term headwinds.",
+  "fetchedAt": "2026-12-03T17:01:47.471987+00:00",
+  "text": "ConocoPhillips fell 1.74% today after climbing $5.67 (4%) over the prior four trading days. The decline follows Iran's threat to retaliate against energy infrastructure across the Middle East if its own facilities are targeted, alongside escalating Houthi attacks on Saudi Arabia. While these geopolitical risks typically support oil prices (US crude is at $86.72/barrel, global at $98.28), today's sell-off suggests investors are pricing in concern that a wider regional conflict could disrupt supply chains or demand\u2014or that the market is taking profits after a sharp recent run-up.\n\nThe stock's recent strength came as energy permitting reforms advanced through Congress and military pressure on Iran's oil exports intensified, both factors that had supported oil majors. Today's reversal reflects the tension inherent in that position: the same escalation that tightens global oil supply also carries real downside risk if conflict spreads or if political pressure\u2014evident in Senate moves to curb Iran-related military spending\u2014shifts U.S. policy direction.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 24,
-    "inputTokens": 20628,
-    "outputTokens": 5187,
-    "estimatedCostUsd": 0.046563,
-    "lastCallHour": "2026-12-03T16"
+    "callsThisMonth": 25,
+    "inputTokens": 21474,
+    "outputTokens": 5419,
+    "estimatedCostUsd": 0.048569,
+    "lastCallHour": "2026-12-03T17"
   }
 }
