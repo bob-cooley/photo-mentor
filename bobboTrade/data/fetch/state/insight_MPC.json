@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-02T23:49:40.261157+00:00",
-  "text": "Marathon Petroleum's stock fell slightly today after climbing nearly 4% over the past two trading days. The move is modest and comes as oil prices sit in a middling zone\u2014U.S. crude at $86.72 per barrel is well below the global price of $98.28, suggesting weak domestic demand or ample supply, while U.S. refineries are running at a healthy 97.8% capacity. The stock's near-flat day fits a pattern: after a sharp two-week decline of 4.26%, the company appears to be consolidating rather than breaking lower decisively.\n\nThe underlying tension for refiners is becoming clearer in the news flow. While the Trump administration has signaled openness to renewable energy permitting reforms and continues to focus on oil and gas expansion, geopolitical disruptions in the Middle East\u2014including Houthi missile fire toward Saudi Arabia and Iran tensions\u2014remain a wildcard that could disrupt global oil supply at any moment. At the same time, U.S. crude just posted its biggest monthly loss since March 2020, which typically pressures refiner margins if it signals faltering fuel demand.",
+  "fetchedAt": "2026-12-03T13:01:54.302019+00:00",
+  "text": "Marathon Petroleum stock edged down 0.3% today to close at $378.74, a modest decline after two straight days of gains. The move reflects mixed signals in the oil market: U.S. crude held steady around $82 per barrel, but escalating Iran-related tensions \u2014 including Iranian threats of regional retaliation and Houthi missile fire toward Saudi Arabia \u2014 create uncertainty about Middle East supply disruptions that could affect refining economics going forward.\n\nThe refining backdrop remains supportive for the industry overall: U.S. refineries are running at 97.5% capacity with relatively tight gasoline and diesel inventories, which typically supports refiner margins. However, the two-week downtrend (-4.26%) suggests investors may be pricing in concern that geopolitical risk premiums in oil prices could collapse if tensions ease, or conversely, that any supply disruption could dampen fuel demand and refining activity.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 20,
-    "inputTokens": 18500,
-    "outputTokens": 4444,
-    "estimatedCostUsd": 0.04072,
-    "lastCallHour": "2026-12-02T23"
+    "callsThisMonth": 21,
+    "inputTokens": 19411,
+    "outputTokens": 4647,
+    "estimatedCostUsd": 0.042646,
+    "lastCallHour": "2026-12-03T13"
   }
 }

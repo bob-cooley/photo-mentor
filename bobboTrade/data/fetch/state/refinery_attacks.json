@@ -503,6 +503,22 @@
       ],
       "origin": "auto",
       "addedAt": "2026-12-01T13:05:52.143732+00:00"
+    },
+    {
+      "date": "2026-12-03",
+      "facility": "Taneco refinery in Nizhnekamsk",
+      "attacker": "Ukraine",
+      "attackedNation": "Russia",
+      "attribution": "claimed",
+      "id": "2026-12-03-taneco-refinery-in-nizhnekamsk-russia",
+      "sources": [
+        {
+          "name": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/03/8065818/"
+        }
+      ],
+      "origin": "auto",
+      "addedAt": "2026-12-03T13:02:44.125466+00:00"
     }
   ],
   "processedUrls": {
@@ -607,17 +623,20 @@
     "https://www.france24.com/en/europe/20261129-the-week-in-pictures-women-march-against-violence-eu-talks-turn-tense-and-houthis-hit-saudi-oil": "2026-11-29T14:02:31.146594+00:00",
     "https://www.pravda.com.ua/eng/news/2026/11/29/8065211/": "2026-11-29T14:02:33.290905+00:00",
     "https://www.pravda.com.ua/eng/news/2026/11/30/8065337/": "2026-11-30T13:04:17.121589+00:00",
-    "https://meduza.io/en/feature/2026/12/01/gasoline-shortages-return-to-russia-amid-renewed-ukrainian-strikes-on-oil-refineries": "2026-12-01T13:05:52.143393+00:00"
+    "https://meduza.io/en/feature/2026/12/01/gasoline-shortages-return-to-russia-amid-renewed-ukrainian-strikes-on-oil-refineries": "2026-12-01T13:05:52.143393+00:00",
+    "https://www.pravda.com.ua/eng/news/2026/12/03/8065818/": "2026-12-03T13:02:44.125292+00:00",
+    "https://meduza.io/en/news/2026/12/03/russia-says-it-downed-more-than-900-ukrainian-drones-across-the-country-overnight-as-officials-in-the-refinery-city-of-nizhnekamsk-report-industrial-damage": "2026-12-03T13:02:46.647410+00:00",
+    "https://meduza.io/en/news/2026/12/02/russia-s-gasoline-output-fell-by-a-quarter-in-november-as-ukrainian-drone-attacks-bring-back-fuel-shortages-reuters-reports": "2026-12-03T13:02:48.006052+00:00"
   },
   "usage": {
     "month": "2026-12",
-    "calls": 1,
-    "inputTokens": 1264,
-    "outputTokens": 309,
-    "estimatedCostUsd": 0.002809
+    "calls": 4,
+    "inputTokens": 4010,
+    "outputTokens": 832,
+    "estimatedCostUsd": 0.00817
   },
   "backfillDone": true,
   "backfillComplete": false,
-  "lastGdeltOk": true,
-  "lastRunAt": "2026-12-02T15:17:14.633661+00:00"
+  "lastGdeltOk": false,
+  "lastRunAt": "2026-12-03T13:02:48.006134+00:00"
 }
