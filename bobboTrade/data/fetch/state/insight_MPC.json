@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-03T14:02:03.772169+00:00",
-  "text": "Marathon Petroleum shares fell slightly today, extending a broader two-week decline. The move came as geopolitical tensions in the Middle East intensified\u2014Iran threatened regional energy infrastructure retaliation and Iran-backed forces fired missiles toward Saudi Arabia\u2014but these headline risks were partly offset by strong refinery operating conditions (refineries running at 97.5%) and robust crude oil prices globally ($107/barrel Brent). The stock has been volatile over the past week, swinging between $346 and $380, suggesting investors are still weighing competing factors.\n\nThe underlying tension is structural: oil prices remain elevated due to Middle East conflict concerns, which should support refiner margins, but uncertainty about whether the conflict will actually disrupt supply\u2014or whether the Trump administration's moves to open permitting for renewable energy will eventually pressure energy demand\u2014is creating hesitation. Refineries are running at peak capacity, capturing the most value from available crude, yet investors aren't pricing in a clear resolution to either the geopolitical or energy-transition uncertainty.",
+  "fetchedAt": "2026-12-03T15:06:05.148459+00:00",
+  "text": "Marathon Petroleum fell slightly today after climbing sharply over the previous two days. The pullback comes as geopolitical tensions in the Middle East\u2014particularly Iran's threats of retaliation against energy infrastructure and escalating Houthi missile strikes\u2014create uncertainty about regional oil supply disruptions. While U.S. crude is trading at $86.72 per barrel and refineries are running at 97.5% capacity, the market appears to be digesting whether these threats will actually materialize into tighter global oil supplies.\n\nThe stock has gained about 9% over two weeks despite today's dip, which suggests investors are still pricing in support from tight refinery operations and elevated global oil prices (Brent crude at $98.28). However, the recent shift in energy policy\u2014the Trump administration's signal to allow renewable energy development and Senate moves to restrict Iran-related military funding\u2014adds a layer of longer-term uncertainty about energy demand and geopolitical posture that may be tempering enthusiasm.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 22,
-    "inputTokens": 20322,
-    "outputTokens": 4866,
-    "estimatedCostUsd": 0.044652,
-    "lastCallHour": "2026-12-03T14"
+    "callsThisMonth": 23,
+    "inputTokens": 21232,
+    "outputTokens": 5080,
+    "estimatedCostUsd": 0.046632,
+    "lastCallHour": "2026-12-03T15"
   }
 }

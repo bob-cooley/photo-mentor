@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-03T14:01:32.141812+00:00",
-  "text": "ConocoPhillips rose 0.5% today as crude oil prices strengthened on geopolitical risk. The global oil price sits at $107 per barrel\u2014a substantial premium to U.S. domestic crude at $82\u2014driven by escalating tensions in the Middle East: Iran has threatened to target energy infrastructure across the region if its facilities are hit, and Iran-backed Houthis have fired cruise missiles toward Saudi Arabia. This kind of supply-disruption risk typically pushes oil prices higher, which benefits oil producers like ConocoPhillips.\n\nThe stock's steady climb over the past week (up 4.4% from $134.64 to $140.68) reflects a confluence of factors favoring energy producers: the geopolitical premium on oil, Congressional passage of energy permitting reform, and\u2014perhaps counterintuitively\u2014the Trump administration signaling it will stop blocking renewable energy projects. That last piece suggests a broader deregulatory environment for large-scale infrastructure projects, which could benefit oil and gas companies' expansion plans.",
+  "fetchedAt": "2026-12-03T15:03:42.505910+00:00",
+  "text": "ConocoPhillips fell 1.6% today after climbing $5.67 (4%) over the prior four trading days. The drop came as Iran threatened retaliation against energy infrastructure across the Middle East if its own facilities were targeted, raising uncertainty about regional oil supply disruptions. This threat arrived the same day Houthi forces fired cruise missiles toward Riyadh, underscoring escalating tensions in a region already destabilized by broader conflict.\n\nThe stock's recent run-up had been fueled by a tightening geopolitical risk premium\u2014Brent crude (world oil price) sits at $98 versus U.S. crude at $82, a $16 spread suggesting markets are pricing in Middle East supply concerns. Today's pullback likely reflects profit-taking after the four-day rally and profit-taking as headlines shifted from clean energy policy headwinds (which had been pressuring broader energy stocks) to actual military rhetoric that briefly seemed to cement higher crude prices.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 22,
-    "inputTokens": 18936,
-    "outputTokens": 4738,
-    "estimatedCostUsd": 0.042626,
-    "lastCallHour": "2026-12-03T14"
+    "callsThisMonth": 23,
+    "inputTokens": 19782,
+    "outputTokens": 4954,
+    "estimatedCostUsd": 0.044552,
+    "lastCallHour": "2026-12-03T15"
   }
 }
