@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-03T21:02:46.586028+00:00",
-  "text": "Marathon Petroleum fell 0.79% today after climbing nearly $33 over the prior four trading days. The pullback appears tied to conflicting signals in the energy complex: while the Trump administration's permit reform law (signed today) removes barriers to oil and gas projects, Iran's escalating threats to destroy Middle East energy infrastructure sparked geopolitical anxiety that pushed global crude oil prices up 1.5% and world prices to $98 per barrel\u2014suggesting traders are pricing in supply-risk premiums that could eat into refiner margins despite higher throughput potential.\n\nU.S. refineries are running at nearly 98% capacity with relatively high oil inventories (693 million barrels), leaving limited room for the production boost that permitting reform might eventually enable. The competing narratives\u2014regulatory tailwinds for the energy sector versus Middle East tension that could disrupt supply chains\u2014appear to have prompted profit-taking after the stock's four-day rally.",
+  "fetchedAt": "2026-12-03T23:36:11.202499+00:00",
+  "text": "Marathon Petroleum fell 0.78% today after a three-day rally that pushed the stock up $33.59 from late November. The pullback came on the same day Trump signed a permit reform law speeding energy projects, which initially drove the stock up $8.22 on December 1st \u2014 but today's decline suggests investors are taking profits after that run-up, or reacting to competing headwinds: Iran threatened retaliation against energy infrastructure in the Middle East, and the Trump administration signaled it will stop blocking renewable energy, which could reduce long-term demand for refined products.\n\nThe refining backdrop remains supportive for now \u2014 refineries are running at 97.8% capacity and oil inventories are moderate \u2014 but the stock's inability to hold yesterday's gains amid geopolitical tension and a policy shift toward renewables hints at concern over Marathon's longer-term earnings trajectory, even as near-term refinery utilization stays strong.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 29,
-    "inputTokens": 26661,
-    "outputTokens": 6371,
-    "estimatedCostUsd": 0.058516,
-    "lastCallHour": "2026-12-03T21"
+    "callsThisMonth": 30,
+    "inputTokens": 27556,
+    "outputTokens": 6576,
+    "estimatedCostUsd": 0.060436,
+    "lastCallHour": "2026-12-03T23"
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-03T21:02:10.138017+00:00",
-  "text": "ConocoPhillips fell 2.25% today after climbing nearly 5% over the previous four trading days. The drop came despite what might seem like favorable news: Trump signed a permit reform law (BAAJA) on December 3rd that streamlines environmental reviews for energy projects\u2014a win for oil companies. However, the same day brought escalating Iran tensions, with Iran threatening to retaliate against energy infrastructure across the Middle East if its own facilities were hit. That geopolitical risk\u2014which could disrupt global oil supply\u2014may have outweighed the permitting tailwind, especially as crude prices show mixed signals (US oil at $86.72/barrel is relatively stable, but global oil sits at $98.28/barrel, suggesting uneven market sentiment).\n\nThe sell-off also reflects the complexity of the current energy landscape. While permit reform helps oil and gas expansion, the Trump administration is simultaneously signaling it will stop blocking renewable energy after Congress passed the reform bill. For a major integrated oil company like this one, competition from renewables and uncertainty around long-term energy demand can weigh on sentiment, even when near-term regulatory hurdles are cleared.",
+  "fetchedAt": "2026-12-03T23:35:08.644563+00:00",
+  "text": "ConocoPhillips fell 2.3% today after climbing 3.2% over the previous four trading days. The stock peaked at $140.68 on December 2nd and reversed sharply yesterday, likely because geopolitical tensions escalated: Iran threatened retaliatory strikes on Middle Eastern energy infrastructure, which introduced uncertainty about regional oil supply and demand. At the same time, the spread between global crude ($98.28/barrel) and U.S. crude ($86.72/barrel) widened to over $11, suggesting growing concern about the global supply picture relative to domestic availability.\n\nThe sharp reversal came despite Trump signing a permitting reform law on December 3rd that should benefit oil and gas producers by speeding project approvals\u2014a development that had buoyed the stock the day before. The sell-off suggests investors are now weighing geopolitical risk more heavily than the domestic policy tailwind, at least in the near term.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 29,
-    "inputTokens": 24827,
-    "outputTokens": 6362,
-    "estimatedCostUsd": 0.056637,
-    "lastCallHour": "2026-12-03T21"
+    "callsThisMonth": 30,
+    "inputTokens": 25660,
+    "outputTokens": 6569,
+    "estimatedCostUsd": 0.058505,
+    "lastCallHour": "2026-12-03T23"
   }
 }
