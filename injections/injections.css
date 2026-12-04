@@ -348,6 +348,23 @@ header nav .nav-galleries-note a:focus-visible{color:#00968A;}
 @media (min-width:1000px) and (prefers-reduced-motion:reduce){
   header.has-gal-sub.gal-note-shown nav > ul > li.has-galleries-note > .nav-galleries-note{animation:none;}
 }
+/* Phone hamburger (2026-12-04): sublinks in the nav's type (Courier Prime Regular 22px, -0.04em)
+   in the desktop sublink grey #858585, teal on hover/focus; replaces the theme's bold Nunito Sans */
+@media (max-width:999px){
+  html body header nav > ul.primary > li > ul.level-1 > li > .nav-item-title{
+    font-family:"Courier Prime", "Courier New", Courier, monospace;
+    font-size:22px;
+    font-weight:400;
+    letter-spacing:-0.04em;
+    text-transform:lowercase;
+    color:#858585;
+  }
+  html body header nav > ul.primary > li > ul.level-1 > li > .nav-item-title:hover,
+  html body header nav > ul.primary > li > ul.level-1 > li > .nav-item-title:focus-visible{color:#00968A;}
+  html.theme-light body header nav > ul.primary > li > ul.level-1 > li > .nav-item-title:hover,
+  html.theme-light body header nav > ul.primary > li > ul.level-1 > li > .nav-item-title:focus-visible{color:#007A70;}
+}
+
 /* light mode: same grey reads as the lighter secondary row on #EAEAEA; light teal hover */
 @media (min-width:1000px){
   html.theme-light body header.has-gal-sub nav > ul.primary > li > ul.level-1 > li > .nav-item-title:hover,
