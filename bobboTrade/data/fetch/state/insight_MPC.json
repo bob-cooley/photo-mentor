@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-04T06:16:43.552731+00:00",
-  "text": "Marathon Petroleum fell 0.78% today after a three-day rally that had pushed the stock up nearly $33 from late November. The decline follows news that the Trump administration will stop blocking renewable energy projects after Congress passed a permitting reform law\u2014a shift that removes a tailwind refiners had been counting on, since lower renewable energy adoption means more demand for gasoline and diesel. Crude oil prices also edged down slightly (US oil at $86.72/barrel), which pressures refinery margins even as US refineries run at 97.8% capacity utilization.\n\nThe broader context: refiners have benefited from the expectation of extended oil-and-gas-friendly policy, but today's signal that the administration will permit renewable energy projects introduces uncertainty into the demand outlook that refiners depend on for profitability over the next few years.",
+  "fetchedAt": "2026-12-04T12:49:36.368372+00:00",
+  "text": "Marathon Petroleum fell 0.78% today after a sharp run-up over the past three days, closing at $375.78. The stock had climbed nearly $33 (from $346 to $380) between late November and December 1st, likely driven by Trump's signing of the BAAJA permit reform law on December 3rd \u2014 a measure designed to accelerate energy project approvals and reduce environmental review delays, which directly benefits refiners. Today's modest pullback reflects some profit-taking after that rally rather than a major negative catalyst in the refining fundamentals.\n\nThe refining environment remains supportive: U.S. refineries are running at 97.8% capacity, well above typical levels, and crude inventories are moderate at 692.7 million barrels. However, the geopolitical risk from Iran's threat to target Middle East energy infrastructure \u2014 if its own facilities are hit \u2014 adds uncertainty to oil prices and regional supply stability, which could weigh on sentiment even as the structural tailwind from faster permitting remains in place.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 34,
-    "inputTokens": 31148,
-    "outputTokens": 7444,
-    "estimatedCostUsd": 0.068368,
-    "lastCallHour": "2026-12-04T06"
+    "callsThisMonth": 35,
+    "inputTokens": 32061,
+    "outputTokens": 7672,
+    "estimatedCostUsd": 0.070421,
+    "lastCallHour": "2026-12-04T12"
   }
 }
