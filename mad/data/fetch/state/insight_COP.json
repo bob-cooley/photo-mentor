@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-04T04:18:30.255957+00:00",
-  "text": "ConocoPhillips fell 2.3% today after climbing for four straight days to reach $140.68 on Tuesday. The stock pulled back despite a major win for the oil sector: Trump signed a permitting reform law on the same day that streamlines environmental reviews for energy projects. That tailwind had driven the stock up earlier in the week, but today's sell-off suggests investors were taking profits after a sharp four-day rally, or reacting to escalating geopolitical tensions \u2014 Iran threatened to retaliate against Middle Eastern energy infrastructure if its own facilities are targeted, which could disrupt global oil supplies.\n\nThe underlying energy backdrop remains mixed. U.S. crude oil is trading at $86.72 per barrel while global oil sits at $98.28, a wide gap that reflects uncertainty about supply chains and Middle East risk. While the permitting law is a genuine tailwind for oil majors' long-term project development, today's move appears to be a correction after the stock's recent run-up rather than a new negative catalyst.",
+  "fetchedAt": "2026-12-04T05:55:13.609518+00:00",
+  "text": "ConocoPhillips fell 2.3% today after climbing for four straight days to a peak of $140.68 on December 2nd. The drop came the same day Trump signed a broad permit reform law (BAAJA) designed to speed energy projects, which initially drove the stock higher\u2014but today's sell-off suggests investors are pulling back after the initial rally. At the same time, Iran threatened to retaliate against energy infrastructure across the Middle East if its own facilities were targeted, adding geopolitical uncertainty that could weigh on oil prices and energy stocks.\n\nThe timing matters here: oil drillers and refiners had a clear tailwind from the permitting law's passage, pushing ConocoPhillips up nearly 4% in three days. But today's move reverses some of those gains, possibly as the market digests the competing risk that regional conflict in the Middle East could disrupt global oil supply\u2014a classic tug-of-war for energy stocks when domestic policy improves but overseas tensions spike.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 2,
-    "inputTokens": 1666,
-    "outputTokens": 469,
-    "estimatedCostUsd": 0.004011,
-    "lastCallHour": "2026-12-04T04"
+    "callsThisMonth": 3,
+    "inputTokens": 2499,
+    "outputTokens": 691,
+    "estimatedCostUsd": 0.005954,
+    "lastCallHour": "2026-12-04T05"
   }
 }
