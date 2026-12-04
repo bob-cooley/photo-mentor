@@ -122,12 +122,24 @@ main.frontpage ul.gallery.layout-slideshow.gallery-unmounted{
 /* Bottom pinstripe to footer: 16px like the other gaps (global main margin-bottom is 20px) */
 main:has(> ul.gallery.layout-slideshow){margin-bottom:16px;}
 
-/* Header nav (2026-11-09): typewriter style from Bob's old prototype. Courier New Regular 22px,
-   letters tightened -0.04em, #CCCCCC text, current page #00BCAC, hover/focus a darker #00968A.
+/* Courier Prime Regular (2026-12-03), self-hosted so the nav looks the same on every device.
+   SIL Open Font License 1.1, see courier-prime-OFL.txt beside this file. Latin subset from
+   Google Fonts. Courier New stays as the fallback while the file loads. */
+@font-face{
+  font-family:"Courier Prime";
+  font-style:normal;
+  font-weight:400;
+  font-display:swap;
+  src:url("/courier-prime-regular.woff2") format("woff2");
+}
+
+/* Header nav (2026-11-09): typewriter style from Bob's old prototype. 22px (Courier New until
+   2026-12-03, now Courier Prime), letters tightened -0.04em, #CCCCCC text, current page #00BCAC,
+   hover/focus a darker #00968A.
    Teal now marks the current page, so the theme's hover/active underline is turned off.
    ul.primary in every selector outranks the theme's li.active:not(:hover) rule (mode-dark.css). */
 header nav > ul.primary > li > .nav-item-title{
-  font-family:"Courier New", Courier, monospace;
+  font-family:"Courier Prime", "Courier New", Courier, monospace;
   font-weight:400;
   font-size:22px;
   letter-spacing:-0.04em;
@@ -222,12 +234,12 @@ header nav .nav-galleries-note a:focus-visible{color:#00968A;}
 }
 
 /* Slash separators between top-level items, desktop only (phone nav is a stacked hamburger list).
-   Were pipes "|" until 2026-11-28. 0.6ch of space each side (1ch = one Courier New character). */
+   Were pipes "|" until 2026-11-28. 0.6ch of space each side (1ch = one monospace character). */
 @media (min-width:1000px){
   header nav > ul.primary{column-gap:0;}
   header nav > ul > li + li::before{
     content:"/";
-    font-family:"Courier New", Courier, monospace;
+    font-family:"Courier Prime", "Courier New", Courier, monospace;
     font-size:22px;
     color:#CCCCCC;
     padding-inline:0.6ch;
