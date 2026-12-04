@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-11-29T05:04:04.998522+00:00",
-  "text": "Marathon Petroleum bounced back today with a 3.9% gain after losing over 12% in the prior week, likely driven by geopolitical risk creeping back into oil markets. News of potential Iran conflict escalation\u2014including claims of strikes on U.S. military assets in the region\u2014has reversed the November oil selloff that crushed refiner stocks as traders suddenly feared supply disruptions rather than the surplus they'd been pricing in just days earlier.\n\nThe timing matters: U.S. crude fell to $82 per barrel, but global Brent crude sits at $91.80, a spread that reflects Middle East tension premiums. With American refineries humming at 97.5% utilization and product inventories high, any disruption to oil flows from the conflict zone would tighten margins and boost refining economics\u2014exactly what Marathon needs after the week's sharp decline.",
+  "fetchedAt": "2026-12-04T03:51:23.944757+00:00",
+  "text": "Marathon Petroleum fell 0.78% today after a three-day rally that had pushed the stock up nearly $33 from late November. The decline follows a sharp run-up yesterday tied to Trump's signing of the BAAJA permit reform law, which speeds approval for energy infrastructure projects\u2014a direct positive for refiners' expansion plans. The pullback today suggests some profit-taking after that move rather than a fundamental shift; refineries are running near full capacity at 97.8%, and crude spreads remain reasonably wide with US oil at $86.72 and global oil at $98.28.\n\nThe underlying backdrop remains supportive for the refining sector. The same permitting reform that drove yesterday's gain reduces long-term regulatory friction for Marathon and peers, though geopolitical tensions\u2014Iran's threats to strike regional energy sites\u2014add uncertainty to crude supply that could cut either way for a refiner depending on how prices move.",
   "status": "ok",
   "usage": {
-    "month": "2026-11",
-    "callsThisMonth": 24,
-    "inputTokens": 21278,
-    "outputTokens": 5164,
-    "estimatedCostUsd": 0.047098,
-    "lastCallHour": "2026-11-29T05"
+    "month": "2026-12",
+    "callsThisMonth": 1,
+    "inputTokens": 895,
+    "outputTokens": 200,
+    "estimatedCostUsd": 0.001895,
+    "lastCallHour": "2026-12-04T03"
   }
 }

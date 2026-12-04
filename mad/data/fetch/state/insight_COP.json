@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-11-29T05:03:54.909312+00:00",
-  "text": "ConocoPhillips gained 1.3% today as oil markets steadied after days of geopolitical uncertainty. The move comes as investors digest conflicting signals: oil prices remain under pressure (US crude at $82/barrel, down from earlier in November) due to expected Middle East supply recovery, but rising tension between Iran and U.S. forces\u2014including disputed claims about strikes on a U.S. aircraft carrier\u2014has introduced new risk that could disrupt that supply recovery and support prices.\n\nThe stock has been volatile over the past week, down 2.3% over two weeks but bouncing back the last few days as these Iran-related headlines have sharpened the focus on geopolitical risk. For a major oil producer, any threat to global oil flows translates into upside potential for prices and earnings, which is likely offsetting investor concerns about the collapsed climate deal (COP31) that rejected binding fossil fuel commitments.",
+  "fetchedAt": "2026-12-04T03:51:11.841981+00:00",
+  "text": "ConocoPhillips fell 2.3% today after climbing for four straight days to a peak of $140.68 on December 2nd. The drop came despite Trump signing permit reform legislation (BAAJA) on December 3rd \u2014 a law that should benefit large oil and gas companies by speeding project approvals. The timing suggests the market may have already priced in that win over the past few days, or investors are reacting to countervailing news: Iran's escalating threats to destroy Middle East energy infrastructure if attacked, which could disrupt global oil supply and create geopolitical risk for major producers.\n\nThe stock's vulnerability to these cross-currents is sharpened by oil price weakness. US crude is trading at $86.72 per barrel, down notably from where it was likely trading when the stock was hitting $140+ \u2014 and the gap between US oil ($86.72) and world oil prices ($98.28) suggests crude is under real pressure domestically. For an integrated oil company, lower oil prices eat directly into profits, which may be the dominant force overwhelming the tailwind from permitting reform.",
   "status": "ok",
   "usage": {
-    "month": "2026-11",
-    "callsThisMonth": 24,
-    "inputTokens": 19875,
-    "outputTokens": 4747,
-    "estimatedCostUsd": 0.04361,
-    "lastCallHour": "2026-11-29T05"
+    "month": "2026-12",
+    "callsThisMonth": 1,
+    "inputTokens": 833,
+    "outputTokens": 243,
+    "estimatedCostUsd": 0.002048,
+    "lastCallHour": "2026-12-04T03"
   }
 }

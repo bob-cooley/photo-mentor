@@ -1,7 +1,7 @@
 {
   "payload": {
     "ticker": "COP",
-    "fetchedAt": "2026-11-29T05:03:36.082937+00:00",
+    "fetchedAt": "2026-12-04T03:50:56.541740+00:00",
     "source": "SEC XBRL company facts (data.sec.gov)",
     "currency": "USD",
     "current": {
@@ -11,7 +11,7 @@
       "perShare": 0.84,
       "exDate": null,
       "payDate": "2026-12-01",
-      "status": "upcoming"
+      "status": "paid"
     },
     "history": [
       {

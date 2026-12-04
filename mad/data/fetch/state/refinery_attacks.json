@@ -307,17 +307,18 @@
     "https://www.pravda.com.ua/eng/news/2026/11/15/8062944/": "2026-11-16T02:30:37.757010+00:00",
     "https://www.pravda.com.ua/eng/news/2026/11/28/8065136/": "2026-11-29T05:04:51.393912+00:00",
     "https://www.cnbc.com/2026/11/25/ukraine-putin-russia-oil-refinery-attacks.html": "2026-11-29T05:04:53.408362+00:00",
-    "https://www.cnbc.com/2026/11/23/trump-iran-war-hormuz-saudi-.html": "2026-11-29T05:04:54.795287+00:00"
+    "https://www.cnbc.com/2026/11/23/trump-iran-war-hormuz-saudi-.html": "2026-11-29T05:04:54.795287+00:00",
+    "https://meduza.io/en/news/2026/12/03/russia-says-it-downed-more-than-900-ukrainian-drones-across-the-country-overnight-as-officials-in-the-refinery-city-of-nizhnekamsk-report-industrial-damage": "2026-12-04T03:52:10.870767+00:00"
   },
   "usage": {
-    "month": "2026-11",
-    "calls": 18,
-    "inputTokens": 21610,
-    "outputTokens": 2608,
-    "estimatedCostUsd": 0.03465
+    "month": "2026-12",
+    "calls": 1,
+    "inputTokens": 984,
+    "outputTokens": 323,
+    "estimatedCostUsd": 0.002599
   },
   "lastGdeltOk": false,
   "backfillDone": true,
   "backfillComplete": false,
-  "lastRunAt": "2026-11-29T05:04:54.795526+00:00"
+  "lastRunAt": "2026-12-04T03:52:10.871027+00:00"
 }
