@@ -73,11 +73,12 @@ footer nav:has(ul.socialmedia){margin-left:auto;}
 }
 footer .footer-tagline{
   margin:0;
-  font-family:"Courier New", Courier, monospace;
+  font-family:"Courier Prime", "Courier New", Courier, monospace;  /* Courier Prime since 2026-12-03 */
   font-size:20px;
   font-weight:700;
   /* +0.02em gives bold the same visible gap between letters as the nav's regular at -0.04em
-     (bold glyphs are wider: measured ink gap 0.062em vs 0.123em at equal spacing) */
+     (bold glyphs are wider: measured ink gap 0.062em vs 0.123em at equal spacing).
+     Measured on Courier New; kept unchanged for Courier Prime. */
   letter-spacing:0.02em;
   color:#FFFFFF;
 }
@@ -90,8 +91,8 @@ body > div[align]{
   max-width:1300px;
   margin-inline:auto;
   padding-inline:48px;
-  font-family:"Courier New", Courier, monospace;
-  font-weight:400;  /* Courier New's lightest weight (it only ships regular and bold) */
+  font-family:"Courier Prime", "Courier New", Courier, monospace;  /* Courier Prime since 2026-12-03 */
+  font-weight:400;  /* lightest weight (Courier Prime ships regular and bold) */
   font-size:14px;
   letter-spacing:-0.04em;
   color:#666666;
@@ -122,7 +123,8 @@ main.frontpage ul.gallery.layout-slideshow.gallery-unmounted{
 /* Bottom pinstripe to footer: 16px like the other gaps (global main margin-bottom is 20px) */
 main:has(> ul.gallery.layout-slideshow){margin-bottom:16px;}
 
-/* Courier Prime Regular (2026-12-03), self-hosted so the nav looks the same on every device.
+/* Courier Prime Regular + Bold (2026-12-03), self-hosted so the nav, footer tagline and
+   copyright look the same on every device.
    SIL Open Font License 1.1, see courier-prime-OFL.txt beside this file. Latin subset from
    Google Fonts. Courier New stays as the fallback while the file loads. */
 @font-face{
@@ -131,6 +133,13 @@ main:has(> ul.gallery.layout-slideshow){margin-bottom:16px;}
   font-weight:400;
   font-display:swap;
   src:url("/courier-prime-regular.woff2") format("woff2");
+}
+@font-face{
+  font-family:"Courier Prime";
+  font-style:normal;
+  font-weight:700;
+  font-display:swap;
+  src:url("/courier-prime-bold.woff2") format("woff2");
 }
 
 /* Header nav (2026-11-09): typewriter style from Bob's old prototype. 22px (Courier New until
