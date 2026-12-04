@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-04T05:55:24.250229+00:00",
-  "text": "Marathon Petroleum fell 0.78% today after climbing steeply over the previous two trading days\u2014a pullback from a sharp rally rather than a dramatic break. The stock had jumped nearly 2.3% on December 1st following passage of the permitting reform bill (BAAJA), which speeds approval for energy infrastructure projects and is a concrete win for refiners and oil producers. Today's modest decline looks like profit-taking after that two-day run rather than a reversal driven by new negative news.\n\nThe refining environment remains supportive: refineries are running at 97.8% capacity utilization, US crude is trading around $86.70 per barrel, and storage levels are moderate across gasoline and diesel. The permitting law passed with bipartisan support, which removes a structural headwind for future refining and energy expansion. The geopolitical tension around Iran does add uncertainty to global oil markets, but it hasn't yet translated into a sharp oil price spike that would dramatically improve refiner margins.",
+  "fetchedAt": "2026-12-04T06:18:57.095417+00:00",
+  "text": "Marathon Petroleum fell 0.78% today to close at $375.78, pulling back after a four-day rally that took the stock from $346 to nearly $380. The decline came as oil prices softened slightly (US crude at $86.72, down from the $90+ range that fueled the recent run-up) and amid broader uncertainty about geopolitical tensions in the Middle East\u2014Iran threatened regional retaliation if its energy sites are targeted, which creates unpredictability for refinery margins and crude supply flows that refiners like Marathon depend on.\n\nThe refining environment remains solid with refineries running at 97.8% capacity, but the recent string of pro-oil headlines (Trump's permit reform law, signals to unblock oil and gas projects) may have already priced in some upside earlier this week. Today's pullback looks more like profit-taking after a sharp four-day gain than a fundamental shift in the refining or energy backdrop.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 3,
-    "inputTokens": 2685,
-    "outputTokens": 599,
-    "estimatedCostUsd": 0.00568,
-    "lastCallHour": "2026-12-04T05"
+    "callsThisMonth": 4,
+    "inputTokens": 3592,
+    "outputTokens": 810,
+    "estimatedCostUsd": 0.007642,
+    "lastCallHour": "2026-12-04T06"
   }
 }

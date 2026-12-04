@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-04T05:55:13.609518+00:00",
-  "text": "ConocoPhillips fell 2.3% today after climbing for four straight days to a peak of $140.68 on December 2nd. The drop came the same day Trump signed a broad permit reform law (BAAJA) designed to speed energy projects, which initially drove the stock higher\u2014but today's sell-off suggests investors are pulling back after the initial rally. At the same time, Iran threatened to retaliate against energy infrastructure across the Middle East if its own facilities were targeted, adding geopolitical uncertainty that could weigh on oil prices and energy stocks.\n\nThe timing matters here: oil drillers and refiners had a clear tailwind from the permitting law's passage, pushing ConocoPhillips up nearly 4% in three days. But today's move reverses some of those gains, possibly as the market digests the competing risk that regional conflict in the Middle East could disrupt global oil supply\u2014a classic tug-of-war for energy stocks when domestic policy improves but overseas tensions spike.",
+  "fetchedAt": "2026-12-04T06:18:45.804778+00:00",
+  "text": "ConocoPhillips fell 2.3% today after climbing steadily over the prior three trading days to hit $140.67. The drop came as oil prices softened\u2014U.S. crude slipped to $86.72 per barrel today\u2014and follows a day of mixed energy headlines on December 3rd. While Trump's permit reform law signed that day was generally bullish for oil and gas developers, Iran's threat to target regional energy infrastructure if hit, combined with reports of Iranian oil slipping past U.S. blockades, likely weighed on crude prices and energy stocks as traders recalculated supply-disruption risk.\n\nThe sell-off also reflects a minor profit-taking moment after a sharp three-day rally. The stock had climbed nearly $5 from November 25 to December 2, so a pullback of this size is a normal consolidation before the next leg of a move, especially as broader oil sentiment remains mixed between structural tailwinds (faster permitting for energy projects) and near-term headwinds (softer prices and geopolitical uncertainty in the Middle East).",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 3,
-    "inputTokens": 2499,
-    "outputTokens": 691,
-    "estimatedCostUsd": 0.005954,
-    "lastCallHour": "2026-12-04T05"
+    "callsThisMonth": 4,
+    "inputTokens": 3344,
+    "outputTokens": 932,
+    "estimatedCostUsd": 0.008004,
+    "lastCallHour": "2026-12-04T06"
   }
 }
