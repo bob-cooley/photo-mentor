@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-04T03:48:33.086972+00:00",
-  "text": "ConocoPhillips dropped 2.3% today after climbing $5.50 over the previous four trading days. The sharp reversal came the same day Trump signed a major permitting reform law (BAAJA) that streamlines environmental reviews for energy projects\u2014a development that should theoretically favor oil and gas companies. The pullback suggests the market had already priced in this win during the run-up, and traders are now taking profits, or the law's passage has removed a source of near-term positive momentum.\n\nThe timing also coincides with fresh geopolitical risk: Iran threatened to retaliate against energy infrastructure across the Middle East if its own facilities are targeted, escalating regional tensions. While this kind of rhetoric can support oil prices by creating supply uncertainty, today's move in crude\u2014US oil closed below $87 per barrel\u2014didn't hold enough strength to carry the energy sector forward, leaving the stock vulnerable to profit-taking after a strong multi-day rally.",
+  "fetchedAt": "2026-12-04T04:15:30.779388+00:00",
+  "text": "ConocoPhillips fell 2.3% today after climbing for four straight days to a peak of $140.68 yesterday. The drop came as geopolitical tension in the Middle East intensified \u2014 Iran threatened retaliatory strikes on regional energy infrastructure if its own facilities were hit, a threat that typically unsettles oil markets and can weigh on integrated energy companies. At the same time, U.S. crude slipped to $86.72 per barrel, down from the $87\u2013$88 range that had supported the stock's recent rally.\n\nThe sell-off also reflects conflicting signals for the energy sector. While Trump's permit reform law signed today should theoretically help oil and gas development long-term, the administration's simultaneous signaling that it will stop blocking renewable energy after the bill passed suggests a shifting political stance that may dampen enthusiasm for pure-play oil producers. The combination of Middle East risk, oil price softness, and mixed policy direction appears to have trimmed some of the gains from the rally that began late last month.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 31,
-    "inputTokens": 26493,
-    "outputTokens": 6779,
-    "estimatedCostUsd": 0.060388,
-    "lastCallHour": "2026-12-04T03"
+    "callsThisMonth": 32,
+    "inputTokens": 27326,
+    "outputTokens": 7006,
+    "estimatedCostUsd": 0.062356,
+    "lastCallHour": "2026-12-04T04"
   }
 }

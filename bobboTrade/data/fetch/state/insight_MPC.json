@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-04T03:49:05.269240+00:00",
-  "text": "Marathon Petroleum fell 0.78% today after a three-day rally that pushed the stock up nearly $33 since late November. The retreat comes as oil prices softened\u2014U.S. crude dropped to $86.72 a barrel today from the recent high\u2014and despite refineries running at near-capacity (97.8%), crude and product inventories remain elevated (gasoline and diesel storage both well above seasonal averages). After the sharp gains following the permitting reform bill's passage on December 1st, the stock appears to be giving back some gains as the initial enthusiasm fades.\n\nThe broader context is mixed for refiners right now. While the Trump administration's new permitting law removes regulatory hurdles for energy infrastructure and signals less opposition to oil and gas expansion, geopolitical tensions with Iran continue to create uncertainty\u2014Iran has threatened retaliation on regional energy sites. At the same time, elevated crude inventories and softer oil prices suggest refining margins may face headwinds in the near term, which limits how much upside the permitting news can drive for a refiner's bottom line.",
+  "fetchedAt": "2026-12-04T04:16:37.071960+00:00",
+  "text": "Marathon Petroleum fell 0.78% today after climbing steeply over the prior two trading days. The drop comes as geopolitical risk around Iran escalated \u2014 with threats of Iranian retaliation against Middle Eastern energy infrastructure and reports of Iranian oil slipping past U.S. naval blockades \u2014 which could disrupt global oil supply. At the same time, the Trump administration's signal on 2026-12-02 that it may allow renewable energy projects to proceed after passing the BAAJA permitting reform created some uncertainty about the administration's long-term energy priorities, potentially weighing on refiner sentiment despite the pro-fossil-fuel regulatory backdrop.\n\nRefineries are running at 97.8% capacity with healthy crude and product inventories, so near-term operational fundamentals remain solid. However, the stock's pullback after a three-day rally suggests investors are recalibrating how much upside to expect from permitting reform now that the bill is law \u2014 and are pricing in some caution around the geopolitical wildcards in the Middle East.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 31,
-    "inputTokens": 28451,
-    "outputTokens": 6813,
-    "estimatedCostUsd": 0.062516,
-    "lastCallHour": "2026-12-04T03"
+    "callsThisMonth": 32,
+    "inputTokens": 29346,
+    "outputTokens": 7041,
+    "estimatedCostUsd": 0.064551,
+    "lastCallHour": "2026-12-04T04"
   }
 }
