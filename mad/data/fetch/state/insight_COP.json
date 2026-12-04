@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-04T03:51:11.841981+00:00",
-  "text": "ConocoPhillips fell 2.3% today after climbing for four straight days to a peak of $140.68 on December 2nd. The drop came despite Trump signing permit reform legislation (BAAJA) on December 3rd \u2014 a law that should benefit large oil and gas companies by speeding project approvals. The timing suggests the market may have already priced in that win over the past few days, or investors are reacting to countervailing news: Iran's escalating threats to destroy Middle East energy infrastructure if attacked, which could disrupt global oil supply and create geopolitical risk for major producers.\n\nThe stock's vulnerability to these cross-currents is sharpened by oil price weakness. US crude is trading at $86.72 per barrel, down notably from where it was likely trading when the stock was hitting $140+ \u2014 and the gap between US oil ($86.72) and world oil prices ($98.28) suggests crude is under real pressure domestically. For an integrated oil company, lower oil prices eat directly into profits, which may be the dominant force overwhelming the tailwind from permitting reform.",
+  "fetchedAt": "2026-12-04T04:18:30.255957+00:00",
+  "text": "ConocoPhillips fell 2.3% today after climbing for four straight days to reach $140.68 on Tuesday. The stock pulled back despite a major win for the oil sector: Trump signed a permitting reform law on the same day that streamlines environmental reviews for energy projects. That tailwind had driven the stock up earlier in the week, but today's sell-off suggests investors were taking profits after a sharp four-day rally, or reacting to escalating geopolitical tensions \u2014 Iran threatened to retaliate against Middle Eastern energy infrastructure if its own facilities are targeted, which could disrupt global oil supplies.\n\nThe underlying energy backdrop remains mixed. U.S. crude oil is trading at $86.72 per barrel while global oil sits at $98.28, a wide gap that reflects uncertainty about supply chains and Middle East risk. While the permitting law is a genuine tailwind for oil majors' long-term project development, today's move appears to be a correction after the stock's recent run-up rather than a new negative catalyst.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 1,
-    "inputTokens": 833,
-    "outputTokens": 243,
-    "estimatedCostUsd": 0.002048,
-    "lastCallHour": "2026-12-04T03"
+    "callsThisMonth": 2,
+    "inputTokens": 1666,
+    "outputTokens": 469,
+    "estimatedCostUsd": 0.004011,
+    "lastCallHour": "2026-12-04T04"
   }
 }
