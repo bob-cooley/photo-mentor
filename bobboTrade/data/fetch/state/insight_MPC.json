@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-04T04:16:37.071960+00:00",
-  "text": "Marathon Petroleum fell 0.78% today after climbing steeply over the prior two trading days. The drop comes as geopolitical risk around Iran escalated \u2014 with threats of Iranian retaliation against Middle Eastern energy infrastructure and reports of Iranian oil slipping past U.S. naval blockades \u2014 which could disrupt global oil supply. At the same time, the Trump administration's signal on 2026-12-02 that it may allow renewable energy projects to proceed after passing the BAAJA permitting reform created some uncertainty about the administration's long-term energy priorities, potentially weighing on refiner sentiment despite the pro-fossil-fuel regulatory backdrop.\n\nRefineries are running at 97.8% capacity with healthy crude and product inventories, so near-term operational fundamentals remain solid. However, the stock's pullback after a three-day rally suggests investors are recalibrating how much upside to expect from permitting reform now that the bill is law \u2014 and are pricing in some caution around the geopolitical wildcards in the Middle East.",
+  "fetchedAt": "2026-12-04T05:53:09.161739+00:00",
+  "text": "Marathon Petroleum fell 0.78% today after climbing sharply over the prior three trading days. The stock pulled back from a four-day high of $379.86 on December 1st\u2014the same day the House passed the BAAJA permitting reform bill that streamlines environmental reviews for energy projects. Today's modest decline likely reflects profit-taking after that rally, though the fundamental backdrop for refiners remains solid: US crude is trading at $86.72 per barrel with refineries running at 97.8% capacity utilization, leaving limited room for output growth.\n\nThe regional tension around Iran\u2014with threats of retaliation against energy infrastructure in the Middle East\u2014creates upside risk for oil prices and refining margins, which could support the stock longer-term. However, the broader political environment now includes signals that the Trump administration may ease its blanket opposition to renewable energy following Congress's permitting deal, which could dampen some of the near-term euphoria that refiners had priced in earlier this week.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 32,
-    "inputTokens": 29346,
-    "outputTokens": 7041,
-    "estimatedCostUsd": 0.064551,
-    "lastCallHour": "2026-12-04T04"
+    "callsThisMonth": 33,
+    "inputTokens": 30241,
+    "outputTokens": 7260,
+    "estimatedCostUsd": 0.066541,
+    "lastCallHour": "2026-12-04T05"
   }
 }

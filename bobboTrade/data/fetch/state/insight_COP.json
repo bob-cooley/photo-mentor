@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-04T04:15:30.779388+00:00",
-  "text": "ConocoPhillips fell 2.3% today after climbing for four straight days to a peak of $140.68 yesterday. The drop came as geopolitical tension in the Middle East intensified \u2014 Iran threatened retaliatory strikes on regional energy infrastructure if its own facilities were hit, a threat that typically unsettles oil markets and can weigh on integrated energy companies. At the same time, U.S. crude slipped to $86.72 per barrel, down from the $87\u2013$88 range that had supported the stock's recent rally.\n\nThe sell-off also reflects conflicting signals for the energy sector. While Trump's permit reform law signed today should theoretically help oil and gas development long-term, the administration's simultaneous signaling that it will stop blocking renewable energy after the bill passed suggests a shifting political stance that may dampen enthusiasm for pure-play oil producers. The combination of Middle East risk, oil price softness, and mixed policy direction appears to have trimmed some of the gains from the rally that began late last month.",
+  "fetchedAt": "2026-12-04T05:52:36.950941+00:00",
+  "text": "ConocoPhillips dropped 2.3% today after climbing for three straight days to a peak of $140.68 on December 2nd. The timing of the decline\u2014coming immediately after Trump signed the permit reform law (BAAJA) on December 3rd\u2014suggests investors may have already priced in that positive catalyst when the bill passed the House and Senate. Oil prices themselves offer no clear explanation: US crude sits at $86.72 per barrel and world crude at $98.28, holding relatively steady from the recent run-up that helped push the stock higher.\n\nThe other December 3rd headline\u2014Iran's threat to attack Middle East energy infrastructure if its own facilities are hit\u2014could be weighing on sentiment as well. Geopolitical risk to oil supplies typically supports crude prices and energy stocks, but that threat arrived the same day as the permitting win, creating competing narratives. The modest decline today may reflect profit-taking after a strong four-day rally rather than a fundamental shift in the company's outlook.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 32,
-    "inputTokens": 27326,
-    "outputTokens": 7006,
-    "estimatedCostUsd": 0.062356,
-    "lastCallHour": "2026-12-04T04"
+    "callsThisMonth": 33,
+    "inputTokens": 28159,
+    "outputTokens": 7228,
+    "estimatedCostUsd": 0.064299,
+    "lastCallHour": "2026-12-04T05"
   }
 }
