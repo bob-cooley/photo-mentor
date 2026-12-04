@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-03T23:36:11.202499+00:00",
-  "text": "Marathon Petroleum fell 0.78% today after a three-day rally that pushed the stock up $33.59 from late November. The pullback came on the same day Trump signed a permit reform law speeding energy projects, which initially drove the stock up $8.22 on December 1st \u2014 but today's decline suggests investors are taking profits after that run-up, or reacting to competing headwinds: Iran threatened retaliation against energy infrastructure in the Middle East, and the Trump administration signaled it will stop blocking renewable energy, which could reduce long-term demand for refined products.\n\nThe refining backdrop remains supportive for now \u2014 refineries are running at 97.8% capacity and oil inventories are moderate \u2014 but the stock's inability to hold yesterday's gains amid geopolitical tension and a policy shift toward renewables hints at concern over Marathon's longer-term earnings trajectory, even as near-term refinery utilization stays strong.",
+  "fetchedAt": "2026-12-04T03:49:05.269240+00:00",
+  "text": "Marathon Petroleum fell 0.78% today after a three-day rally that pushed the stock up nearly $33 since late November. The retreat comes as oil prices softened\u2014U.S. crude dropped to $86.72 a barrel today from the recent high\u2014and despite refineries running at near-capacity (97.8%), crude and product inventories remain elevated (gasoline and diesel storage both well above seasonal averages). After the sharp gains following the permitting reform bill's passage on December 1st, the stock appears to be giving back some gains as the initial enthusiasm fades.\n\nThe broader context is mixed for refiners right now. While the Trump administration's new permitting law removes regulatory hurdles for energy infrastructure and signals less opposition to oil and gas expansion, geopolitical tensions with Iran continue to create uncertainty\u2014Iran has threatened retaliation on regional energy sites. At the same time, elevated crude inventories and softer oil prices suggest refining margins may face headwinds in the near term, which limits how much upside the permitting news can drive for a refiner's bottom line.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 30,
-    "inputTokens": 27556,
-    "outputTokens": 6576,
-    "estimatedCostUsd": 0.060436,
-    "lastCallHour": "2026-12-03T23"
+    "callsThisMonth": 31,
+    "inputTokens": 28451,
+    "outputTokens": 6813,
+    "estimatedCostUsd": 0.062516,
+    "lastCallHour": "2026-12-04T03"
   }
 }
