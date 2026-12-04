@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-04T05:53:09.161739+00:00",
-  "text": "Marathon Petroleum fell 0.78% today after climbing sharply over the prior three trading days. The stock pulled back from a four-day high of $379.86 on December 1st\u2014the same day the House passed the BAAJA permitting reform bill that streamlines environmental reviews for energy projects. Today's modest decline likely reflects profit-taking after that rally, though the fundamental backdrop for refiners remains solid: US crude is trading at $86.72 per barrel with refineries running at 97.8% capacity utilization, leaving limited room for output growth.\n\nThe regional tension around Iran\u2014with threats of retaliation against energy infrastructure in the Middle East\u2014creates upside risk for oil prices and refining margins, which could support the stock longer-term. However, the broader political environment now includes signals that the Trump administration may ease its blanket opposition to renewable energy following Congress's permitting deal, which could dampen some of the near-term euphoria that refiners had priced in earlier this week.",
+  "fetchedAt": "2026-12-04T06:16:43.552731+00:00",
+  "text": "Marathon Petroleum fell 0.78% today after a three-day rally that had pushed the stock up nearly $33 from late November. The decline follows news that the Trump administration will stop blocking renewable energy projects after Congress passed a permitting reform law\u2014a shift that removes a tailwind refiners had been counting on, since lower renewable energy adoption means more demand for gasoline and diesel. Crude oil prices also edged down slightly (US oil at $86.72/barrel), which pressures refinery margins even as US refineries run at 97.8% capacity utilization.\n\nThe broader context: refiners have benefited from the expectation of extended oil-and-gas-friendly policy, but today's signal that the administration will permit renewable energy projects introduces uncertainty into the demand outlook that refiners depend on for profitability over the next few years.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 33,
-    "inputTokens": 30241,
-    "outputTokens": 7260,
-    "estimatedCostUsd": 0.066541,
-    "lastCallHour": "2026-12-04T05"
+    "callsThisMonth": 34,
+    "inputTokens": 31148,
+    "outputTokens": 7444,
+    "estimatedCostUsd": 0.068368,
+    "lastCallHour": "2026-12-04T06"
   }
 }

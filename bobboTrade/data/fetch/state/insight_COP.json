@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-04T05:52:36.950941+00:00",
-  "text": "ConocoPhillips dropped 2.3% today after climbing for three straight days to a peak of $140.68 on December 2nd. The timing of the decline\u2014coming immediately after Trump signed the permit reform law (BAAJA) on December 3rd\u2014suggests investors may have already priced in that positive catalyst when the bill passed the House and Senate. Oil prices themselves offer no clear explanation: US crude sits at $86.72 per barrel and world crude at $98.28, holding relatively steady from the recent run-up that helped push the stock higher.\n\nThe other December 3rd headline\u2014Iran's threat to attack Middle East energy infrastructure if its own facilities are hit\u2014could be weighing on sentiment as well. Geopolitical risk to oil supplies typically supports crude prices and energy stocks, but that threat arrived the same day as the permitting win, creating competing narratives. The modest decline today may reflect profit-taking after a strong four-day rally rather than a fundamental shift in the company's outlook.",
+  "fetchedAt": "2026-12-04T06:15:51.169179+00:00",
+  "text": "ConocoPhillips fell 2.3% today after climbing for four straight days to a peak of $140.68 on December 2nd. The drop came as oil prices weakened, with U.S. crude sliding to $86.72 a barrel\u2014a meaningful pullback from levels that had been supporting the stock's recent rally. The timing matters: the stock peaked right after Trump signed a permit reform law to accelerate energy projects on December 3rd, suggesting investors may have already priced in that bullish catalyst before today's sell-off.\n\nThe broader picture shows some cross-currents in the energy market. While the permit reform law removes regulatory hurdles for future oil and gas development\u2014normally supportive for an integrated energy company like this\u2014concerns about Middle East instability (Iran's retaliation threats) and ongoing negotiations over Iran's oil reaching markets via blockade-runners create uncertainty about near-term crude supplies and pricing direction.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 33,
-    "inputTokens": 28159,
-    "outputTokens": 7228,
-    "estimatedCostUsd": 0.064299,
-    "lastCallHour": "2026-12-04T05"
+    "callsThisMonth": 34,
+    "inputTokens": 29004,
+    "outputTokens": 7433,
+    "estimatedCostUsd": 0.066169,
+    "lastCallHour": "2026-12-04T06"
   }
 }
