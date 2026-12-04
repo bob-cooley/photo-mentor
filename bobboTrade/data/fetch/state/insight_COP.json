@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-04T12:49:07.805968+00:00",
-  "text": "ConocoPhillips fell 2.3% today after climbing for five straight days to a peak of $140.68 on December 2nd. The drop came as crude oil prices weakened: US oil slipped to $86.72 per barrel today, down from levels that supported the recent rally. While a permit reform law signed on December 3rd should help energy projects move faster domestically, that tailwind wasn't enough to offset the broader pullback in oil prices, which typically drives refiner and producer stocks higher or lower in lockstep.\n\nThe stock is still up 2.3% over the past two weeks despite today's decline, suggesting investors remain constructive on the energy sector. However, the geopolitical tension around Iranian energy infrastructure\u2014with threats of regional retaliation\u2014adds uncertainty to crude supply and demand, which can create volatility in stocks like this one.",
+  "fetchedAt": "2026-12-04T21:21:38.750973+00:00",
+  "text": "ConocoPhillips fell slightly today as oil prices weakened on concerns about oversupply in 2027. A major analyst warning that oil could drop to $60 a barrel next year\u2014driven by surging U.S. production, OPEC boosting output, and the UAE raising volumes\u2014put pressure on energy stocks broadly. The stock had already retreated sharply yesterday from $140.68 to $137.51, and today's modest decline extends that pullback.\n\nThe decline comes despite a recent tailwind: last week's permit reform law signed by Trump should help oil companies expedite major projects with fewer environmental hurdles. However, that benefit appears overshadowed right now by the near-term supply glut concerns heading into 2027, which directly threaten margins for refiners and producers if prices fall as far as some expect.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 35,
-    "inputTokens": 29855,
-    "outputTokens": 7625,
-    "estimatedCostUsd": 0.06798,
-    "lastCallHour": "2026-12-04T12"
+    "callsThisMonth": 36,
+    "inputTokens": 30729,
+    "outputTokens": 7808,
+    "estimatedCostUsd": 0.069769,
+    "lastCallHour": "2026-12-04T21"
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-04T12:49:36.368372+00:00",
-  "text": "Marathon Petroleum fell 0.78% today after a sharp run-up over the past three days, closing at $375.78. The stock had climbed nearly $33 (from $346 to $380) between late November and December 1st, likely driven by Trump's signing of the BAAJA permit reform law on December 3rd \u2014 a measure designed to accelerate energy project approvals and reduce environmental review delays, which directly benefits refiners. Today's modest pullback reflects some profit-taking after that rally rather than a major negative catalyst in the refining fundamentals.\n\nThe refining environment remains supportive: U.S. refineries are running at 97.8% capacity, well above typical levels, and crude inventories are moderate at 692.7 million barrels. However, the geopolitical risk from Iran's threat to target Middle East energy infrastructure \u2014 if its own facilities are hit \u2014 adds uncertainty to oil prices and regional supply stability, which could weigh on sentiment even as the structural tailwind from faster permitting remains in place.",
+  "fetchedAt": "2026-12-04T21:22:08.536539+00:00",
+  "text": "Marathon Petroleum stock moved up just barely today, finishing at $376.08, while the broader two-week trend has been solidly positive at 2.22%. The stock had a sharp run-up from late November through early December but has now plateaued \u2014 today's flat close comes after several days of modest pullback following Tuesday's peak near $380. Nothing in the data here clearly explains today's small move; it appears to be ordinary trading noise after the stock's recent 5% climb.\n\nThe two-week rally itself, though, tracks the refining environment: U.S. refineries are running at 97.8% capacity, and the permit reform bill signed on December 3rd removes some regulatory friction for energy infrastructure projects going forward. These tailwinds have been real, but they're competing with a longer shadow cast by this morning's CNBC segment suggesting oil could fall to $60 a barrel in 2027 if global supply floods the market \u2014 a scenario that would pressure refiner margins and earnings.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 35,
-    "inputTokens": 32061,
-    "outputTokens": 7672,
-    "estimatedCostUsd": 0.070421,
-    "lastCallHour": "2026-12-04T12"
+    "callsThisMonth": 36,
+    "inputTokens": 32997,
+    "outputTokens": 7892,
+    "estimatedCostUsd": 0.072457,
+    "lastCallHour": "2026-12-04T21"
   }
 }
