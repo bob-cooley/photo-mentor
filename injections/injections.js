@@ -276,9 +276,11 @@ z=Math.max(0.75,Math.min(1,z));if(z<1)d.style.zoom=z})();
       if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; // new tab/window
       if (link.target && link.target !== "_self") return;
 
-      // "galleries" points at the "/#" placeholder; its click only opens the note.
-      // REMOVE THIS with the click-cancel in initGalleriesNote once galleries gets a real URL.
-      if (link.parentNode.classList.contains("has-galleries-note")) {
+      // Placeholder links ("galleries" and its sublinks point at "/#" or "#" until the galleries
+      // exist): do nothing. Without this, "/#" would load the homepage from every other page.
+      // The galleries item's click only opens the menu and note (see initGalleriesMenu).
+      var rawHref = link.getAttribute("href") || "";
+      if (rawHref === "#" || rawHref === "/#" || link.parentNode.classList.contains("has-galleries-note")) {
         e.preventDefault();
         e.stopPropagation();
         return;
@@ -398,10 +400,302 @@ z=Math.max(0.75,Math.min(1,z));if(z<1)d.style.zoom=z})();
     p.insertBefore(strong, br);
   }
 
+  /* ===================================================================
+     Galleries submenu (2026-12-04), desktop and iPad landscape (>= 1000px).
+     The sublinks are IO200 menu items set as "sub link" under Galleries, so
+     the phone hamburger lists them with no help from here. On desktop:
+       - hovering "galleries" for GAL_OPEN_DELAY_MS opens it: the nav rises
+         12px while the sublinks slide in from the #container's right edge
+         and ease into place (CSS sets the end position, injections.css
+         "Galleries submenu"). The slide is delayed so its leading edge
+         reaches the nav's right end just as the nav finishes rising.
+       - the "coming soon" note shows under the sublinks once they settle.
+       - over the sublinks, moving the mouse drifts them the opposite way
+         at a fixed speed, between the end position (leftmost) and flush
+         with the nav's right end.
+       - leaving for GAL_CLOSE_DELAY_MS closes it in reverse; the nav drops
+         only after the sublinks have passed out from under it.
+       - touch (iPad): tap "galleries" to open or close, tap elsewhere to close.
+       - keyboard: focus inside opens it, focus leaving closes it.
+     Motion runs on requestAnimationFrame and writes two CSS variables on
+     <header>: --gal-rise (0 to 1) and --gal-x (sublink offset in px).
+     =================================================================== */
+  var GAL_OPEN_DELAY_MS = 150;   // hover intent before opening
+  var GAL_CLOSE_DELAY_MS = 400;  // grace period after the pointer leaves
+  var GAL_RISE_MS = 220;         // nav rise / drop
+  var GAL_IN_MS = 700;           // sublinks slide in
+  var GAL_OUT_MS = 500;          // sublinks slide out
+  var GAL_DRIFT_SPEED = 120;     // px per second while the mouse moves over the sublinks
+  var GAL_DRIFT_HOLD_MS = 80;    // drift stops this long after the mouse stops
+
+  function easeOutCubic(t) {
+    return 1 - Math.pow(1 - t, 3);
+  }
+
+  function easeInOutCubic(t) {
+    return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+  }
+
+  // time fraction at which an easing curve reaches progress p
+  function easeInverse(ease, p) {
+    if (p <= 0) return 0;
+    if (p >= 1) return 1;
+    var lo = 0, hi = 1;
+    for (var i = 0; i < 30; i++) {
+      var mid = (lo + hi) / 2;
+      if (ease(mid) < p) lo = mid; else hi = mid;
+    }
+    return (lo + hi) / 2;
+  }
+
+  function initGalleriesMenu() {
+    var header = document.querySelector("header");
+    var li = document.querySelector("header nav > ul > li.has-galleries-note");
+    if (!header || !li) return;
+    var sub = li.querySelector(":scope > ul");
+    var link = li.querySelector(":scope > .nav-item-title");
+    if (!sub || !link) return;
+    var items = sub.querySelectorAll(":scope > li");
+    if (!items.length) return;
+
+    var desktop = window.matchMedia("(min-width: 1000px)");
+    var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var phase = "closed";      // closed | opening | open | closing
+    var rise = 0;              // 0 = nav at rest, 1 = raised 12px
+    var x = 0;                 // sublink offset in px (0 = end position)
+    var startX = 0;            // offset that puts the first sublink at the container edge
+    var navEdgeX = 0;          // offset at which the first sublink's left edge meets the nav's right end
+    var driftMax = 0;          // offset that puts the last sublink flush with the nav's right end
+    var tweens = {};
+    var frame = 0;
+    var openTimer = 0, closeTimer = 0;
+    var lastPointer = "mouse";
+    var driftDir = 0, driftLastMove = 0, driftLastX = null, lastFrame = 0;
+
+    function write() {
+      header.style.setProperty("--gal-rise", rise.toFixed(4));
+      header.style.setProperty("--gal-x", x.toFixed(2) + "px");
+    }
+
+    function pageZoom() {
+      var z = parseFloat(document.documentElement.style.zoom);
+      return z > 0 ? z : 1;
+    }
+
+    // measured with the sublinks at the end position; CSS px (divide out the fit-to-window zoom)
+    function measure() {
+      var keep = x;
+      x = 0;
+      write();
+      var z = pageZoom();
+      var first = items[0].getBoundingClientRect();
+      var last = items[items.length - 1].getBoundingClientRect();
+      var clip = sub.getBoundingClientRect();
+      var head = header.getBoundingClientRect();
+      var linkBox = link.getBoundingClientRect();
+      startX = (clip.right - first.left) / z + 2;
+      navEdgeX = (head.right - first.left) / z;
+      driftMax = Math.max(0, (head.right - last.right) / z);
+      header.style.setProperty("--gal-note-right", ((head.right - linkBox.right) / z).toFixed(2) + "px");
+      x = keep;
+      write();
+    }
+
+    function tween(key, to, dur, ease, delay, done) {
+      var from = key === "rise" ? rise : x;
+      tweens[key] = { from: from, to: to, dur: Math.max(1, dur), ease: ease, start: performance.now() + (delay || 0), done: done };
+      run();
+    }
+
+    function run() {
+      if (!frame) {
+        lastFrame = performance.now();
+        frame = window.requestAnimationFrame(step);
+      }
+    }
+
+    function step(now) {
+      frame = 0;
+      var dt = Math.min(0.05, (now - lastFrame) / 1000);
+      lastFrame = now;
+      var busy = false;
+      ["rise", "x"].forEach(function (key) {
+        var t = tweens[key];
+        if (!t) return;
+        busy = true;
+        if (now < t.start) return;
+        var k = Math.min(1, (now - t.start) / t.dur);
+        var v = t.from + (t.to - t.from) * t.ease(k);
+        if (key === "rise") rise = v; else x = v;
+        if (k >= 1) {
+          delete tweens[key];
+          if (t.done) t.done();
+        }
+      });
+      // drift: fixed speed, opposite to the mouse, only while the menu is fully open
+      if (phase === "open" && !tweens.x && driftDir && now - driftLastMove < GAL_DRIFT_HOLD_MS) {
+        x = Math.max(0, Math.min(driftMax, x + driftDir * GAL_DRIFT_SPEED * dt));
+        busy = true;
+      }
+      write();
+      if (busy || Object.keys(tweens).length) frame = window.requestAnimationFrame(step);
+    }
+
+    function open() {
+      window.clearTimeout(closeTimer);
+      window.clearTimeout(openTimer);
+      if (phase === "open" || phase === "opening" || !desktop.matches) return;
+      var fromClosed = phase === "closed";
+      if (fromClosed) {
+        measure();
+        x = startX;
+        write();
+      }
+      phase = "opening";
+      header.classList.add("gal-sub-shown", "gal-open");
+      if (reduced) {
+        tweens = {};
+        rise = 1;
+        x = 0;
+        write();
+        settle();
+        return;
+      }
+      tween("rise", 1, GAL_RISE_MS * (1 - rise), easeOutCubic, 0);
+      var delay = 0;
+      if (fromClosed && startX > 0) {
+        // leading edge reaches the nav's right end exactly when the nav has finished rising
+        var arrive = GAL_IN_MS * easeInverse(easeInOutCubic, (startX - navEdgeX) / startX);
+        delay = Math.max(0, GAL_RISE_MS - arrive);
+      }
+      var dur = startX > 0 ? GAL_IN_MS * (x / startX) : GAL_IN_MS;
+      tween("x", 0, dur, easeInOutCubic, delay, settle);
+    }
+
+    function settle() {
+      if (phase !== "opening") return;
+      phase = "open";
+      header.classList.add("gal-note-shown");
+    }
+
+    function close(instant) {
+      window.clearTimeout(openTimer);
+      window.clearTimeout(closeTimer);
+      if (phase === "closed" || phase === "closing") return;
+      phase = "closing";
+      header.classList.remove("gal-note-shown", "gal-open");
+      if (instant || reduced || !desktop.matches) {
+        tweens = {};
+        rise = 0;
+        x = startX;
+        write();
+        finish();
+        return;
+      }
+      var x0 = x;
+      var span = Math.max(1, startX - x0);
+      var dur = Math.max(150, GAL_OUT_MS * span / Math.max(1, startX));
+      // the nav drops once the first sublink has passed out from under it
+      var pass = x0 >= navEdgeX ? 0 : dur * easeInverse(easeInOutCubic, (navEdgeX - x0) / span);
+      tween("x", startX, dur, easeInOutCubic, 0, null);
+      tween("rise", 0, GAL_RISE_MS * rise, easeOutCubic, pass, finish);
+    }
+
+    function finish() {
+      if (phase !== "closing") return;
+      phase = "closed";
+      header.classList.remove("gal-sub-shown");
+    }
+
+    // ---- hover (mouse) ----
+    li.addEventListener("pointerenter", function (e) {
+      lastPointer = e.pointerType || "mouse";
+      if (lastPointer !== "mouse") return;
+      window.clearTimeout(closeTimer);
+      if (phase === "closing") {
+        open();
+        return;
+      }
+      if (phase !== "closed") return;
+      window.clearTimeout(openTimer);
+      openTimer = window.setTimeout(open, GAL_OPEN_DELAY_MS);
+    });
+    li.addEventListener("pointerleave", function (e) {
+      if ((e.pointerType || "mouse") !== "mouse") return;
+      window.clearTimeout(openTimer);
+      if (phase === "closed") return;
+      window.clearTimeout(closeTimer);
+      closeTimer = window.setTimeout(function () { close(false); }, GAL_CLOSE_DELAY_MS);
+    });
+
+    // ---- drift over the sublinks ----
+    sub.addEventListener("pointerenter", function (e) {
+      driftLastX = e.clientX;
+    });
+    sub.addEventListener("pointermove", function (e) {
+      if ((e.pointerType || "mouse") !== "mouse") return;
+      if (driftLastX === null) driftLastX = e.clientX;
+      var dx = e.clientX - driftLastX;
+      driftLastX = e.clientX;
+      if (!dx) return;
+      driftDir = dx > 0 ? -1 : 1;  // mouse right -> sublinks left
+      driftLastMove = performance.now();
+      if (phase === "open") run();
+    });
+    sub.addEventListener("pointerleave", function () {
+      driftLastX = null;
+      driftDir = 0;
+    });
+
+    // ---- touch: tap "galleries" toggles; tap elsewhere closes ----
+    // document capture runs before initNavFade's header listener, which cancels the click itself
+    document.addEventListener("pointerdown", function (e) {
+      lastPointer = e.pointerType || "mouse";
+      if (lastPointer !== "mouse" && phase !== "closed" && !li.contains(e.target)) close(false);
+    }, true);
+    document.addEventListener("click", function (e) {
+      if (lastPointer === "mouse" || !desktop.matches) return;
+      if (!e.target.closest || e.target.closest(".nav-item-title") !== link) return;
+      if (phase === "open" || phase === "opening") close(false); else open();
+    }, true);
+
+    // ---- keyboard ----
+    li.addEventListener("focusin", function (e) {
+      // keyboard only: a click or tap also focuses the link, and those are handled above
+      var visible = false;
+      try { visible = e.target.matches(":focus-visible"); } catch (err) { visible = false; }
+      if (visible && desktop.matches) open();
+    });
+    li.addEventListener("focusout", function (e) {
+      if (e.relatedTarget && li.contains(e.relatedTarget)) return;
+      close(false);
+    });
+
+    // ---- layout changes: snap closed (positions depend on width and zoom) ----
+    function reset() {
+      close(true);
+      tweens = {};
+      rise = 0;
+      x = 0;
+      header.classList.remove("gal-sub-shown", "gal-open", "gal-note-shown");
+      header.style.removeProperty("--gal-rise");
+      header.style.removeProperty("--gal-x");
+      phase = "closed";
+    }
+    window.addEventListener("resize", function () {
+      if (phase !== "closed") reset();
+    });
+    if (desktop.addEventListener) desktop.addEventListener("change", reset);
+
+    header.classList.add("has-gal-sub");
+    write();
+  }
+
   function init() {
     init404Flicker();
     initNavAmpersand();
     initGalleriesNote();
+    initGalleriesMenu();
     initFooterTagline();
     initFit();
     initNavFade();

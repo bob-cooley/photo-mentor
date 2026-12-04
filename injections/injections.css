@@ -255,6 +255,108 @@ header nav .nav-galleries-note a:focus-visible{color:#00968A;}
   }
 }
 
+/* Galleries submenu (2026-12-04), desktop and iPad landscape. The sublinks are IO200 "sub link"
+   items under Galleries (ul.level-1); the phone hamburger shows them with the theme's own styles.
+   injections.js (initGalleriesMenu) adds header.has-gal-sub and animates two variables:
+   --gal-rise (0 to 1, nav lifts 12px) and --gal-x (sublink offset in px, 0 = end position).
+   The sublink row is a clip window from the header's left edge to the #container's right edge
+   (48px past the content edge), so the sublinks appear from that edge. End position: the last
+   sublink's right edge 196px left of the nav's right end (Bob's mockup 03, 2026-12-04).
+   Classes: gal-sub-shown (row visible), gal-open ("galleries" teal), gal-note-shown (popup). */
+@media (min-width:1000px){
+  header.has-gal-sub nav > ul.primary > li.has-galleries-note{position:static;}
+  /* nav rise: the top-level links and their slashes, not the <ul> (a transform there would
+     become the containing block for the sublink row) */
+  header.has-gal-sub nav > ul.primary > li > .nav-item-title,
+  header.has-gal-sub nav > ul.primary > li + li::before{
+    display:inline-block;
+    transform:translateY(calc(var(--gal-rise, 0) * -12px));
+  }
+  html body header.has-gal-sub nav > ul.primary > li > ul.level-1{
+    display:flex;
+    flex-wrap:nowrap;
+    justify-content:flex-end;
+    gap:0;
+    position:absolute;
+    top:calc(100% - 22px);  /* baseline ~27px under the raised nav's baseline, ~11px above the pinstripe (mockup 03) */
+    left:0;
+    right:-48px;            /* #container side padding: the clip ends at the container edge */
+    margin:0;
+    padding:0 calc(48px + 196px) 0 0;
+    overflow:hidden;
+    background:transparent;
+    box-shadow:none;
+    pointer-events:none;    /* only the links themselves take the pointer */
+    visibility:hidden;
+    z-index:5;
+    white-space:nowrap;
+    font-size:22px;
+  }
+  html body header.has-gal-sub.gal-sub-shown nav > ul.primary > li > ul.level-1{visibility:visible;}
+  html body header.has-gal-sub nav > ul.primary > li > ul.level-1 > li{
+    position:static;
+    padding:0;
+    line-height:1.5;
+    pointer-events:auto;
+    transform:translateX(var(--gal-x, 0px));
+  }
+  html body header.has-gal-sub nav > ul.primary > li > ul.level-1 > li > .nav-item-title{
+    display:inline;
+    padding:0;
+    font-family:"Courier Prime", "Courier New", Courier, monospace;
+    font-size:22px;
+    font-weight:400;
+    letter-spacing:-0.04em;
+    line-height:1.5;
+    text-transform:lowercase;
+    text-decoration:none;
+    color:#858585;
+    background:none;
+  }
+  html body header.has-gal-sub nav > ul.primary > li > ul.level-1 > li > .nav-item-title:hover,
+  html body header.has-gal-sub nav > ul.primary > li > ul.level-1 > li > .nav-item-title:focus-visible{
+    color:#00968A;
+  }
+  /* backslash separators, spaced like the top-level slashes */
+  html body header.has-gal-sub nav > ul.primary > li > ul.level-1 > li + li::before{
+    content:"\\";
+    font-family:"Courier Prime", "Courier New", Courier, monospace;
+    font-size:22px;
+    color:#858585;
+    padding-inline:0.6ch;
+  }
+  /* "galleries" stays teal (the hover color) while the submenu is open */
+  header.has-gal-sub.gal-open nav > ul.primary > li.has-galleries-note > .nav-item-title{color:#00968A;}
+
+  /* "coming soon" note: now under the sublink row, same 11px gap it had under "galleries",
+     right edge still aligned with "galleries" (--gal-note-right, measured by injections.js) */
+  header.has-gal-sub nav > ul > li.has-galleries-note > .nav-galleries-note{
+    display:none;
+    top:calc(100% + 22px);  /* sublink row bottom (100% - 22px + 33px line) + 11px */
+    right:var(--gal-note-right, 0px);
+    margin-top:0;
+  }
+  header.has-gal-sub.gal-note-shown nav > ul > li.has-galleries-note > .nav-galleries-note{
+    display:block;
+    animation:gal-note-in 200ms ease-out both;
+  }
+}
+@keyframes gal-note-in{
+  from{opacity:0;transform:translateY(-4px);}
+  to{opacity:1;transform:none;}
+}
+@media (min-width:1000px) and (prefers-reduced-motion:reduce){
+  header.has-gal-sub.gal-note-shown nav > ul > li.has-galleries-note > .nav-galleries-note{animation:none;}
+}
+/* light mode: same grey reads as the lighter secondary row on #EAEAEA; light teal hover */
+@media (min-width:1000px){
+  html.theme-light body header.has-gal-sub nav > ul.primary > li > ul.level-1 > li > .nav-item-title:hover,
+  html.theme-light body header.has-gal-sub nav > ul.primary > li > ul.level-1 > li > .nav-item-title:focus-visible,
+  html.theme-light header.has-gal-sub.gal-open nav > ul.primary > li.has-galleries-note > .nav-item-title{
+    color:#007A70;
+  }
+}
+
 /* Contact page: match Bio page's 900px reading width */
 main.template-contact div.custom-html,
 main.template-contact form.form-background{
