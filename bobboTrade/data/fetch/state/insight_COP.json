@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-04T21:21:38.750973+00:00",
-  "text": "ConocoPhillips fell slightly today as oil prices weakened on concerns about oversupply in 2027. A major analyst warning that oil could drop to $60 a barrel next year\u2014driven by surging U.S. production, OPEC boosting output, and the UAE raising volumes\u2014put pressure on energy stocks broadly. The stock had already retreated sharply yesterday from $140.68 to $137.51, and today's modest decline extends that pullback.\n\nThe decline comes despite a recent tailwind: last week's permit reform law signed by Trump should help oil companies expedite major projects with fewer environmental hurdles. However, that benefit appears overshadowed right now by the near-term supply glut concerns heading into 2027, which directly threaten margins for refiners and producers if prices fall as far as some expect.",
+  "fetchedAt": "2026-12-05T03:19:23.102055+00:00",
+  "text": "ConocoPhillips fell slightly today, capping a sharp three-day decline from $140.67 on December 2nd to $137.33 now. The main driver is oil price weakness and analyst concern about oversupply: a prominent CNBC segment today warned that 2027 could see oil prices fall to $60 a barrel given record U.S. production, OPEC boosting output, and the UAE raising volumes. With crude currently around $86\u2013$98 per barrel depending on the grade, that prospect of a dramatic supply glut next year is weighing on energy stocks.\n\nThe sell-off also reflects a reversal in the near-term sentiment after two weeks of modest gains. While a Trump-backed permit reform law signed on December 3rd could theoretically speed some energy projects, that positive is being overshadowed by the concrete threat of falling oil prices\u2014which directly squeeze refiners' and producers' margins and cash flows.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 36,
-    "inputTokens": 30729,
-    "outputTokens": 7808,
-    "estimatedCostUsd": 0.069769,
-    "lastCallHour": "2026-12-04T21"
+    "callsThisMonth": 37,
+    "inputTokens": 31603,
+    "outputTokens": 8017,
+    "estimatedCostUsd": 0.071688,
+    "lastCallHour": "2026-12-05T03"
   }
 }

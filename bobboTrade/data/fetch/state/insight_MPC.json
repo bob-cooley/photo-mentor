@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-04T21:22:08.536539+00:00",
-  "text": "Marathon Petroleum stock moved up just barely today, finishing at $376.08, while the broader two-week trend has been solidly positive at 2.22%. The stock had a sharp run-up from late November through early December but has now plateaued \u2014 today's flat close comes after several days of modest pullback following Tuesday's peak near $380. Nothing in the data here clearly explains today's small move; it appears to be ordinary trading noise after the stock's recent 5% climb.\n\nThe two-week rally itself, though, tracks the refining environment: U.S. refineries are running at 97.8% capacity, and the permit reform bill signed on December 3rd removes some regulatory friction for energy infrastructure projects going forward. These tailwinds have been real, but they're competing with a longer shadow cast by this morning's CNBC segment suggesting oil could fall to $60 a barrel in 2027 if global supply floods the market \u2014 a scenario that would pressure refiner margins and earnings.",
+  "fetchedAt": "2026-12-05T03:19:53.027143+00:00",
+  "text": "Marathon Petroleum's stock was essentially flat today, up just 0.11%, but the stock has climbed 2.25% over two weeks as oil prices and refinery utilization have held firm \u2014 U.S. crude is at $86.72 per barrel and refineries are running at 97.8% capacity, both solid levels for a refiner's margins. However, a major headwind emerged today: an analyst warned that oil could fall to $60 a barrel in 2027 due to a flood of new supply from U.S. production records, OPEC members raising output, and other producers entering the market. That supply surge would compress refining margins significantly if it plays out.\n\nThe Trump administration's new permit reform law signed on December 3rd could help offset some of that pressure by accelerating energy infrastructure projects, but the timing works against refiners \u2014 faster approvals and lower regulatory costs benefit the energy sector broadly, yet the looming oversupply of crude would still weigh on what refiners can earn per barrel processed.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 36,
-    "inputTokens": 32997,
-    "outputTokens": 7892,
-    "estimatedCostUsd": 0.072457,
-    "lastCallHour": "2026-12-04T21"
+    "callsThisMonth": 37,
+    "inputTokens": 33935,
+    "outputTokens": 8118,
+    "estimatedCostUsd": 0.074525,
+    "lastCallHour": "2026-12-05T03"
   }
 }
