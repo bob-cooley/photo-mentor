@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-05T03:19:53.027143+00:00",
-  "text": "Marathon Petroleum's stock was essentially flat today, up just 0.11%, but the stock has climbed 2.25% over two weeks as oil prices and refinery utilization have held firm \u2014 U.S. crude is at $86.72 per barrel and refineries are running at 97.8% capacity, both solid levels for a refiner's margins. However, a major headwind emerged today: an analyst warned that oil could fall to $60 a barrel in 2027 due to a flood of new supply from U.S. production records, OPEC members raising output, and other producers entering the market. That supply surge would compress refining margins significantly if it plays out.\n\nThe Trump administration's new permit reform law signed on December 3rd could help offset some of that pressure by accelerating energy infrastructure projects, but the timing works against refiners \u2014 faster approvals and lower regulatory costs benefit the energy sector broadly, yet the looming oversupply of crude would still weigh on what refiners can earn per barrel processed.",
+  "fetchedAt": "2026-12-05T12:55:00.461401+00:00",
+  "text": "The stock was essentially flat today, gaining just 0.11%, but it's up 2.25% over the past two weeks as refineries operate near full capacity (97.8%) and crude inventories sit at comfortable levels. The refining environment remains supportive despite oil prices fluctuating \u2014 U.S. crude at $86.72 a barrel gives refiners a decent margin to work with, and gasoline and diesel stocks suggest steady demand without oversupply pressure.\n\nThe modest gain fits into a broader volatility around oil's direction. While geopolitical tensions in the Strait of Hormuz are keeping prices elevated, analysts are warning that 2027 could flood the market with crude from U.S. production gains, OPEC output increases, and new supplies from the UAE, which could pressure prices downward and tighten refiner margins if it happens.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 37,
-    "inputTokens": 33935,
-    "outputTokens": 8118,
-    "estimatedCostUsd": 0.074525,
-    "lastCallHour": "2026-12-05T03"
+    "callsThisMonth": 38,
+    "inputTokens": 34877,
+    "outputTokens": 8307,
+    "estimatedCostUsd": 0.076412,
+    "lastCallHour": "2026-12-05T12"
   }
 }
