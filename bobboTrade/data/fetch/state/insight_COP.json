@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-05T12:54:33.886976+00:00",
-  "text": "ConocoPhillips fell slightly today, a minor pullback after a sharp run-up over the past three trading days that saw the stock gain nearly 3% from $136.80 to $140.67. The decline reflects broader headwinds for oil majors: analysts are warning that 2027 could see a glut of crude hit the market, with U.S. production at record levels, OPEC and the UAE both raising output, and new energy coming online from South America\u2014a combination that could push oil prices down toward $60 a barrel, well below today's $86.72 for U.S. crude.\n\nThe stock's recent strength came despite this outlook, likely driven by geopolitical risk premium\u2014the Strait of Hormuz disruption mentioned this week has delayed major energy infrastructure projects and tightened near-term supply. That temporary tailwind now appears to be fading as traders weigh the longer-term risk of oversupply, pulling the stock back down after its three-day rally.",
+  "fetchedAt": "2026-12-05T21:07:14.146498+00:00",
+  "text": "ConocoPhillips fell slightly today in a market where oil prices are under pressure from oversupply concerns. Yesterday the stock dropped 2.3%, and today's small decline continues that downward move\u2014analysts flagged that 2027 could see a significant glut of oil hitting markets, with U.S. production at record levels, OPEC raising output, and even non-OPEC producers like the UAE increasing volumes. When more oil is expected to flood the market, prices tend to weaken, which directly pressures the profit margins of oil producers like ConocoPhillips.\n\nThe backdrop is a wider tension between near-term supply concerns and geopolitical disruptions that temporarily support prices. The Strait of Hormuz disruption is costing major producers billions and delaying equipment shipments, which typically supports oil prices by tightening supply\u2014and that's reflected in today's data, where world oil is trading at $98 versus U.S. oil at $86 (the gap reflects regional supply tightness). But the market's dominant worry right now appears to be the flood of new barrels coming in 2027, which is outweighing the bullish effect of current disruptions.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 38,
-    "inputTokens": 32481,
-    "outputTokens": 8241,
-    "estimatedCostUsd": 0.073686,
-    "lastCallHour": "2026-12-05T12"
+    "callsThisMonth": 39,
+    "inputTokens": 33359,
+    "outputTokens": 8504,
+    "estimatedCostUsd": 0.075879,
+    "lastCallHour": "2026-12-05T21"
   }
 }

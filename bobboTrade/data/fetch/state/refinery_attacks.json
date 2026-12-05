@@ -638,6 +638,6 @@
   },
   "backfillDone": true,
   "backfillComplete": false,
-  "lastGdeltOk": true,
-  "lastRunAt": "2026-12-04T21:22:39.372169+00:00"
+  "lastGdeltOk": false,
+  "lastRunAt": "2026-12-05T21:08:30.676431+00:00"
 }

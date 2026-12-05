@@ -1,7 +1,7 @@
 {
   "payload": {
     "ticker": "MPC",
-    "fetchedAt": "2026-12-05T12:54:53.993627+00:00",
+    "fetchedAt": "2026-12-05T21:07:34.356890+00:00",
     "source": "finance.yahoo.com",
     "windowDays": 60,
     "status": "ok",
