@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-06T14:02:37.618201+00:00",
-  "text": "The stock inched up today with virtually no movement\u2014a 0.11% gain on a day when refinery utilization hit 97.8%, near maximum capacity, and crude oil held steady around $87 per barrel. The tiny price change reflects a market in holding pattern: refineries are running hot and storage levels remain moderate, which should normally support margins, but there's no fresh catalyst pushing the stock meaningfully higher right now.\n\nThe two-week rally of 2.25% that brought the stock here likely reflects strong operational conditions\u2014refineries packed with work and demand holding up\u2014but today's flatness may signal traders are digesting longer-term headwinds. Yesterday's commentary that oil could fall to $60 a barrel in 2027 due to global production coming online (U.S. record output, OPEC members raising volumes) is the kind of story that caps enthusiasm even when current conditions look solid.",
+  "fetchedAt": "2026-12-06T15:02:11.879459+00:00",
+  "text": "Marathon Petroleum gained slightly today in a choppy week that's seen the stock climb 2.25% over two weeks. The modest move reflects cross-cutting pressures: U.S. crude is holding around $86.70 a barrel while refineries are running at 97.8% capacity, near their peak, which typically supports refining margins and profits. However, a major analyst warned today that oil could fall to $60 a barrel next year as U.S. production hits record levels and OPEC and other producers boost output\u2014a headline that could weigh on longer-term sentiment for energy stocks.\n\nThe broader story is tightening global supply in the near term offset by supply abundance expected ahead. The Strait of Hormuz disruption mentioned today is constraining equipment shipments and energy supplies globally, which currently supports prices; but that's being balanced against the reality of a glut coming\u2014record American output, South American production increasing, and even OPEC members raising volumes in 2027. Refiners like Marathon are caught between these forces: strong capacity utilization and crude availability today, but uncertainty about the margin environment if oil prices slide next year.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 43,
-    "inputTokens": 39587,
-    "outputTokens": 9347,
-    "estimatedCostUsd": 0.086322,
-    "lastCallHour": "2026-12-06T14"
+    "callsThisMonth": 44,
+    "inputTokens": 40529,
+    "outputTokens": 9597,
+    "estimatedCostUsd": 0.088514,
+    "lastCallHour": "2026-12-06T15"
   }
 }

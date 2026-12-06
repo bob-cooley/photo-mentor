@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-06T14:02:05.542777+00:00",
-  "text": "ConocoPhillips dropped slightly today in a market where oil prices are under pressure from a glut of supply coming online. Analysts warned yesterday that 2027 could see a flood of new barrels from the U.S., South America, OPEC, and the UAE\u2014a scenario that could push crude down to $60 per barrel if it materializes. The stock is down from its December 2nd peak of $140.68, losing about 2% in two trading days despite being up 1.73% over the past two weeks.\n\nThe broader oil market is caught between two currents: supply concerns pushing prices lower (US crude at $86.72, down from recent highs), and geopolitical friction that keeps a floor under them\u2014like the Strait of Hormuz disruption costing Qatar billions in delayed energy projects. For an oil major like ConocoPhillips, the near-term risk is that cheap oil undermines production economics, even though supply tightness still exists in certain regions.",
+  "fetchedAt": "2026-12-06T15:01:43.150788+00:00",
+  "text": "ConocoPhillips fell slightly today in what appears to be a minor pullback after a strong two-week run up 1.73%. The drop is small enough that no single news event explains it cleanly\u2014the stock has simply given back a fraction of recent gains as oil prices hold steady (US crude at $86.72/barrel). However, the broader backdrop shifted somewhat with an analyst warning that oil could fall to $60 a barrel next year if record U.S. production combines with output increases from OPEC and other producers, which could weigh on future earnings for oil companies.\n\nThe Strait of Hormuz disruption mentioned today\u2014which has delayed energy infrastructure projects for Qatar\u2014underscores a real risk to global oil supply that has helped support prices recently. But that tailwind is being offset by longer-term concerns about oversupply in 2027 as multiple regions ramp up production simultaneously, suggesting the strong pricing environment that has lifted oil stocks may not last.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 43,
-    "inputTokens": 36871,
-    "outputTokens": 9360,
-    "estimatedCostUsd": 0.083671,
-    "lastCallHour": "2026-12-06T14"
+    "callsThisMonth": 44,
+    "inputTokens": 37749,
+    "outputTokens": 9572,
+    "estimatedCostUsd": 0.085609,
+    "lastCallHour": "2026-12-06T15"
   }
 }
