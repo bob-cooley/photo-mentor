@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-06T15:01:43.150788+00:00",
-  "text": "ConocoPhillips fell slightly today in what appears to be a minor pullback after a strong two-week run up 1.73%. The drop is small enough that no single news event explains it cleanly\u2014the stock has simply given back a fraction of recent gains as oil prices hold steady (US crude at $86.72/barrel). However, the broader backdrop shifted somewhat with an analyst warning that oil could fall to $60 a barrel next year if record U.S. production combines with output increases from OPEC and other producers, which could weigh on future earnings for oil companies.\n\nThe Strait of Hormuz disruption mentioned today\u2014which has delayed energy infrastructure projects for Qatar\u2014underscores a real risk to global oil supply that has helped support prices recently. But that tailwind is being offset by longer-term concerns about oversupply in 2027 as multiple regions ramp up production simultaneously, suggesting the strong pricing environment that has lifted oil stocks may not last.",
+  "fetchedAt": "2026-12-06T16:01:42.902261+00:00",
+  "text": "ConocoPhillips fell slightly today, a minor pullback after two strong days of gains that pushed the stock up nearly 3% since late November. The move appears modest and directionless in itself\u2014the company's fundamentals haven't shifted dramatically in a single day. However, the broader oil market is sending mixed signals: US crude is trading at $86.72 a barrel, down from the $140+ price the stock hit just two days ago, suggesting some concern about near-term demand or supply imbalances.\n\nThe headwinds are real but competing. A commentary from an analyst warns oil could fall to $60 next year if U.S. production, South American output, and OPEC members all boost volumes together\u2014a bearish longer-term view that weighs on energy stocks generally. That said, the Strait of Hormuz disruption mentioned today (impacting Qatar's energy infrastructure) and ongoing Middle East tensions create upside risk to prices. For now, the stock is caught between these forces, with the modest daily decline reflecting uncertainty rather than a clear directional move.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 44,
-    "inputTokens": 37749,
-    "outputTokens": 9572,
-    "estimatedCostUsd": 0.085609,
-    "lastCallHour": "2026-12-06T15"
+    "callsThisMonth": 45,
+    "inputTokens": 38627,
+    "outputTokens": 9807,
+    "estimatedCostUsd": 0.087662,
+    "lastCallHour": "2026-12-06T16"
   }
 }

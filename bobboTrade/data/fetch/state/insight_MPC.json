@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-06T15:02:11.879459+00:00",
-  "text": "Marathon Petroleum gained slightly today in a choppy week that's seen the stock climb 2.25% over two weeks. The modest move reflects cross-cutting pressures: U.S. crude is holding around $86.70 a barrel while refineries are running at 97.8% capacity, near their peak, which typically supports refining margins and profits. However, a major analyst warned today that oil could fall to $60 a barrel next year as U.S. production hits record levels and OPEC and other producers boost output\u2014a headline that could weigh on longer-term sentiment for energy stocks.\n\nThe broader story is tightening global supply in the near term offset by supply abundance expected ahead. The Strait of Hormuz disruption mentioned today is constraining equipment shipments and energy supplies globally, which currently supports prices; but that's being balanced against the reality of a glut coming\u2014record American output, South American production increasing, and even OPEC members raising volumes in 2027. Refiners like Marathon are caught between these forces: strong capacity utilization and crude availability today, but uncertainty about the margin environment if oil prices slide next year.",
+  "fetchedAt": "2026-12-06T16:02:24.300293+00:00",
+  "text": "The stock edged up 0.11% today, essentially flat after a volatile two-week rally. The bigger story is the 2.25% gain over the past two weeks\u2014driven largely by oil prices holding firm around $87 per barrel domestically and $98 globally, combined with U.S. refineries running at 97.8% capacity, which is near maximum utilization. When refineries run this hot, margins tend to stay healthy, supporting refiner profitability.\n\nThat said, the data includes a potential headwind: an analyst recently flagged the risk that oil could fall to $60 a barrel next year if record U.S. production, OPEC output increases, and non-OPEC suppliers like the UAE continue ramping volumes. If that materializes, it would pressure both crude prices and refinery margins significantly. For now, tight refinery operations and stable crude prices are keeping the stock anchored, but longer-term sentiment appears cautious.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 44,
-    "inputTokens": 40529,
-    "outputTokens": 9597,
-    "estimatedCostUsd": 0.088514,
-    "lastCallHour": "2026-12-06T15"
+    "callsThisMonth": 45,
+    "inputTokens": 41471,
+    "outputTokens": 9808,
+    "estimatedCostUsd": 0.090511,
+    "lastCallHour": "2026-12-06T16"
   }
 }
