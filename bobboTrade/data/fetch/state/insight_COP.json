@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-05T21:07:14.146498+00:00",
-  "text": "ConocoPhillips fell slightly today in a market where oil prices are under pressure from oversupply concerns. Yesterday the stock dropped 2.3%, and today's small decline continues that downward move\u2014analysts flagged that 2027 could see a significant glut of oil hitting markets, with U.S. production at record levels, OPEC raising output, and even non-OPEC producers like the UAE increasing volumes. When more oil is expected to flood the market, prices tend to weaken, which directly pressures the profit margins of oil producers like ConocoPhillips.\n\nThe backdrop is a wider tension between near-term supply concerns and geopolitical disruptions that temporarily support prices. The Strait of Hormuz disruption is costing major producers billions and delaying equipment shipments, which typically supports oil prices by tightening supply\u2014and that's reflected in today's data, where world oil is trading at $98 versus U.S. oil at $86 (the gap reflects regional supply tightness). But the market's dominant worry right now appears to be the flood of new barrels coming in 2027, which is outweighing the bullish effect of current disruptions.",
+  "fetchedAt": "2026-12-06T02:57:34.912180+00:00",
+  "text": "ConocoPhillips fell slightly today in a session where crude oil prices were essentially flat (US oil at $86.72/barrel). The stock has pulled back sharply from yesterday's $140.68 close, losing nearly 2.4% over the past two days after climbing steadily through the previous week\u2014a reversal that lines up with mounting concerns about oversupply heading into 2027, as major producers including OPEC members and the UAE are all raising output at the same time U.S. production hits record levels.\n\nThe near-term pressure comes from analyst commentary that oil could fall as low as $60 a barrel next year if this production surge materializes. For an oil major, lower prices directly reduce both production revenues and the value of future reserves, which is why the stock is now giving back some of its recent gains despite the two-week chart still showing a modest gain.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 39,
-    "inputTokens": 33359,
-    "outputTokens": 8504,
-    "estimatedCostUsd": 0.075879,
-    "lastCallHour": "2026-12-05T21"
+    "callsThisMonth": 40,
+    "inputTokens": 34237,
+    "outputTokens": 8698,
+    "estimatedCostUsd": 0.077727,
+    "lastCallHour": "2026-12-06T02"
   }
 }

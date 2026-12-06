@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-05T21:07:43.935188+00:00",
-  "text": "The stock rose just 0.11% today and has climbed 2.25% over two weeks, tracking a modest rally in oil refining conditions. US crude is holding around $86.70 per barrel while refineries are running at 97.8% capacity\u2014near full utilization\u2014which supports margins for a refiner. The stock's gains appear tied to this elevated operational capacity rather than any company-specific news, as refinery throughput remains strong even as crude inventories sit relatively high at 693 million barrels.\n\nHowever, longer-term headwinds are visible in the broader energy outlook. An analyst noted oil could fall to $60 per barrel next year due to surging US production, OPEC output increases, and new supplies from non-OPEC producers like the UAE. If that forecast proves accurate, it would pressure both crude prices and the spreads refiners earn between buying crude and selling products\u2014meaning today's strength may reflect a near-term peak before a more challenging 2027.",
+  "fetchedAt": "2026-12-06T02:58:02.809280+00:00",
+  "text": "Marathon Petroleum's stock ticked up 0.11% today and has climbed 2.25% over two weeks, riding a broader rally in oil refining as U.S. crude prices have held steady around $86 per barrel and refineries run at 97.8% capacity\u2014near-maximum utilization that boosts margins. The company benefited from this tight refining environment, with the recent jump from $359.80 on Nov. 27 to nearly $380 by Dec. 1 signaling market confidence in strong refining economics.\n\nHowever, headwinds are building: an analyst noted oil could fall to $60 a barrel next year as U.S. production hits records and OPEC members boost output, which would compress the profit margins that have driven the recent gains. Meanwhile, geopolitical disruptions in the Strait of Hormuz are adding volatility, though they're currently supporting prices by tightening supply\u2014a temporary tailwind that could reverse if global oil markets shift toward the oversupply scenario some forecasters see developing.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 39,
-    "inputTokens": 35819,
-    "outputTokens": 8526,
-    "estimatedCostUsd": 0.078449,
-    "lastCallHour": "2026-12-05T21"
+    "callsThisMonth": 40,
+    "inputTokens": 36761,
+    "outputTokens": 8758,
+    "estimatedCostUsd": 0.080551,
+    "lastCallHour": "2026-12-06T02"
   }
 }
