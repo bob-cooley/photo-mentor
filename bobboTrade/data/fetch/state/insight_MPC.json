@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-06T16:02:24.300293+00:00",
-  "text": "The stock edged up 0.11% today, essentially flat after a volatile two-week rally. The bigger story is the 2.25% gain over the past two weeks\u2014driven largely by oil prices holding firm around $87 per barrel domestically and $98 globally, combined with U.S. refineries running at 97.8% capacity, which is near maximum utilization. When refineries run this hot, margins tend to stay healthy, supporting refiner profitability.\n\nThat said, the data includes a potential headwind: an analyst recently flagged the risk that oil could fall to $60 a barrel next year if record U.S. production, OPEC output increases, and non-OPEC suppliers like the UAE continue ramping volumes. If that materializes, it would pressure both crude prices and refinery margins significantly. For now, tight refinery operations and stable crude prices are keeping the stock anchored, but longer-term sentiment appears cautious.",
+  "fetchedAt": "2026-12-06T17:02:05.863098+00:00",
+  "text": "Marathon Petroleum's stock has moved nearly flat today, holding just above $376 after climbing 2.25% over the past two weeks. The modest daily move masks some competing forces: refineries are running at a very high 97.8% capacity utilization, which supports margins for a refiner, but crude oil prices have drifted lower this week (US oil at $86.72 is down from recent highs), and market commentary is flagging potential downward pressure on oil next year from increased global production\u2014a headwind for refining economics.\n\nThe bigger picture is tension between near-term strength and medium-term caution. Tight refinery operations right now are good for Marathon's business, but analysts are publicly warning that 2027 could bring an oil glut from record U.S. production, OPEC increases, and new supply from other producers\u2014which would eventually pressure both crude prices and refining margins. Today's flat performance reflects this uncertainty rather than any single catalyst.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 45,
-    "inputTokens": 41471,
-    "outputTokens": 9808,
-    "estimatedCostUsd": 0.090511,
-    "lastCallHour": "2026-12-06T16"
+    "callsThisMonth": 46,
+    "inputTokens": 42413,
+    "outputTokens": 10022,
+    "estimatedCostUsd": 0.092523,
+    "lastCallHour": "2026-12-06T17"
   }
 }

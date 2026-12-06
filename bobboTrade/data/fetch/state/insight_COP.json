@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-06T16:01:42.902261+00:00",
-  "text": "ConocoPhillips fell slightly today, a minor pullback after two strong days of gains that pushed the stock up nearly 3% since late November. The move appears modest and directionless in itself\u2014the company's fundamentals haven't shifted dramatically in a single day. However, the broader oil market is sending mixed signals: US crude is trading at $86.72 a barrel, down from the $140+ price the stock hit just two days ago, suggesting some concern about near-term demand or supply imbalances.\n\nThe headwinds are real but competing. A commentary from an analyst warns oil could fall to $60 next year if U.S. production, South American output, and OPEC members all boost volumes together\u2014a bearish longer-term view that weighs on energy stocks generally. That said, the Strait of Hormuz disruption mentioned today (impacting Qatar's energy infrastructure) and ongoing Middle East tensions create upside risk to prices. For now, the stock is caught between these forces, with the modest daily decline reflecting uncertainty rather than a clear directional move.",
+  "fetchedAt": "2026-12-06T17:01:37.387103+00:00",
+  "text": "ConocoPhillips fell slightly today, a modest pullback after a strong two-week rally that saw the stock climb 1.73%. The company rode higher as oil prices remained elevated\u2014U.S. crude at $86.72 and global oil at $98.28\u2014but today's move appears driven by mounting concerns about future oil supply. Commentary from industry analysts suggests oversupply could arrive in 2027, with record U.S. production, OPEC boosting output, and the UAE raising volumes all expected to flood the market; one analyst explicitly flagged the risk of oil falling as low as $60 a barrel next year, which would directly pressure refiner and producer margins.\n\nThe near-term geopolitical tensions\u2014including the Strait of Hormuz disruption affecting Qatar\u2014aren't enough to offset the longer-term supply story. For a company like ConocoPhillips, which benefits from higher crude prices, the prospect of a structurally softer energy market in 2027 is a headwind, even if today's move was minor.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 45,
-    "inputTokens": 38627,
-    "outputTokens": 9807,
-    "estimatedCostUsd": 0.087662,
-    "lastCallHour": "2026-12-06T16"
+    "callsThisMonth": 46,
+    "inputTokens": 39505,
+    "outputTokens": 10040,
+    "estimatedCostUsd": 0.089705,
+    "lastCallHour": "2026-12-06T17"
   }
 }
