@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-06T02:57:34.912180+00:00",
-  "text": "ConocoPhillips fell slightly today in a session where crude oil prices were essentially flat (US oil at $86.72/barrel). The stock has pulled back sharply from yesterday's $140.68 close, losing nearly 2.4% over the past two days after climbing steadily through the previous week\u2014a reversal that lines up with mounting concerns about oversupply heading into 2027, as major producers including OPEC members and the UAE are all raising output at the same time U.S. production hits record levels.\n\nThe near-term pressure comes from analyst commentary that oil could fall as low as $60 a barrel next year if this production surge materializes. For an oil major, lower prices directly reduce both production revenues and the value of future reserves, which is why the stock is now giving back some of its recent gains despite the two-week chart still showing a modest gain.",
+  "fetchedAt": "2026-12-06T11:28:13.040621+00:00",
+  "text": "ConocoPhillips fell slightly today in a market where oil prices remain mixed\u2014U.S. crude is around $86.72 a barrel while global crude sits higher at $98.28, leaving the company without a clear directional push. The stock is down sharply from its December 2 peak of $140.68, losing about 2.4% over the past two days despite holding a small gain over the past two weeks, suggesting investors have grown cautious about near-term earnings.\n\nThe caution likely stems from two overlapping headwinds: a credible forecast that oil could fall to $60 a barrel next year due to a glut of supply coming from the U.S., OPEC, and other producers, and disruptions in the Middle East (the Strait of Hormuz shipping delays reported by Qatar's energy minister) that are constraining some production but not enough to offset the flood of new barrels coming to market. For an oil company, the prospect of cheaper crude next year outweighs near-term supply tightness.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 40,
-    "inputTokens": 34237,
-    "outputTokens": 8698,
-    "estimatedCostUsd": 0.077727,
-    "lastCallHour": "2026-12-06T02"
+    "callsThisMonth": 41,
+    "inputTokens": 35115,
+    "outputTokens": 8929,
+    "estimatedCostUsd": 0.07976,
+    "lastCallHour": "2026-12-06T11"
   }
 }
