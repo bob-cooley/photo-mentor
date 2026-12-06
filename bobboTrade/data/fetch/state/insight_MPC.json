@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-06T20:02:06.604489+00:00",
-  "text": "The stock edged up just 0.11% today, essentially flat, after a sharp three-day rally that peaked at $379.86 on December 1st. The move reflects mixed signals in the refining environment: US oil prices have weakened to $86.72 per barrel (down from levels that likely fueled the earlier rally), and commentators are openly discussing the possibility of oil falling to $60 next year due to surging global supply\u2014a headwind for refiners' margins. That said, US refineries are running at 97.8% capacity, which supports demand for crude processing, and the Strait of Hormuz disruption mentioned in today's news adds geopolitical uncertainty that could keep prices from falling too far in the near term.\n\nThe broader context is that refiners like this one are caught between tighter near-term operations (high utilization, regional supply constraints) and longer-term headwinds (a glut of oil expected to hit markets in 2027). Today's near-flat close suggests the market is consolidating after the December 1st peak, waiting to see whether supply pressures or refining demand will dominate.",
+  "fetchedAt": "2026-12-06T21:02:08.131236+00:00",
+  "text": "Marathon Petroleum's stock barely moved today, up just 0.11%, despite a two-week gain of 2.25% that tracks closely with the refining sector's recent strength. The stock is trading near $376, supported by tight refining conditions: U.S. refineries are running at 97.8% capacity with oil storage at modest levels (692.6 million barrels), which keeps margins healthy for processors. Crude itself is trading at $86.72 domestically versus $98.28 globally\u2014a spread that favors U.S. refiners who can access cheaper domestic oil.\n\nThe broader headwinds are real but haven't yet dented the stock materially. Analysts and strategists are warning that oil could fall to $60 next year due to surging U.S. production and OPEC raising output, which would pressure refining margins. Meanwhile, the Strait of Hormuz disruption\u2014which is costing major energy producers billions\u2014is adding geopolitical risk that cuts both ways: supply tightness supports prices in the near term, but the uncertainty itself can weigh on investment sentiment.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 49,
-    "inputTokens": 45239,
-    "outputTokens": 10785,
-    "estimatedCostUsd": 0.099164,
-    "lastCallHour": "2026-12-06T20"
+    "callsThisMonth": 50,
+    "inputTokens": 46181,
+    "outputTokens": 11032,
+    "estimatedCostUsd": 0.101341,
+    "lastCallHour": "2026-12-06T21"
   }
 }

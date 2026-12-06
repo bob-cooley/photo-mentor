@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-06T20:01:40.405050+00:00",
-  "text": "ConocoPhillips fell slightly today as oil prices remained under pressure from supply concerns. U.S. crude traded at $86.72 per barrel\u2014well below the $98.28 global benchmark\u2014reflecting expectations that 2027 could see a glut of oil on the market as U.S. production hits records, OPEC and non-OPEC producers including the UAE boost output, and South American energy production ramps up. That supply outlook has weighed on the stock over the past few trading days despite a modest 1.73% gain over the last two weeks.\n\nThe stock's recent volatility also sits against a backdrop of geopolitical disruption: the Strait of Hormuz has been disrupted enough to delay major energy projects for Qatar, which typically acts as a supply constraint and supports prices. However, the longer-term bearish case for crude\u2014too much oil competing to find buyers\u2014appears to be dominating the market's near-term thinking right now.",
+  "fetchedAt": "2026-12-06T21:01:42.602031+00:00",
+  "text": "ConocoPhillips dropped slightly today in a market where oil prices remain mixed\u2014U.S. crude is at $86.72 a barrel while global crude sits higher at $98.28. The company's stock has actually gained 1.73% over the past two weeks, but today's decline follows a sharp drop yesterday, suggesting investors are reacting to downward pressure on energy outlooks rather than company-specific news.\n\nThe broader headwind is commentary this week from energy analysts flagging potential oversupply in 2027: record U.S. production, OPEC boosting output, and the UAE raising volumes could all push oil prices lower\u2014one strategist publicly suggested oil could fall to $60 a barrel. While the Strait of Hormuz disruption affecting Qatar's energy exports is adding some supply-side uncertainty, it hasn't been enough to offset concerns about a glut of oil coming to market next year.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 49,
-    "inputTokens": 42139,
-    "outputTokens": 10710,
-    "estimatedCostUsd": 0.095689,
-    "lastCallHour": "2026-12-06T20"
+    "callsThisMonth": 50,
+    "inputTokens": 43017,
+    "outputTokens": 10911,
+    "estimatedCostUsd": 0.097572,
+    "lastCallHour": "2026-12-06T21"
   }
 }
