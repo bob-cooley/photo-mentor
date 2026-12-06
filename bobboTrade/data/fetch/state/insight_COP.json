@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-06T18:01:35.029919+00:00",
-  "text": "ConocoPhillips fell slightly today, losing less than 0.2%, as oil prices remained under pressure from supply concerns. U.S. crude traded at $86.72 per barrel, weighed down by forecasts that 2027 could see a glut of oil on the market\u2014from record American production, OPEC boosting output, the UAE raising volumes, and energy development in South America. The stock did recover earlier in the week to $140.67 on December 2nd, but has pulled back over the last two trading days as that supply outlook gained attention.\n\nThe gap between U.S. oil ($86.72) and global prices ($98.28) also widened, partly reflecting disruptions in the Middle East; Qatar's energy minister said Hormuz chokepoint issues have cost the country billions and delayed key projects. For a major oil producer, mixed signals like this\u2014near-term regional tightness versus longer-term oversupply fears\u2014tend to create the sideways, volatile trading we're seeing this week.",
+  "fetchedAt": "2026-12-06T19:02:13.249047+00:00",
+  "text": "ConocoPhillips fell slightly today as oil prices remained under pressure, with U.S. crude holding at $86.72 per barrel. The stock has given back gains from earlier in the week\u2014it peaked at $140.67 on December 2nd before sliding 2.4% over the past two trading days. The weakness reflects a broader headwind: analysts are warning that 2027 could see a significant oil glut, with U.S. production at record levels, OPEC and non-OPEC producers raising output, and new South American energy coming online, which could push prices as low as $60 per barrel and hurt refiner and producer profitability.\n\nThe near-term geopolitical risk from disruptions at the Strait of Hormuz\u2014where Qatar reports billions in losses from delayed shipments\u2014has not been enough to offset these supply-side concerns. For an energy producer, the calculus is straightforward: more oil competing for buyers means lower prices and lower revenues, even if occasional disruptions create temporary relief.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 47,
-    "inputTokens": 40383,
-    "outputTokens": 10268,
-    "estimatedCostUsd": 0.091723,
-    "lastCallHour": "2026-12-06T18"
+    "callsThisMonth": 48,
+    "inputTokens": 41261,
+    "outputTokens": 10496,
+    "estimatedCostUsd": 0.093741,
+    "lastCallHour": "2026-12-06T19"
   }
 }

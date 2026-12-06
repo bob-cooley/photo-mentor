@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-06T18:02:03.706240+00:00",
-  "text": "Marathon Petroleum's stock edged up 0.11% today and is up 2.25% over two weeks, even as crude prices sit well below recent peaks \u2014 crude is trading at $86.72 domestically versus $98 globally. The stock has held steady near $376, suggesting the market is pricing in that U.S. refineries remain at 97.8% utilization (near full capacity), which keeps refining margins healthy regardless of oil price volatility. However, today's move is minimal; the real story over the past fortnight is the rally from late November, which tracks broader energy sentiment amid geopolitical uncertainty in the Middle East and expectations of strong refinery operations heading into winter.\n\nOne layer underneath: a broadening debate has emerged about 2027 oil supply. While Hormuz disruptions and Iranian tensions support near-term energy prices, commentary this week flagged that record U.S. production, OPEC output increases, and new non-OPEC volumes could flood markets next year and pressure crude toward $60 a barrel \u2014 a risk that could eventually compress refining margins and weigh on companies like Marathon. For now, tight storage levels (gasoline and diesel both below typical seasonal levels) and high utilization rates are holding the line.",
+  "fetchedAt": "2026-12-06T19:02:55.307395+00:00",
+  "text": "Marathon Petroleum gained a tiny fraction of a percent today in a relatively flat close, after climbing 2.25% over the past two weeks. The modest move reflects crosscurrents in the refining outlook: U.S. oil prices fell to $86.72 a barrel while world prices hold at $98.28, and refineries are running near full capacity at 97.8%, which supports demand for crude throughput. However, analysts publicly warned on December 4th that oil could slide to $60 a barrel next year due to surging U.S. production, OPEC output increases, and new supply from the UAE\u2014a bearish signal for a refiner's margins if crude prices collapse.\n\nThe two-week rally into today appears to have stalled as the market weighs these competing forces. The Strait of Hormuz disruption story (hitting Qatar's LNG projects) is real but hasn't yet significantly constrained global supply, while the longer-term risk\u2014a glut of oil hitting markets in 2027\u2014poses a structural headwind for refining profitability.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 47,
-    "inputTokens": 43355,
-    "outputTokens": 10296,
-    "estimatedCostUsd": 0.094835,
-    "lastCallHour": "2026-12-06T18"
+    "callsThisMonth": 48,
+    "inputTokens": 44297,
+    "outputTokens": 10533,
+    "estimatedCostUsd": 0.096962,
+    "lastCallHour": "2026-12-06T19"
   }
 }
