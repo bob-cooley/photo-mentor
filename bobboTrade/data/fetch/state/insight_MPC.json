@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-06T19:02:55.307395+00:00",
-  "text": "Marathon Petroleum gained a tiny fraction of a percent today in a relatively flat close, after climbing 2.25% over the past two weeks. The modest move reflects crosscurrents in the refining outlook: U.S. oil prices fell to $86.72 a barrel while world prices hold at $98.28, and refineries are running near full capacity at 97.8%, which supports demand for crude throughput. However, analysts publicly warned on December 4th that oil could slide to $60 a barrel next year due to surging U.S. production, OPEC output increases, and new supply from the UAE\u2014a bearish signal for a refiner's margins if crude prices collapse.\n\nThe two-week rally into today appears to have stalled as the market weighs these competing forces. The Strait of Hormuz disruption story (hitting Qatar's LNG projects) is real but hasn't yet significantly constrained global supply, while the longer-term risk\u2014a glut of oil hitting markets in 2027\u2014poses a structural headwind for refining profitability.",
+  "fetchedAt": "2026-12-06T20:02:06.604489+00:00",
+  "text": "The stock edged up just 0.11% today, essentially flat, after a sharp three-day rally that peaked at $379.86 on December 1st. The move reflects mixed signals in the refining environment: US oil prices have weakened to $86.72 per barrel (down from levels that likely fueled the earlier rally), and commentators are openly discussing the possibility of oil falling to $60 next year due to surging global supply\u2014a headwind for refiners' margins. That said, US refineries are running at 97.8% capacity, which supports demand for crude processing, and the Strait of Hormuz disruption mentioned in today's news adds geopolitical uncertainty that could keep prices from falling too far in the near term.\n\nThe broader context is that refiners like this one are caught between tighter near-term operations (high utilization, regional supply constraints) and longer-term headwinds (a glut of oil expected to hit markets in 2027). Today's near-flat close suggests the market is consolidating after the December 1st peak, waiting to see whether supply pressures or refining demand will dominate.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 48,
-    "inputTokens": 44297,
-    "outputTokens": 10533,
-    "estimatedCostUsd": 0.096962,
-    "lastCallHour": "2026-12-06T19"
+    "callsThisMonth": 49,
+    "inputTokens": 45239,
+    "outputTokens": 10785,
+    "estimatedCostUsd": 0.099164,
+    "lastCallHour": "2026-12-06T20"
   }
 }

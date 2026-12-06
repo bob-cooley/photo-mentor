@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-06T19:02:13.249047+00:00",
-  "text": "ConocoPhillips fell slightly today as oil prices remained under pressure, with U.S. crude holding at $86.72 per barrel. The stock has given back gains from earlier in the week\u2014it peaked at $140.67 on December 2nd before sliding 2.4% over the past two trading days. The weakness reflects a broader headwind: analysts are warning that 2027 could see a significant oil glut, with U.S. production at record levels, OPEC and non-OPEC producers raising output, and new South American energy coming online, which could push prices as low as $60 per barrel and hurt refiner and producer profitability.\n\nThe near-term geopolitical risk from disruptions at the Strait of Hormuz\u2014where Qatar reports billions in losses from delayed shipments\u2014has not been enough to offset these supply-side concerns. For an energy producer, the calculus is straightforward: more oil competing for buyers means lower prices and lower revenues, even if occasional disruptions create temporary relief.",
+  "fetchedAt": "2026-12-06T20:01:40.405050+00:00",
+  "text": "ConocoPhillips fell slightly today as oil prices remained under pressure from supply concerns. U.S. crude traded at $86.72 per barrel\u2014well below the $98.28 global benchmark\u2014reflecting expectations that 2027 could see a glut of oil on the market as U.S. production hits records, OPEC and non-OPEC producers including the UAE boost output, and South American energy production ramps up. That supply outlook has weighed on the stock over the past few trading days despite a modest 1.73% gain over the last two weeks.\n\nThe stock's recent volatility also sits against a backdrop of geopolitical disruption: the Strait of Hormuz has been disrupted enough to delay major energy projects for Qatar, which typically acts as a supply constraint and supports prices. However, the longer-term bearish case for crude\u2014too much oil competing to find buyers\u2014appears to be dominating the market's near-term thinking right now.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 48,
-    "inputTokens": 41261,
-    "outputTokens": 10496,
-    "estimatedCostUsd": 0.093741,
-    "lastCallHour": "2026-12-06T19"
+    "callsThisMonth": 49,
+    "inputTokens": 42139,
+    "outputTokens": 10710,
+    "estimatedCostUsd": 0.095689,
+    "lastCallHour": "2026-12-06T20"
   }
 }
