@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-06T17:01:37.387103+00:00",
-  "text": "ConocoPhillips fell slightly today, a modest pullback after a strong two-week rally that saw the stock climb 1.73%. The company rode higher as oil prices remained elevated\u2014U.S. crude at $86.72 and global oil at $98.28\u2014but today's move appears driven by mounting concerns about future oil supply. Commentary from industry analysts suggests oversupply could arrive in 2027, with record U.S. production, OPEC boosting output, and the UAE raising volumes all expected to flood the market; one analyst explicitly flagged the risk of oil falling as low as $60 a barrel next year, which would directly pressure refiner and producer margins.\n\nThe near-term geopolitical tensions\u2014including the Strait of Hormuz disruption affecting Qatar\u2014aren't enough to offset the longer-term supply story. For a company like ConocoPhillips, which benefits from higher crude prices, the prospect of a structurally softer energy market in 2027 is a headwind, even if today's move was minor.",
+  "fetchedAt": "2026-12-06T18:01:35.029919+00:00",
+  "text": "ConocoPhillips fell slightly today, losing less than 0.2%, as oil prices remained under pressure from supply concerns. U.S. crude traded at $86.72 per barrel, weighed down by forecasts that 2027 could see a glut of oil on the market\u2014from record American production, OPEC boosting output, the UAE raising volumes, and energy development in South America. The stock did recover earlier in the week to $140.67 on December 2nd, but has pulled back over the last two trading days as that supply outlook gained attention.\n\nThe gap between U.S. oil ($86.72) and global prices ($98.28) also widened, partly reflecting disruptions in the Middle East; Qatar's energy minister said Hormuz chokepoint issues have cost the country billions and delayed key projects. For a major oil producer, mixed signals like this\u2014near-term regional tightness versus longer-term oversupply fears\u2014tend to create the sideways, volatile trading we're seeing this week.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 46,
-    "inputTokens": 39505,
-    "outputTokens": 10040,
-    "estimatedCostUsd": 0.089705,
-    "lastCallHour": "2026-12-06T17"
+    "callsThisMonth": 47,
+    "inputTokens": 40383,
+    "outputTokens": 10268,
+    "estimatedCostUsd": 0.091723,
+    "lastCallHour": "2026-12-06T18"
   }
 }

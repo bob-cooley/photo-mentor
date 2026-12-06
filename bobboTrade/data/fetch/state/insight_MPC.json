@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-06T17:02:05.863098+00:00",
-  "text": "Marathon Petroleum's stock has moved nearly flat today, holding just above $376 after climbing 2.25% over the past two weeks. The modest daily move masks some competing forces: refineries are running at a very high 97.8% capacity utilization, which supports margins for a refiner, but crude oil prices have drifted lower this week (US oil at $86.72 is down from recent highs), and market commentary is flagging potential downward pressure on oil next year from increased global production\u2014a headwind for refining economics.\n\nThe bigger picture is tension between near-term strength and medium-term caution. Tight refinery operations right now are good for Marathon's business, but analysts are publicly warning that 2027 could bring an oil glut from record U.S. production, OPEC increases, and new supply from other producers\u2014which would eventually pressure both crude prices and refining margins. Today's flat performance reflects this uncertainty rather than any single catalyst.",
+  "fetchedAt": "2026-12-06T18:02:03.706240+00:00",
+  "text": "Marathon Petroleum's stock edged up 0.11% today and is up 2.25% over two weeks, even as crude prices sit well below recent peaks \u2014 crude is trading at $86.72 domestically versus $98 globally. The stock has held steady near $376, suggesting the market is pricing in that U.S. refineries remain at 97.8% utilization (near full capacity), which keeps refining margins healthy regardless of oil price volatility. However, today's move is minimal; the real story over the past fortnight is the rally from late November, which tracks broader energy sentiment amid geopolitical uncertainty in the Middle East and expectations of strong refinery operations heading into winter.\n\nOne layer underneath: a broadening debate has emerged about 2027 oil supply. While Hormuz disruptions and Iranian tensions support near-term energy prices, commentary this week flagged that record U.S. production, OPEC output increases, and new non-OPEC volumes could flood markets next year and pressure crude toward $60 a barrel \u2014 a risk that could eventually compress refining margins and weigh on companies like Marathon. For now, tight storage levels (gasoline and diesel both below typical seasonal levels) and high utilization rates are holding the line.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 46,
-    "inputTokens": 42413,
-    "outputTokens": 10022,
-    "estimatedCostUsd": 0.092523,
-    "lastCallHour": "2026-12-06T17"
+    "callsThisMonth": 47,
+    "inputTokens": 43355,
+    "outputTokens": 10296,
+    "estimatedCostUsd": 0.094835,
+    "lastCallHour": "2026-12-06T18"
   }
 }
