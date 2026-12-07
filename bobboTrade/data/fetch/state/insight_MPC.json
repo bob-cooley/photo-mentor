@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-07T19:02:27.354544+00:00",
-  "text": "MPC fell 1.2% today as oil prices weakened and refinery operations remained already at a high level. U.S. crude traded at $86.72 per barrel and refineries were running at 97.8% capacity\u2014near maximum utilization\u2014which limits the room for the company to benefit from further increases in production or throughput. Meanwhile, commentary from energy analysts flagged the possibility that oil could fall significantly next year as global supply grows from U.S. production increases, OPEC output decisions, and new volumes from the UAE, putting downward pressure on the margins refiners earn.\n\nGeopolitical tensions in the Strait of Hormuz, which disrupted shipping and cost regional energy producers billions, haven't prevented broader market concerns about oversupply heading into 2027. With refineries already running near flat-out and demand-side headwinds emerging (China's shift toward green technology, for example), the market appears to be pricing in a tougher environment ahead for refining profits.",
+  "fetchedAt": "2026-12-07T20:02:23.702700+00:00",
+  "text": "Marathon Petroleum fell 1.7% today after a volatile week that saw the stock climb sharply earlier but then reverse. The main headwind appears to be the broader oil outlook: a CNBC analyst warned that oil could fall as low as $60 a barrel next year due to surging global supply\u2014record U.S. production, OPEC output increases, and new volumes from the UAE are all coming online simultaneously. Crude is currently trading at $86.72 domestically, so a significant decline would pressure refinery margins and profitability.\n\nThe timing also matters: today's sell-off follows two days of geopolitical tension around the Strait of Hormuz (the U.S. disabled an Iranian-linked tanker, and peace talks are stalled), which briefly supported energy prices. With refineries already running at 97.8% capacity and gasoline inventories elevated at 218.82 million barrels, the market appears to be pricing in weaker near-term demand and tighter future margins as oil supply pressures mount.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 59,
-    "inputTokens": 54693,
-    "outputTokens": 13156,
-    "estimatedCostUsd": 0.120473,
-    "lastCallHour": "2026-12-07T19"
+    "callsThisMonth": 60,
+    "inputTokens": 55638,
+    "outputTokens": 13384,
+    "estimatedCostUsd": 0.122558,
+    "lastCallHour": "2026-12-07T20"
   }
 }

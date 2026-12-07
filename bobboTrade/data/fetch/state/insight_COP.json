@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-07T19:01:43.676672+00:00",
-  "text": "ConocoPhillips fell slightly today despite a modest two-week gain, with the stock drifting lower as oil prices face headwinds going into 2027. A major analyst note from December 4th flagged that abundant oil supply is on the horizon\u2014record U.S. production, OPEC boosting output, and the UAE raising volumes\u2014potentially pushing prices toward $60 a barrel next year. That supply-heavy outlook weighs on energy stocks generally, since lower oil prices compress refining and production margins.\n\nThe broader context matters too: while there's a near-term geopolitical risk premium from U.S.-Iran tensions disrupting the Strait of Hormuz (which has already cost Qatar billions in delayed expansions), the market is pricing in that those disruptions are temporary compared to the structural oversupply coming in 2027. That longer-term supply story appears to be the dominant driver right now.",
+  "fetchedAt": "2026-12-07T20:01:53.296107+00:00",
+  "text": "ConocoPhillips fell 0.67% today to $136.41, extending a three-day slide that started after the stock peaked at $140.68 on December 2nd. The timing aligns with a commentary from early this week warning that oil could fall to $60 a barrel in 2027 as record U.S. production, OPEC output increases, and rising volumes from non-OPEC members like the UAE flood the market\u2014a prospect that pressures the profit outlook for oil producers. While crude prices remain elevated (U.S. oil at $86.72/barrel, world crude at $98.28), the near-term concern about supply gluts appears to have dampened investor appetite for energy stocks.\n\nThe U.S. blockade of Iranian ports and stalled Hormuz negotiations add a countervailing risk\u2014supply disruptions typically support oil prices\u2014but the broader market narrative this week has centered on oversupply rather than geopolitical tightness. For a large producer like ConocoPhillips, the fear of lower prices in 2027 likely outweighs the short-term support from regional tensions.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 59,
-    "inputTokens": 50966,
-    "outputTokens": 13012,
-    "estimatedCostUsd": 0.116026,
-    "lastCallHour": "2026-12-07T19"
+    "callsThisMonth": 60,
+    "inputTokens": 51850,
+    "outputTokens": 13266,
+    "estimatedCostUsd": 0.11818,
+    "lastCallHour": "2026-12-07T20"
   }
 }
