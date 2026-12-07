@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-07T15:02:18.784921+00:00",
-  "text": "Marathon Petroleum fell 0.61% today after a strong rally earlier in the week, as the stock gave back some gains following a climb from $371.64 to $379.86 between November 30th and December 1st. The modest decline comes amid mixed signals for refiners: U.S. crude is trading at $86.72 per barrel while refineries are running at 97.8% capacity, but broader market commentary has flagged that oil could fall significantly into the $60 range next year as U.S. production records, OPEC output increases, and new supply from the UAE all add barrels to the market in 2027.\n\nThe geopolitical tension around the Strait of Hormuz\u2014where the U.S. recently disabled a tanker and Qatar's energy minister reported \"billions and billions\" in losses from shipping disruptions\u2014has provided some support to crude prices by creating supply uncertainty. However, that near-term floor may not hold if the longer-term supply picture materializes; refiners like Marathon profit when they can buy cheap crude and sell refined products dear, so a sustained move toward $60 oil would compress those margins significantly.",
+  "fetchedAt": "2026-12-07T16:02:25.732917+00:00",
+  "text": "Marathon Petroleum fell 1.5% today after a sharp dip over the weekend, closing a volatile week that saw the stock climb nearly $8 earlier but then give most of those gains back. The pullback likely reflects mixed signals in the oil market: while U.S. crude is trading around $87, global oil sits higher at $98, suggesting regional supply concerns aren't translating into sustained price strength. Refinery utilization is running hot at 97.8%, so demand for processing appears solid, but yesterday's reports of geopolitical disruptions in the Strait of Hormuz and broader 2027 supply concerns\u2014with analysts noting potential downside to $60 oil from oversupply\u2014may be weighing on confidence about future earnings.\n\nThe broader headwind is longer-term: commentary from this week emphasized that rising production from the U.S., OPEC, and non-OPEC producers could flood 2027 markets, which would pressure refiner margins if crude gets cheaper while fuel demand stays flat or softens.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 55,
-    "inputTokens": 50913,
-    "outputTokens": 12244,
-    "estimatedCostUsd": 0.112133,
-    "lastCallHour": "2026-12-07T15"
+    "callsThisMonth": 56,
+    "inputTokens": 51858,
+    "outputTokens": 12470,
+    "estimatedCostUsd": 0.114208,
+    "lastCallHour": "2026-12-07T16"
   }
 }

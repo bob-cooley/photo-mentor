@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-07T15:01:46.307200+00:00",
-  "text": "ConocoPhillips rose 1.5% today to $139.39, extending a modest two-week gain. The move likely reflects oil price resilience amid geopolitical tension: the Strait of Hormuz remains a flashpoint with U.S. blockade activities and stalled peace talks, while a gap has widened between U.S. crude (trading at $86.72/barrel) and global crude (at $98.28/barrel), suggesting regional supply concerns are keeping international prices elevated.\n\nThe broader backdrop, though, tilts mixed for energy producers over the medium term. While Middle Eastern disruption risk props up prices today, commentary this week has flagged a potential supply glut ahead: record U.S. production, OPEC boosting output, the UAE raising volumes, and new South American capacity could all flood the market in 2027, potentially pulling oil prices down significantly\u2014a headwind for refiners and producers if realized.",
+  "fetchedAt": "2026-12-07T16:01:55.047719+00:00",
+  "text": "ConocoPhillips rose a modest 0.28% today to close at $137.72, essentially flat after a volatile week that saw the stock swing from a high of $140.68 on December 2nd down to $137.33 yesterday. The move today appears driven by conflicting signals in the oil market: while geopolitical tensions around the Strait of Hormuz have spiked\u2014with the U.S. disabling tankers attempting to breach its Iranian blockade and Qatar's energy minister citing billions in losses from shipping disruptions\u2014this supply-tightening news has been offset by mounting concerns about oversupply heading into 2027, as U.S. production hits record levels and OPEC producers including the UAE increase output.\n\nThe bigger picture is that oil majors like ConocoPhillips face a genuine crosscurrent right now. World oil prices sit at $98.28 per barrel while U.S. crude is notably cheaper at $86.72, suggesting regional supply imbalances; meanwhile, analysts have begun warning that 2027 could see a glut of crude hit markets, potentially pushing prices as low as $60 per barrel. The stock's near-flat performance this week reflects this tension\u2014supply disruptions at the Strait of Hormuz would normally be bullish for oil companies, but the consensus view that production growth will overwhelm demand in coming months is weighing on the upside.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 55,
-    "inputTokens": 47430,
-    "outputTokens": 12021,
-    "estimatedCostUsd": 0.107535,
-    "lastCallHour": "2026-12-07T15"
+    "callsThisMonth": 56,
+    "inputTokens": 48314,
+    "outputTokens": 12334,
+    "estimatedCostUsd": 0.109984,
+    "lastCallHour": "2026-12-07T16"
   }
 }
