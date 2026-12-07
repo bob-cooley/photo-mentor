@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-06T21:02:08.131236+00:00",
-  "text": "Marathon Petroleum's stock barely moved today, up just 0.11%, despite a two-week gain of 2.25% that tracks closely with the refining sector's recent strength. The stock is trading near $376, supported by tight refining conditions: U.S. refineries are running at 97.8% capacity with oil storage at modest levels (692.6 million barrels), which keeps margins healthy for processors. Crude itself is trading at $86.72 domestically versus $98.28 globally\u2014a spread that favors U.S. refiners who can access cheaper domestic oil.\n\nThe broader headwinds are real but haven't yet dented the stock materially. Analysts and strategists are warning that oil could fall to $60 next year due to surging U.S. production and OPEC raising output, which would pressure refining margins. Meanwhile, the Strait of Hormuz disruption\u2014which is costing major energy producers billions\u2014is adding geopolitical risk that cuts both ways: supply tightness supports prices in the near term, but the uncertainty itself can weigh on investment sentiment.",
+  "fetchedAt": "2026-12-07T01:44:17.049232+00:00",
+  "text": "Marathon Petroleum's stock was essentially flat today, rising just 0.11%, but the stock has climbed 2.25% over the past two weeks as oil prices and refinery operations have remained supportive. US crude is trading at $86.72 a barrel while refineries are running at 97.8% capacity\u2014near their maximum\u2014which is favorable for a refiner's margins. The company sits in a relatively healthy operating environment despite some cross-currents in the broader energy market.\n\nHowever, longer-term headwinds are building. Industry commentary from this week flagged that oil could fall as low as $60 a barrel in 2027 if US production, South American output, and OPEC members all boost supply simultaneously, which would eventually pressure refining profitability. For now, tight refinery utilization is working in Marathon's favor, but that may not last if crude supply floods the market next year.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 50,
-    "inputTokens": 46181,
-    "outputTokens": 11032,
-    "estimatedCostUsd": 0.101341,
-    "lastCallHour": "2026-12-06T21"
+    "callsThisMonth": 51,
+    "inputTokens": 47123,
+    "outputTokens": 11233,
+    "estimatedCostUsd": 0.103288,
+    "lastCallHour": "2026-12-07T01"
   }
 }

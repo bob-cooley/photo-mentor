@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-06T21:01:42.602031+00:00",
-  "text": "ConocoPhillips dropped slightly today in a market where oil prices remain mixed\u2014U.S. crude is at $86.72 a barrel while global crude sits higher at $98.28. The company's stock has actually gained 1.73% over the past two weeks, but today's decline follows a sharp drop yesterday, suggesting investors are reacting to downward pressure on energy outlooks rather than company-specific news.\n\nThe broader headwind is commentary this week from energy analysts flagging potential oversupply in 2027: record U.S. production, OPEC boosting output, and the UAE raising volumes could all push oil prices lower\u2014one strategist publicly suggested oil could fall to $60 a barrel. While the Strait of Hormuz disruption affecting Qatar's energy exports is adding some supply-side uncertainty, it hasn't been enough to offset concerns about a glut of oil coming to market next year.",
+  "fetchedAt": "2026-12-07T01:43:45.131148+00:00",
+  "text": "ConocoPhillips fell slightly today, a modest pullback after a sharp two-day rally that pushed the stock up nearly $3 through December 2nd. The decline comes as oil prices show mixed signals: U.S. crude sits at $86.72 a barrel, but analysts are flagging a potential oversupply scenario for 2027, with record American production, rising output from OPEC and the UAE, and energy coming online from South America\u2014a combination that could push prices significantly lower and weigh on oil company earnings.\n\nThe stock's recent strength came despite geopolitical headwinds, including disruptions at the Strait of Hormuz that are costing Qatar billions and delaying major energy projects. Today's small loss suggests the market is now processing the longer-term supply outlook more heavily than near-term supply fears, particularly as 2027 production growth looks substantial.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 50,
-    "inputTokens": 43017,
-    "outputTokens": 10911,
-    "estimatedCostUsd": 0.097572,
-    "lastCallHour": "2026-12-06T21"
+    "callsThisMonth": 51,
+    "inputTokens": 43895,
+    "outputTokens": 11105,
+    "estimatedCostUsd": 0.09942,
+    "lastCallHour": "2026-12-07T01"
   }
 }
