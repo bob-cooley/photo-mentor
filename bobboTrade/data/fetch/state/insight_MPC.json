@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-07T10:57:38.479644+00:00",
-  "text": "Marathon Petroleum's stock ticked up slightly today in a narrow move that doesn't reflect any major catalyst\u2014the 0.11% gain appears to be consolidation after a strong two-week rally of 2.25%. The stock has held a tight range around $376\u2013$379 over the past three trading days, suggesting the market has paused to digest recent gains rather than responding to new company-specific news.\n\nThe refining backdrop remains supportive for Marathon as a refiner: U.S. crude is trading at $86.72 per barrel while global oil sits at $98.28, and U.S. refineries are running at 97.8% capacity\u2014a high operating rate that boosts margins. However, looming supply concerns temper this picture. Reports of Hormuz Strait disruptions and U.S. efforts to block Iranian oil shipments have tightened near-term supply, but analysts have also flagged the risk of oversupply in 2027 from U.S. record production, OPEC output increases, and Middle Eastern expansions\u2014a scenario that could pressure oil prices and refiner profits down the road.",
+  "fetchedAt": "2026-12-07T13:02:27.253477+00:00",
+  "text": "Marathon Petroleum has ticked up just 0.11% today to $376.21, a modest move in what has otherwise been a solid two-week rally of 2.25%. The modest daily gain comes as U.S. crude trades at $86.72 per barrel while refineries operate near capacity at 97.8%\u2014a stable backdrop that neither pushes the stock sharply higher nor lower. The stock's recent strength appears anchored to the broader two-week run rather than any specific catalyst today.\n\nThe refiner's rally over the past two weeks likely reflects tighter global oil markets: a major blockade of Iranian tankers and disruptions at the Strait of Hormuz are constraining supply, which has kept world crude elevated at $98.28 per barrel despite near-record U.S. oil production. High refinery utilization rates and ample product inventories (gasoline and diesel in storage remain well-stocked) mean the company can continue to process crude profitably\u2014the core business of a refiner. However, commentary about potential oversupply in 2027 and oil potentially falling to $60 per barrel suggests investors are balancing today's favorable conditions against longer-term headwinds.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 52,
-    "inputTokens": 48071,
-    "outputTokens": 11483,
-    "estimatedCostUsd": 0.105486,
-    "lastCallHour": "2026-12-07T10"
+    "callsThisMonth": 53,
+    "inputTokens": 49019,
+    "outputTokens": 11748,
+    "estimatedCostUsd": 0.107759,
+    "lastCallHour": "2026-12-07T13"
   }
 }

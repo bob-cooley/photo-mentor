@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-07T10:57:08.669213+00:00",
-  "text": "ConocoPhillips fell slightly today in a session where the stock has given back some of this week's sharp losses\u2014it dropped about 2.3% from Monday's peak of $140.67 to today's $137.33. The move reflects a broader concern weighing on oil majors: a glut of new supply coming to market. Analysts are flagging that U.S. production is at record levels, OPEC members and non-members alike are raising output, and South American production is ramping up, all pointing toward a potential oil oversupply in 2027 that could drag prices lower\u2014a scenario that would pressure both crude values and refiner margins.\n\nThe near-term tension between supply disruption and supply growth also matters. Geopolitical friction in the Strait of Hormuz is tightening flows and supporting prices (Brent crude is trading $11 per barrel above U.S. crude right now), but that tailwind appears to be fading as a longer-term headwind\u2014the structural surplus of oil being pumped globally\u2014takes hold in investor thinking. For an integrated major like ConocoPhillips, lower oil prices and weaker refining economics would both be headwinds.",
+  "fetchedAt": "2026-12-07T13:01:51.511638+00:00",
+  "text": "ConocoPhillips fell slightly today in a session where broader oil prices were mixed \u2014 U.S. crude at $86.72 a barrel stayed relatively flat, while the company's stock declined from $137.51 to $137.33. The move appears modest and doesn't track to any single dramatic catalyst; the stock has actually gained 1.73% over the past two weeks despite today's small dip, suggesting underlying steadiness in the name even as oil markets grapple with competing forces.\n\nThe backdrop remains genuinely uncertain for oil companies heading into 2027. Supply pressures loom large \u2014 record U.S. production, OPEC raising output, and the UAE boosting volumes are all expected to add barrels to the market, with one analyst suggesting oil could fall as low as $60 next year. That risk of oversupply sits against geopolitical friction, including the U.S. blockade of Iranian ports and disruptions at the Strait of Hormuz that are costing Gulf producers billions, but those supply concerns appear to be winning the narrative for now.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 52,
-    "inputTokens": 44779,
-    "outputTokens": 11373,
-    "estimatedCostUsd": 0.101644,
-    "lastCallHour": "2026-12-07T10"
+    "callsThisMonth": 53,
+    "inputTokens": 45663,
+    "outputTokens": 11609,
+    "estimatedCostUsd": 0.103708,
+    "lastCallHour": "2026-12-07T13"
   }
 }
