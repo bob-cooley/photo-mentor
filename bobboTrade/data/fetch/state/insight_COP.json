@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-07T20:01:53.296107+00:00",
-  "text": "ConocoPhillips fell 0.67% today to $136.41, extending a three-day slide that started after the stock peaked at $140.68 on December 2nd. The timing aligns with a commentary from early this week warning that oil could fall to $60 a barrel in 2027 as record U.S. production, OPEC output increases, and rising volumes from non-OPEC members like the UAE flood the market\u2014a prospect that pressures the profit outlook for oil producers. While crude prices remain elevated (U.S. oil at $86.72/barrel, world crude at $98.28), the near-term concern about supply gluts appears to have dampened investor appetite for energy stocks.\n\nThe U.S. blockade of Iranian ports and stalled Hormuz negotiations add a countervailing risk\u2014supply disruptions typically support oil prices\u2014but the broader market narrative this week has centered on oversupply rather than geopolitical tightness. For a large producer like ConocoPhillips, the fear of lower prices in 2027 likely outweighs the short-term support from regional tensions.",
+  "fetchedAt": "2026-12-07T21:01:49.932400+00:00",
+  "text": "ConocoPhillips fell 0.97% to $136 today after declining steadily over the past week from a high of $140.68. The drop reflects broader weakness in oil prices\u2014U.S. crude fell to $86.72 per barrel today\u2014and a commentary that caught market attention: an analyst warned oil could slip to $60 a barrel next year as global supply surges from record U.S. production, OPEC increases, and new volumes from the UAE, all coming online as demand pressures ease.\n\nGeopolitical disruptions in the Strait of Hormuz are adding complexity but haven't reversed the bearish outlook. While U.S. blockade actions against Iranian tankers and stalled peace talks create near-term supply uncertainties, the consensus view driving today's move is that oversupply is the bigger story\u2014outweighing any support from regional tensions. For an oil major like ConocoPhillips, lower crude prices directly erode profit margins on production.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 60,
-    "inputTokens": 51850,
-    "outputTokens": 13266,
-    "estimatedCostUsd": 0.11818,
-    "lastCallHour": "2026-12-07T20"
+    "callsThisMonth": 61,
+    "inputTokens": 52734,
+    "outputTokens": 13486,
+    "estimatedCostUsd": 0.120164,
+    "lastCallHour": "2026-12-07T21"
   }
 }

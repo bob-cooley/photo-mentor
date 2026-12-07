@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-07T20:02:23.702700+00:00",
-  "text": "Marathon Petroleum fell 1.7% today after a volatile week that saw the stock climb sharply earlier but then reverse. The main headwind appears to be the broader oil outlook: a CNBC analyst warned that oil could fall as low as $60 a barrel next year due to surging global supply\u2014record U.S. production, OPEC output increases, and new volumes from the UAE are all coming online simultaneously. Crude is currently trading at $86.72 domestically, so a significant decline would pressure refinery margins and profitability.\n\nThe timing also matters: today's sell-off follows two days of geopolitical tension around the Strait of Hormuz (the U.S. disabled an Iranian-linked tanker, and peace talks are stalled), which briefly supported energy prices. With refineries already running at 97.8% capacity and gasoline inventories elevated at 218.82 million barrels, the market appears to be pricing in weaker near-term demand and tighter future margins as oil supply pressures mount.",
+  "fetchedAt": "2026-12-07T21:02:21.881756+00:00",
+  "text": "Marathon Petroleum fell 1.6% today after a week of volatility that saw the stock climb steeply early in the week before reversing course over the past few days. The decline comes as oil prices have softened\u2014U.S. crude is trading at $86.72 a barrel, down from levels earlier this week\u2014and amid broad commentary that oil could face significant pressure in 2027 due to surging global production from the U.S., OPEC, and non-OPEC producers like the UAE, potentially pushing prices as low as $60 a barrel.\n\nRefineries are running at high capacity (97.8%), but lower crude prices and the prospect of oversupply next year create headwinds for refining margins. Meanwhile, geopolitical tensions in the Strait of Hormuz\u2014where the U.S. recently disabled a tanker attempting to breach its Iran blockade\u2014add uncertainty, though these disruptions haven't yet tightened supplies enough to offset the bearish production outlook for 2027.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 60,
-    "inputTokens": 55638,
-    "outputTokens": 13384,
-    "estimatedCostUsd": 0.122558,
-    "lastCallHour": "2026-12-07T20"
+    "callsThisMonth": 61,
+    "inputTokens": 56583,
+    "outputTokens": 13609,
+    "estimatedCostUsd": 0.124628,
+    "lastCallHour": "2026-12-07T21"
   }
 }
