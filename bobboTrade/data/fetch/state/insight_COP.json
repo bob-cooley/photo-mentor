@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-07T16:01:55.047719+00:00",
-  "text": "ConocoPhillips rose a modest 0.28% today to close at $137.72, essentially flat after a volatile week that saw the stock swing from a high of $140.68 on December 2nd down to $137.33 yesterday. The move today appears driven by conflicting signals in the oil market: while geopolitical tensions around the Strait of Hormuz have spiked\u2014with the U.S. disabling tankers attempting to breach its Iranian blockade and Qatar's energy minister citing billions in losses from shipping disruptions\u2014this supply-tightening news has been offset by mounting concerns about oversupply heading into 2027, as U.S. production hits record levels and OPEC producers including the UAE increase output.\n\nThe bigger picture is that oil majors like ConocoPhillips face a genuine crosscurrent right now. World oil prices sit at $98.28 per barrel while U.S. crude is notably cheaper at $86.72, suggesting regional supply imbalances; meanwhile, analysts have begun warning that 2027 could see a glut of crude hit markets, potentially pushing prices as low as $60 per barrel. The stock's near-flat performance this week reflects this tension\u2014supply disruptions at the Strait of Hormuz would normally be bullish for oil companies, but the consensus view that production growth will overwhelm demand in coming months is weighing on the upside.",
+  "fetchedAt": "2026-12-07T17:02:00.486691+00:00",
+  "text": "ConocoPhillips edged up 0.43% today to $137.92, a modest gain that reflects conflicting pressures in oil markets. The Strait of Hormuz disruption\u2014where the U.S. disabled a tanker attempting to breach its Iranian blockade and Qatar's energy minister said the chokepoint has cost the country \"billions and billions\"\u2014normally supports oil prices by creating supply concerns. However, that support appears limited: U.S. crude trades at $86.72 per barrel while global crude sits at $98.28, suggesting the geopolitical premium is already priced in and not driving fresh buying today.\n\nThe stock's modest move sits within a broader headwind for energy companies looking into 2027. Analysts have flagged that record U.S. production, potential output increases from OPEC and non-OPEC members like the UAE, and an energy renewal in South America could flood markets with oil next year\u2014with one strategist suggesting prices could fall toward $60 per barrel. That longer-term oversupply worry likely caps how much the current Hormuz tension can lift the stock, even though it creates short-term support for crude prices.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 56,
-    "inputTokens": 48314,
-    "outputTokens": 12334,
-    "estimatedCostUsd": 0.109984,
-    "lastCallHour": "2026-12-07T16"
+    "callsThisMonth": 57,
+    "inputTokens": 49198,
+    "outputTokens": 12593,
+    "estimatedCostUsd": 0.112163,
+    "lastCallHour": "2026-12-07T17"
   }
 }

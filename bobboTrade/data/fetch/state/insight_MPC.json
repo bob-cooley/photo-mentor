@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-07T16:02:25.732917+00:00",
-  "text": "Marathon Petroleum fell 1.5% today after a sharp dip over the weekend, closing a volatile week that saw the stock climb nearly $8 earlier but then give most of those gains back. The pullback likely reflects mixed signals in the oil market: while U.S. crude is trading around $87, global oil sits higher at $98, suggesting regional supply concerns aren't translating into sustained price strength. Refinery utilization is running hot at 97.8%, so demand for processing appears solid, but yesterday's reports of geopolitical disruptions in the Strait of Hormuz and broader 2027 supply concerns\u2014with analysts noting potential downside to $60 oil from oversupply\u2014may be weighing on confidence about future earnings.\n\nThe broader headwind is longer-term: commentary from this week emphasized that rising production from the U.S., OPEC, and non-OPEC producers could flood 2027 markets, which would pressure refiner margins if crude gets cheaper while fuel demand stays flat or softens.",
+  "fetchedAt": "2026-12-07T17:02:35.321596+00:00",
+  "text": "Marathon Petroleum fell slightly today, dropping about 1% to $372.24 after climbing sharply over the prior two days. The timing coincides with a major geopolitical story: the U.S. disabled a tanker attempting to breach its blockade of Iranian ports as peace talks over the Strait of Hormuz have stalled. While a disruption to Middle Eastern oil transit might normally support refiner margins, the news here is that tensions remain unresolved and could worsen, creating uncertainty rather than a clear tailwind.\n\nBroader headwinds are also at play. Analysts have been warning that 2027 could see a flood of new oil supply\u2014from record U.S. production, OPEC output increases, and non-OPEC producers like the UAE ramping up\u2014potentially pushing prices down to $60 a barrel. Oil is already trading at $86.72 domestically and $98.28 globally, and refineries are running at 97.8% capacity, so there's limited room for margin expansion if crude prices fall while demand stays flat or softens.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 56,
-    "inputTokens": 51858,
-    "outputTokens": 12470,
-    "estimatedCostUsd": 0.114208,
-    "lastCallHour": "2026-12-07T16"
+    "callsThisMonth": 57,
+    "inputTokens": 52803,
+    "outputTokens": 12708,
+    "estimatedCostUsd": 0.116343,
+    "lastCallHour": "2026-12-07T17"
   }
 }
