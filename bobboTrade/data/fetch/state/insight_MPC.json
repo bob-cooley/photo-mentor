@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-07T17:02:35.321596+00:00",
-  "text": "Marathon Petroleum fell slightly today, dropping about 1% to $372.24 after climbing sharply over the prior two days. The timing coincides with a major geopolitical story: the U.S. disabled a tanker attempting to breach its blockade of Iranian ports as peace talks over the Strait of Hormuz have stalled. While a disruption to Middle Eastern oil transit might normally support refiner margins, the news here is that tensions remain unresolved and could worsen, creating uncertainty rather than a clear tailwind.\n\nBroader headwinds are also at play. Analysts have been warning that 2027 could see a flood of new oil supply\u2014from record U.S. production, OPEC output increases, and non-OPEC producers like the UAE ramping up\u2014potentially pushing prices down to $60 a barrel. Oil is already trading at $86.72 domestically and $98.28 globally, and refineries are running at 97.8% capacity, so there's limited room for margin expansion if crude prices fall while demand stays flat or softens.",
+  "fetchedAt": "2026-12-07T18:02:18.795778+00:00",
+  "text": "Marathon Petroleum fell 1.2% today, closing a volatile week that saw the stock swing up nearly 2% on Tuesday before sliding back down. The decline came as refinery operators face a mixed picture: while U.S. refineries are running at nearly 98% capacity\u2014high utilization that typically supports margins\u2014crude inventories remain elevated at 692.6 million barrels, and gasoline stocks are well-stocked at 218.8 million barrels, which can pressure the profit refiners make per barrel processed.\n\nThe broader concern for refiners like this one is the outlook for oil supply and prices. Analysts are publicly warning that crude could fall to $60 a barrel next year as global production surges\u2014the U.S. hitting record output, OPEC increasing volumes, and the UAE raising exports\u2014while energy demand faces headwinds from China's shift toward green technology. When crude prices fall sharply, refining margins typically compress even if capacity utilization stays high, which may explain investor caution despite tight near-term operating conditions.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 57,
-    "inputTokens": 52803,
-    "outputTokens": 12708,
-    "estimatedCostUsd": 0.116343,
-    "lastCallHour": "2026-12-07T17"
+    "callsThisMonth": 58,
+    "inputTokens": 53748,
+    "outputTokens": 12937,
+    "estimatedCostUsd": 0.118433,
+    "lastCallHour": "2026-12-07T18"
   }
 }

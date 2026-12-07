@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-07T17:02:00.486691+00:00",
-  "text": "ConocoPhillips edged up 0.43% today to $137.92, a modest gain that reflects conflicting pressures in oil markets. The Strait of Hormuz disruption\u2014where the U.S. disabled a tanker attempting to breach its Iranian blockade and Qatar's energy minister said the chokepoint has cost the country \"billions and billions\"\u2014normally supports oil prices by creating supply concerns. However, that support appears limited: U.S. crude trades at $86.72 per barrel while global crude sits at $98.28, suggesting the geopolitical premium is already priced in and not driving fresh buying today.\n\nThe stock's modest move sits within a broader headwind for energy companies looking into 2027. Analysts have flagged that record U.S. production, potential output increases from OPEC and non-OPEC members like the UAE, and an energy renewal in South America could flood markets with oil next year\u2014with one strategist suggesting prices could fall toward $60 per barrel. That longer-term oversupply worry likely caps how much the current Hormuz tension can lift the stock, even though it creates short-term support for crude prices.",
+  "fetchedAt": "2026-12-07T18:01:46.757481+00:00",
+  "text": "ConocoPhillips fell slightly today, losing less than 0.5%, as oil prices remained under pressure despite geopolitical tension in the Middle East. U.S. crude is trading at $86.72 a barrel, down sharply from the $98 level seen globally, suggesting that concerns about supply disruptions from the Iran blockade and stalled Hormuz peace talks aren't yet translating into sustained higher prices. The stock has edged down over the past few days even as it clung to small gains over the past two weeks.\n\nThe broader headwind is a glut of oil expected to hit the market in 2027\u2014U.S. production remains at record levels, OPEC members and non-OPEC producers like the UAE are ramping up output, and new energy projects in South America are coming online. That combination is weighing on prices and investor sentiment for oil majors, even when geopolitical flashpoints like the Strait of Hormuz create temporary risk premiums.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 57,
-    "inputTokens": 49198,
-    "outputTokens": 12593,
-    "estimatedCostUsd": 0.112163,
-    "lastCallHour": "2026-12-07T17"
+    "callsThisMonth": 58,
+    "inputTokens": 50082,
+    "outputTokens": 12811,
+    "estimatedCostUsd": 0.114137,
+    "lastCallHour": "2026-12-07T18"
   }
 }
