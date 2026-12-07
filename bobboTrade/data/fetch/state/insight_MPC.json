@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-07T18:02:18.795778+00:00",
-  "text": "Marathon Petroleum fell 1.2% today, closing a volatile week that saw the stock swing up nearly 2% on Tuesday before sliding back down. The decline came as refinery operators face a mixed picture: while U.S. refineries are running at nearly 98% capacity\u2014high utilization that typically supports margins\u2014crude inventories remain elevated at 692.6 million barrels, and gasoline stocks are well-stocked at 218.8 million barrels, which can pressure the profit refiners make per barrel processed.\n\nThe broader concern for refiners like this one is the outlook for oil supply and prices. Analysts are publicly warning that crude could fall to $60 a barrel next year as global production surges\u2014the U.S. hitting record output, OPEC increasing volumes, and the UAE raising exports\u2014while energy demand faces headwinds from China's shift toward green technology. When crude prices fall sharply, refining margins typically compress even if capacity utilization stays high, which may explain investor caution despite tight near-term operating conditions.",
+  "fetchedAt": "2026-12-07T19:02:27.354544+00:00",
+  "text": "MPC fell 1.2% today as oil prices weakened and refinery operations remained already at a high level. U.S. crude traded at $86.72 per barrel and refineries were running at 97.8% capacity\u2014near maximum utilization\u2014which limits the room for the company to benefit from further increases in production or throughput. Meanwhile, commentary from energy analysts flagged the possibility that oil could fall significantly next year as global supply grows from U.S. production increases, OPEC output decisions, and new volumes from the UAE, putting downward pressure on the margins refiners earn.\n\nGeopolitical tensions in the Strait of Hormuz, which disrupted shipping and cost regional energy producers billions, haven't prevented broader market concerns about oversupply heading into 2027. With refineries already running near flat-out and demand-side headwinds emerging (China's shift toward green technology, for example), the market appears to be pricing in a tougher environment ahead for refining profits.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 58,
-    "inputTokens": 53748,
-    "outputTokens": 12937,
-    "estimatedCostUsd": 0.118433,
-    "lastCallHour": "2026-12-07T18"
+    "callsThisMonth": 59,
+    "inputTokens": 54693,
+    "outputTokens": 13156,
+    "estimatedCostUsd": 0.120473,
+    "lastCallHour": "2026-12-07T19"
   }
 }
