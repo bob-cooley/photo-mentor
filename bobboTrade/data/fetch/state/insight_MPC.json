@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-07T13:02:27.253477+00:00",
-  "text": "Marathon Petroleum has ticked up just 0.11% today to $376.21, a modest move in what has otherwise been a solid two-week rally of 2.25%. The modest daily gain comes as U.S. crude trades at $86.72 per barrel while refineries operate near capacity at 97.8%\u2014a stable backdrop that neither pushes the stock sharply higher nor lower. The stock's recent strength appears anchored to the broader two-week run rather than any specific catalyst today.\n\nThe refiner's rally over the past two weeks likely reflects tighter global oil markets: a major blockade of Iranian tankers and disruptions at the Strait of Hormuz are constraining supply, which has kept world crude elevated at $98.28 per barrel despite near-record U.S. oil production. High refinery utilization rates and ample product inventories (gasoline and diesel in storage remain well-stocked) mean the company can continue to process crude profitably\u2014the core business of a refiner. However, commentary about potential oversupply in 2027 and oil potentially falling to $60 per barrel suggests investors are balancing today's favorable conditions against longer-term headwinds.",
+  "fetchedAt": "2026-12-07T14:02:52.856040+00:00",
+  "text": "Marathon Petroleum's stock edged up 0.11% today and is up 2.25% over two weeks, but today's move itself was essentially flat\u2014too small to pin to any single catalyst. The company operates in an environment where crude oil is trading at $86.72 domestically and $98.28 globally, refineries are running at 97.8% capacity (near maximum), and fuel inventories remain relatively low, all of which supports margins for refiners like this one.\n\nThe broader context is mixed. Geopolitical tensions around the Strait of Hormuz are keeping oil prices elevated by restricting supply flows, which typically benefits refiners' margins. But there's a countervailing headwind: analysts and investors are increasingly focused on the risk that U.S. oil production could surge further in 2027, alongside OPEC and non-OPEC producers adding more barrels to the market\u2014a scenario that could push crude toward $60 a barrel and compress refinery profits. Today's near-flat move suggests the market is balancing these competing forces without a clear conviction in either direction.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 53,
-    "inputTokens": 49019,
-    "outputTokens": 11748,
-    "estimatedCostUsd": 0.107759,
-    "lastCallHour": "2026-12-07T13"
+    "callsThisMonth": 54,
+    "inputTokens": 49967,
+    "outputTokens": 11990,
+    "estimatedCostUsd": 0.109917,
+    "lastCallHour": "2026-12-07T14"
   }
 }
