@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-07T14:02:24.659834+00:00",
-  "text": "ConocoPhillips fell slightly today, a minor pullback after a strong two-week run that saw the stock climb 1.73%. The move appears tied to lingering oil price weakness \u2014 U.S. crude slipped to $86.72 a barrel today, well below the $98+ level globally, reflecting broader concerns about 2027 oversupply as U.S. production remains robust, OPEC raises output, and other producers add volumes to the market.\n\nThe near-term headwind is real: analysts have flagged the risk that oil could slide as far as $60 a barrel next year if that supply surge materializes. For a major oil producer like ConocoPhillips, lower oil prices directly hit profitability, though geopolitical friction in the Persian Gulf \u2014 including U.S. actions against Iranian tankers and Hormuz disruptions \u2014 has at least provided some support by tightening flows elsewhere.",
+  "fetchedAt": "2026-12-07T15:01:46.307200+00:00",
+  "text": "ConocoPhillips rose 1.5% today to $139.39, extending a modest two-week gain. The move likely reflects oil price resilience amid geopolitical tension: the Strait of Hormuz remains a flashpoint with U.S. blockade activities and stalled peace talks, while a gap has widened between U.S. crude (trading at $86.72/barrel) and global crude (at $98.28/barrel), suggesting regional supply concerns are keeping international prices elevated.\n\nThe broader backdrop, though, tilts mixed for energy producers over the medium term. While Middle Eastern disruption risk props up prices today, commentary this week has flagged a potential supply glut ahead: record U.S. production, OPEC boosting output, the UAE raising volumes, and new South American capacity could all flood the market in 2027, potentially pulling oil prices down significantly\u2014a headwind for refiners and producers if realized.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 54,
-    "inputTokens": 46547,
-    "outputTokens": 11814,
-    "estimatedCostUsd": 0.105617,
-    "lastCallHour": "2026-12-07T14"
+    "callsThisMonth": 55,
+    "inputTokens": 47430,
+    "outputTokens": 12021,
+    "estimatedCostUsd": 0.107535,
+    "lastCallHour": "2026-12-07T15"
   }
 }

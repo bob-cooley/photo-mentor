@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-07T14:02:52.856040+00:00",
-  "text": "Marathon Petroleum's stock edged up 0.11% today and is up 2.25% over two weeks, but today's move itself was essentially flat\u2014too small to pin to any single catalyst. The company operates in an environment where crude oil is trading at $86.72 domestically and $98.28 globally, refineries are running at 97.8% capacity (near maximum), and fuel inventories remain relatively low, all of which supports margins for refiners like this one.\n\nThe broader context is mixed. Geopolitical tensions around the Strait of Hormuz are keeping oil prices elevated by restricting supply flows, which typically benefits refiners' margins. But there's a countervailing headwind: analysts and investors are increasingly focused on the risk that U.S. oil production could surge further in 2027, alongside OPEC and non-OPEC producers adding more barrels to the market\u2014a scenario that could push crude toward $60 a barrel and compress refinery profits. Today's near-flat move suggests the market is balancing these competing forces without a clear conviction in either direction.",
+  "fetchedAt": "2026-12-07T15:02:18.784921+00:00",
+  "text": "Marathon Petroleum fell 0.61% today after a strong rally earlier in the week, as the stock gave back some gains following a climb from $371.64 to $379.86 between November 30th and December 1st. The modest decline comes amid mixed signals for refiners: U.S. crude is trading at $86.72 per barrel while refineries are running at 97.8% capacity, but broader market commentary has flagged that oil could fall significantly into the $60 range next year as U.S. production records, OPEC output increases, and new supply from the UAE all add barrels to the market in 2027.\n\nThe geopolitical tension around the Strait of Hormuz\u2014where the U.S. recently disabled a tanker and Qatar's energy minister reported \"billions and billions\" in losses from shipping disruptions\u2014has provided some support to crude prices by creating supply uncertainty. However, that near-term floor may not hold if the longer-term supply picture materializes; refiners like Marathon profit when they can buy cheap crude and sell refined products dear, so a sustained move toward $60 oil would compress those margins significantly.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 54,
-    "inputTokens": 49967,
-    "outputTokens": 11990,
-    "estimatedCostUsd": 0.109917,
-    "lastCallHour": "2026-12-07T14"
+    "callsThisMonth": 55,
+    "inputTokens": 50913,
+    "outputTokens": 12244,
+    "estimatedCostUsd": 0.112133,
+    "lastCallHour": "2026-12-07T15"
   }
 }
