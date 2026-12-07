@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-07T01:44:17.049232+00:00",
-  "text": "Marathon Petroleum's stock was essentially flat today, rising just 0.11%, but the stock has climbed 2.25% over the past two weeks as oil prices and refinery operations have remained supportive. US crude is trading at $86.72 a barrel while refineries are running at 97.8% capacity\u2014near their maximum\u2014which is favorable for a refiner's margins. The company sits in a relatively healthy operating environment despite some cross-currents in the broader energy market.\n\nHowever, longer-term headwinds are building. Industry commentary from this week flagged that oil could fall as low as $60 a barrel in 2027 if US production, South American output, and OPEC members all boost supply simultaneously, which would eventually pressure refining profitability. For now, tight refinery utilization is working in Marathon's favor, but that may not last if crude supply floods the market next year.",
+  "fetchedAt": "2026-12-07T10:57:38.479644+00:00",
+  "text": "Marathon Petroleum's stock ticked up slightly today in a narrow move that doesn't reflect any major catalyst\u2014the 0.11% gain appears to be consolidation after a strong two-week rally of 2.25%. The stock has held a tight range around $376\u2013$379 over the past three trading days, suggesting the market has paused to digest recent gains rather than responding to new company-specific news.\n\nThe refining backdrop remains supportive for Marathon as a refiner: U.S. crude is trading at $86.72 per barrel while global oil sits at $98.28, and U.S. refineries are running at 97.8% capacity\u2014a high operating rate that boosts margins. However, looming supply concerns temper this picture. Reports of Hormuz Strait disruptions and U.S. efforts to block Iranian oil shipments have tightened near-term supply, but analysts have also flagged the risk of oversupply in 2027 from U.S. record production, OPEC output increases, and Middle Eastern expansions\u2014a scenario that could pressure oil prices and refiner profits down the road.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 51,
-    "inputTokens": 47123,
-    "outputTokens": 11233,
-    "estimatedCostUsd": 0.103288,
-    "lastCallHour": "2026-12-07T01"
+    "callsThisMonth": 52,
+    "inputTokens": 48071,
+    "outputTokens": 11483,
+    "estimatedCostUsd": 0.105486,
+    "lastCallHour": "2026-12-07T10"
   }
 }

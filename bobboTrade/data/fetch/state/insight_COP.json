@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-07T01:43:45.131148+00:00",
-  "text": "ConocoPhillips fell slightly today, a modest pullback after a sharp two-day rally that pushed the stock up nearly $3 through December 2nd. The decline comes as oil prices show mixed signals: U.S. crude sits at $86.72 a barrel, but analysts are flagging a potential oversupply scenario for 2027, with record American production, rising output from OPEC and the UAE, and energy coming online from South America\u2014a combination that could push prices significantly lower and weigh on oil company earnings.\n\nThe stock's recent strength came despite geopolitical headwinds, including disruptions at the Strait of Hormuz that are costing Qatar billions and delaying major energy projects. Today's small loss suggests the market is now processing the longer-term supply outlook more heavily than near-term supply fears, particularly as 2027 production growth looks substantial.",
+  "fetchedAt": "2026-12-07T10:57:08.669213+00:00",
+  "text": "ConocoPhillips fell slightly today in a session where the stock has given back some of this week's sharp losses\u2014it dropped about 2.3% from Monday's peak of $140.67 to today's $137.33. The move reflects a broader concern weighing on oil majors: a glut of new supply coming to market. Analysts are flagging that U.S. production is at record levels, OPEC members and non-members alike are raising output, and South American production is ramping up, all pointing toward a potential oil oversupply in 2027 that could drag prices lower\u2014a scenario that would pressure both crude values and refiner margins.\n\nThe near-term tension between supply disruption and supply growth also matters. Geopolitical friction in the Strait of Hormuz is tightening flows and supporting prices (Brent crude is trading $11 per barrel above U.S. crude right now), but that tailwind appears to be fading as a longer-term headwind\u2014the structural surplus of oil being pumped globally\u2014takes hold in investor thinking. For an integrated major like ConocoPhillips, lower oil prices and weaker refining economics would both be headwinds.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 51,
-    "inputTokens": 43895,
-    "outputTokens": 11105,
-    "estimatedCostUsd": 0.09942,
-    "lastCallHour": "2026-12-07T01"
+    "callsThisMonth": 52,
+    "inputTokens": 44779,
+    "outputTokens": 11373,
+    "estimatedCostUsd": 0.101644,
+    "lastCallHour": "2026-12-07T10"
   }
 }
