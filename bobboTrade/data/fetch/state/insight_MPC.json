@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-07T21:02:21.881756+00:00",
-  "text": "Marathon Petroleum fell 1.6% today after a week of volatility that saw the stock climb steeply early in the week before reversing course over the past few days. The decline comes as oil prices have softened\u2014U.S. crude is trading at $86.72 a barrel, down from levels earlier this week\u2014and amid broad commentary that oil could face significant pressure in 2027 due to surging global production from the U.S., OPEC, and non-OPEC producers like the UAE, potentially pushing prices as low as $60 a barrel.\n\nRefineries are running at high capacity (97.8%), but lower crude prices and the prospect of oversupply next year create headwinds for refining margins. Meanwhile, geopolitical tensions in the Strait of Hormuz\u2014where the U.S. recently disabled a tanker attempting to breach its Iran blockade\u2014add uncertainty, though these disruptions haven't yet tightened supplies enough to offset the bearish production outlook for 2027.",
+  "fetchedAt": "2026-12-08T00:21:01.512466+00:00",
+  "text": "Marathon Petroleum dropped 1.6% today to $370.30, pulling back after a sharp three-day rally that peaked at $379.86 on December 1st. The decline coincides with renewed geopolitical tension in the Strait of Hormuz\u2014the U.S. disabled a tanker attempting to breach its Iranian blockade, and talks to ease the disruption have stalled. While this might sound bullish for oil refiners (tighter supply usually helps), the market appears focused on a competing narrative: analysts are warning that 2027 could see a glut of crude oil, with record U.S. production, OPEC boosting output, and the UAE raising volumes, potentially pushing prices down to $60 a barrel.\n\nRefinery utilization is running at a healthy 97.8%, but that matters less if crude prices are expected to fall. The gap between U.S. oil ($86.72) and world oil ($98.28) suggests some localized supply tightness, yet the broader trend favoring oversupply in 2027 may be weighing on the stock's near-term outlook.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 61,
-    "inputTokens": 56583,
-    "outputTokens": 13609,
-    "estimatedCostUsd": 0.124628,
-    "lastCallHour": "2026-12-07T21"
+    "callsThisMonth": 62,
+    "inputTokens": 57530,
+    "outputTokens": 13858,
+    "estimatedCostUsd": 0.12682,
+    "lastCallHour": "2026-12-08T00"
   }
 }
