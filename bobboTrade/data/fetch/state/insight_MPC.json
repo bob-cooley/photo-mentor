@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-08T21:02:10.437336+00:00",
-  "text": "Marathon Petroleum fell 2.2% today after losing nearly $18 per share over the past week, despite oil prices remaining solid at $86.72 per barrel domestically. The stock's sharp decline appears tied to escalating geopolitical risk in the Strait of Hormuz \u2014 a critical chokepoint for global oil shipments \u2014 where U.S. military actions against Iranian blockade runners and an LNG tanker attack have rattled energy markets. These tensions typically spike oil prices and boost refiner margins, yet the stock is falling, suggesting investors are pricing in potential supply disruptions and broader uncertainty that outweighs near-term refining benefits.\n\nThe decline also reflects a wider shift in market sentiment around refining: while refineries are running at a high 97.8% capacity and U.S. storage levels remain stable, the geopolitical premium baked into oil prices may be unsustainable if tensions ease or if the blockade threat prompts alternative shipping routes that bypass the Strait entirely. That uncertainty, combined with China's accelerating pivot toward green energy exports, appears to be weighing on refiner valuations more than current strong operating conditions support.",
+  "fetchedAt": "2026-12-08T23:02:59.994363+00:00",
+  "text": "Marathon Petroleum fell 2.2% today, closing a sharp four-day slide that has taken the stock down nearly $18 from early December. The drop follows escalating tensions around the Strait of Hormuz, where the U.S. has been blocking Iranian tankers and an LNG vessel was attacked \u2014 events that typically spike oil prices and refining margins, yet crude remains relatively soft at $86.72 per barrel domestically. Despite refineries running at a robust 97.8% capacity utilization, the market appears to be pricing in concern that actual geopolitical disruption to global oil flows could crimp demand or create logistical headwinds that refiners can't easily monetize.\n\nThe timing suggests investors may be rotating away from refiner stocks despite near-peak operating rates, possibly because tensions in the Hormuz region threaten to disrupt the smooth flow of crude that underpins strong refinery economics \u2014 or simply because commodity traders and investors with direct exposure to energy volatility are capturing the upside instead, as evidenced by the $8 billion windfall Trafigura announced to its traders today.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 72,
-    "inputTokens": 67172,
-    "outputTokens": 16224,
-    "estimatedCostUsd": 0.148292,
-    "lastCallHour": "2026-12-08T21"
+    "callsThisMonth": 73,
+    "inputTokens": 68133,
+    "outputTokens": 16468,
+    "estimatedCostUsd": 0.150473,
+    "lastCallHour": "2026-12-08T23"
   }
 }

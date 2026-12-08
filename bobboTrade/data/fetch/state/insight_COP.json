@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-08T21:01:39.422604+00:00",
-  "text": "ConocoPhillips edged up 0.56% today despite a week of declining prices that wiped out 3% from its December high. The modest gain comes against a backdrop of geopolitical tension in the Strait of Hormuz\u2014a critical chokepoint for global oil shipments\u2014where U.S. and Iranian forces have been in direct confrontation. These tensions typically support oil prices by raising concerns about supply disruption, though the effect appears muted here: U.S. crude is trading at $86.72 per barrel while international oil sits higher at $98.28, suggesting markets are pricing in some risk premium but remain uncertain about escalation.\n\nThe divergence between U.S. and global oil prices is notable. The $11.56 gap hints that traders see geopolitical risk as a world problem\u2014affecting Europe, Asia, and Middle East producers more directly than domestic U.S. supply. ConocoPhillips, as a major international operator, benefits when that global price holds firm, though the broader two-week decline reflects investor caution about whether these tensions will truly disrupt flows or merely create temporary volatility.",
+  "fetchedAt": "2026-12-08T23:02:29.415374+00:00",
+  "text": "ConocoPhillips rose slightly today as oil prices held steady, with U.S. crude near $86.70 and global crude at $98.28\u2014both levels that keep the company's production and refining operations in reasonable working territory. The stock has drifted lower over the past week from its early December peak of $140, but today's modest gain suggests the market is stabilizing after absorbing some recent volatility.\n\nThe underlying story is tension in the Middle East: LNG tankers have been attacked in the Strait of Hormuz, the U.S. is blocking Iranian shipments, and peace talks are stalling. This geopolitical risk usually pushes oil prices higher by creating scarcity fears, yet global oil prices remain well below the $100+ levels that often accompany major disruptions. That gap\u2014between real conflict risk and muted price response\u2014may be why energy stocks like ConocoPhillips haven't rallied sharply despite the headlines. Traders appear to be waiting to see whether Hormuz tensions actually choke off supply, or whether diplomatic efforts contain the crisis.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 72,
-    "inputTokens": 62673,
-    "outputTokens": 16009,
-    "estimatedCostUsd": 0.142718,
-    "lastCallHour": "2026-12-08T21"
+    "callsThisMonth": 73,
+    "inputTokens": 63575,
+    "outputTokens": 16249,
+    "estimatedCostUsd": 0.14482,
+    "lastCallHour": "2026-12-08T23"
   }
 }
