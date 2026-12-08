@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-08T15:02:36.082037+00:00",
-  "text": "Marathon Petroleum fell 0.69% today to close at $367.75, extending a sharp three-day decline from $376.21 to current levels. The drop tracks with mounting geopolitical risk in the Strait of Hormuz \u2014 tanker attacks, U.S. blockade actions, and stalled peace talks have created real uncertainty about oil flows through one of the world's most critical chokepoints. While this tension typically supports crude prices, refinery margins depend on the spread between crude input costs and refined product sales; with U.S. oil at $86.72 and global oil at $98.28, the widening gap and operational uncertainty around shipping may be pressuring refiner profitability expectations.\n\nThe broader context is a refining sector caught between conflicting signals. U.S. refineries are running at 97.8% capacity utilization and storage levels remain tight, which normally supports margins \u2014 but escalating Middle East risk creates a disconnect: traders in commodities are pocketing windfall profits from geopolitical premiums, while refiners face input cost volatility and potential supply chain disruption without the same upside benefit.",
+  "fetchedAt": "2026-12-08T16:02:19.145857+00:00",
+  "text": "Marathon Petroleum fell 2.1% today, extending a slide that has wiped out nearly 2% over the past week. The drop coincides with escalating tensions in the Strait of Hormuz\u2014including an LNG tanker attack and the U.S. disabling a vessel attempting to breach Iran's blockade\u2014which typically boosts oil prices due to supply-disruption risk. Yet U.S. crude fell to $86.72 per barrel today while world oil hit $98.28, a widening gap that suggests the market is pricing in an actual disruption to flows rather than just pricing risk. For a U.S. refiner like this one, lower domestic crude prices are a headwind because refining margins depend on the spread between input costs and refined product prices.\n\nRefineries are running at 97.8% capacity with healthy gasoline and diesel inventories (218.8 million and 106.8 million barrels respectively), so the near-crisis conditions overseas aren't yet translating to tight U.S. supply or higher margins at the pump. The company's stock may be selling off on concern that escalating Middle East risk could eventually crimp demand or disrupt the global oil market in ways that hurt refining economics, even if domestic conditions remain favorable today.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 66,
-    "inputTokens": 61406,
-    "outputTokens": 14786,
-    "estimatedCostUsd": 0.135336,
-    "lastCallHour": "2026-12-08T15"
+    "callsThisMonth": 67,
+    "inputTokens": 62367,
+    "outputTokens": 15065,
+    "estimatedCostUsd": 0.137692,
+    "lastCallHour": "2026-12-08T16"
   }
 }
