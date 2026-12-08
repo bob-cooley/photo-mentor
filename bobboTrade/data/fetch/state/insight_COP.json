@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-08T19:01:40.524654+00:00",
-  "text": "ConocoPhillips edged up 0.76% today to $137.04, a modest gain after the stock dropped 3.4% over the prior week. The move appears tied to underlying oil price stability: while U.S. crude held steady around $86.72 per barrel, the global price sits at $98.28\u2014a significant premium\u2014likely reflecting geopolitical risk. Recent attacks on tankers in the Strait of Hormuz and a U.S. blockade of Iranian ports have created shipping disruptions that keep energy prices elevated even as regional tensions haven't fully escalated into major military action.\n\nThe stock's small recovery today comes despite this week's volatility, which was driven by the same Hormuz tensions that created uncertainty about global oil supply. For a major oil producer like ConocoPhillips, the $11-per-barrel gap between U.S. and world prices matters\u2014it signals sustained demand pressure and risk premiums that support crude values, though shipping delays and regional instability also create operational headwinds for the broader industry.",
+  "fetchedAt": "2026-12-08T20:01:44.375823+00:00",
+  "text": "ConocoPhillips gained less than 1% today, recovering modestly from a sharp 3% drop over the past week. The small move up reflects competing pressures: oil prices remain relatively stable (US crude around $86.70 per barrel), but geopolitical tensions in the Strait of Hormuz\u2014where tankers have been attacked and the U.S. has disabled vessels trying to breach an Iranian blockade\u2014create genuine risk to global oil flows. These tensions typically support oil prices, but they haven't translated into a strong rally yet, leaving the stock treading water.\n\nThe broader picture is that energy traders and companies are caught between uncertainty and opportunity. Trafigura's massive $8 billion payout to traders on the back of Iran-related volatility signals that some players are already profiting from the disruption risk, while delays to major LNG projects show real economic damage from Hormuz tensions. For a large producer like ConocoPhillips, that's a mixed signal\u2014potential upside from supply constraints, but also clouds hanging over global energy investment and demand.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 70,
-    "inputTokens": 60869,
-    "outputTokens": 15524,
-    "estimatedCostUsd": 0.138489,
-    "lastCallHour": "2026-12-08T19"
+    "callsThisMonth": 71,
+    "inputTokens": 61771,
+    "outputTokens": 15760,
+    "estimatedCostUsd": 0.140571,
+    "lastCallHour": "2026-12-08T20"
   }
 }

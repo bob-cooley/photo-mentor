@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-08T19:02:10.672802+00:00",
-  "text": "Marathon Petroleum fell 1.8% today after losing about 4.3% over the past week, as geopolitical tensions in the Strait of Hormuz weighed on oil prices and refining economics. U.S. crude dropped to $86.72 per barrel while world crude sits at $98.28\u2014a widening gap that reflects supply disruptions and risk premium from the blockade of Iranian ports and attacks on tankers in the region. For a refiner, this is a mixed signal: tighter global supply can help margins on the crude they process, but the uncertainty and potential for further escalation creates headwinds for forward planning.\n\nThe refinery sector is running at a high utilization rate of 97.8%, leaving little room to ramp up production if margins improve, and inventories of gasoline and diesel remain elevated. Combined with broader market caution around geopolitical risk, this environment makes near-term earnings visibility harder to predict\u2014which typically pressures refiner stocks regardless of current utilization or storage levels.",
+  "fetchedAt": "2026-12-08T20:02:13.548642+00:00",
+  "text": "MPC fell 1.8% today as crude oil prices declined sharply\u2014US oil dropped to $86.72 per barrel from levels around $90+ earlier in the week\u2014while refinery utilization remains near capacity at 97.8%. The selloff accelerated a broader downward move since early December ($379 down to $363), and the drop in crude weighs directly on refiner margins, which depend on the spread between the cost of oil feedstock and the price of finished products like gasoline and diesel.\n\nGeopolitical tensions around the Strait of Hormuz have created conflicting pressures: while military escalation typically supports oil prices through \"risk premium,\" recent signals from U.S. officials that major combat operations are not planned have apparently eased some of that premium. Meanwhile, storage levels remain well-stocked (gasoline at 218.8 million barrels, diesel at 106.8 million), suggesting ample supply in the domestic market and limited pricing power for refined products.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 70,
-    "inputTokens": 65250,
-    "outputTokens": 15753,
-    "estimatedCostUsd": 0.144015,
-    "lastCallHour": "2026-12-08T19"
+    "callsThisMonth": 71,
+    "inputTokens": 66211,
+    "outputTokens": 15972,
+    "estimatedCostUsd": 0.146071,
+    "lastCallHour": "2026-12-08T20"
   }
 }
