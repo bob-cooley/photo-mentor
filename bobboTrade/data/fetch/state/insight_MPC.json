@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-08T20:02:13.548642+00:00",
-  "text": "MPC fell 1.8% today as crude oil prices declined sharply\u2014US oil dropped to $86.72 per barrel from levels around $90+ earlier in the week\u2014while refinery utilization remains near capacity at 97.8%. The selloff accelerated a broader downward move since early December ($379 down to $363), and the drop in crude weighs directly on refiner margins, which depend on the spread between the cost of oil feedstock and the price of finished products like gasoline and diesel.\n\nGeopolitical tensions around the Strait of Hormuz have created conflicting pressures: while military escalation typically supports oil prices through \"risk premium,\" recent signals from U.S. officials that major combat operations are not planned have apparently eased some of that premium. Meanwhile, storage levels remain well-stocked (gasoline at 218.8 million barrels, diesel at 106.8 million), suggesting ample supply in the domestic market and limited pricing power for refined products.",
+  "fetchedAt": "2026-12-08T21:02:10.437336+00:00",
+  "text": "Marathon Petroleum fell 2.2% today after losing nearly $18 per share over the past week, despite oil prices remaining solid at $86.72 per barrel domestically. The stock's sharp decline appears tied to escalating geopolitical risk in the Strait of Hormuz \u2014 a critical chokepoint for global oil shipments \u2014 where U.S. military actions against Iranian blockade runners and an LNG tanker attack have rattled energy markets. These tensions typically spike oil prices and boost refiner margins, yet the stock is falling, suggesting investors are pricing in potential supply disruptions and broader uncertainty that outweighs near-term refining benefits.\n\nThe decline also reflects a wider shift in market sentiment around refining: while refineries are running at a high 97.8% capacity and U.S. storage levels remain stable, the geopolitical premium baked into oil prices may be unsustainable if tensions ease or if the blockade threat prompts alternative shipping routes that bypass the Strait entirely. That uncertainty, combined with China's accelerating pivot toward green energy exports, appears to be weighing on refiner valuations more than current strong operating conditions support.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 71,
-    "inputTokens": 66211,
-    "outputTokens": 15972,
-    "estimatedCostUsd": 0.146071,
-    "lastCallHour": "2026-12-08T20"
+    "callsThisMonth": 72,
+    "inputTokens": 67172,
+    "outputTokens": 16224,
+    "estimatedCostUsd": 0.148292,
+    "lastCallHour": "2026-12-08T21"
   }
 }
