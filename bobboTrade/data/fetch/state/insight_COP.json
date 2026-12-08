@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-08T14:01:40.424132+00:00",
-  "text": "ConocoPhillips fell 0.96% today as oil prices weakened amid mixed signals about Middle East tensions and global supply. While the Strait of Hormuz disruptions have created headline risk, the more pressing concern for energy stocks is the broader outlook: analysts and industry observers are pointing to a potential glut of oil next year, with U.S. production hitting records, OPEC members raising volumes, and new supply coming from South America and the UAE. That forward-looking pressure on prices\u2014potentially toward $60 a barrel according to some forecasts\u2014weighs on the entire sector today.\n\nThe stock has fallen about $4.50 from its peak four days ago, tracking the decline from $140.68 to $136.01. The two-week move is flat, suggesting this pullback is a recent shift rather than a sustained trend, but the near-term risk appears tilted toward oversupply rather than the geopolitical supply cuts that might otherwise benefit an oil major.",
+  "fetchedAt": "2026-12-08T15:02:00.511120+00:00",
+  "text": "ConocoPhillips drifted nearly flat today, holding around $136, as the stock has fallen 3% over the past two weeks despite a widening gap between U.S. and world oil prices. The disconnect between cheaper U.S. oil ($86.72/barrel) and global crude ($98.28/barrel) typically benefits refiners more than pure oil producers, and that gap hasn't translated into gains for the company\u2014suggesting investors are pricing in headwinds that outweigh the crude fundamentals. The sharp drop from $140 just last week points to a shift in sentiment rather than today's move specifically.\n\nEscalating tensions around the Strait of Hormuz appear to be weighing on the stock despite the geopolitical risk premium in global oil prices. While military action or tanker attacks would normally boost crude prices and benefit oil companies, the reports of blockades, disabled tankers, and stalled peace talks are creating uncertainty about how long this friction will persist\u2014and whether the risk premium is sustainable. For a major producer like ConocoPhillips, prolonged disruption to shipping and regional instability can muddy the investment thesis even if spot prices stay elevated.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 65,
-    "inputTokens": 56358,
-    "outputTokens": 14333,
-    "estimatedCostUsd": 0.128023,
-    "lastCallHour": "2026-12-08T14"
+    "callsThisMonth": 66,
+    "inputTokens": 57261,
+    "outputTokens": 14589,
+    "estimatedCostUsd": 0.130206,
+    "lastCallHour": "2026-12-08T15"
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-08T14:02:09.892366+00:00",
-  "text": "Marathon Petroleum fell 1.6% today as tensions in the Strait of Hormuz escalated\u2014an LNG tanker was attacked and the U.S. disabled a commercial vessel trying to breach its Iranian blockade. While these incidents briefly boost oil prices by creating supply risk, refiners like Marathon actually benefit more from stable or lower crude costs, since they buy oil and sell refined products. The stock has already pulled back roughly $6 over the past week despite oil holding near $87/barrel, suggesting investors are pricing in longer-term concern about supply disruptions outweighing near-term refining margins.\n\nThe broader headwind is structural: analysts are pointing to a potential oil glut in 2027 from record U.S. production, OPEC ramping output, and non-OPEC producers adding volume. A flooded market would compress refining margins (the difference between what refiners buy crude for and sell fuel for), which is a core driver of Marathon's earnings. With refineries already running at 97.8% capacity, there's little room to increase volumes to offset thinner profits.",
+  "fetchedAt": "2026-12-08T15:02:36.082037+00:00",
+  "text": "Marathon Petroleum fell 0.69% today to close at $367.75, extending a sharp three-day decline from $376.21 to current levels. The drop tracks with mounting geopolitical risk in the Strait of Hormuz \u2014 tanker attacks, U.S. blockade actions, and stalled peace talks have created real uncertainty about oil flows through one of the world's most critical chokepoints. While this tension typically supports crude prices, refinery margins depend on the spread between crude input costs and refined product sales; with U.S. oil at $86.72 and global oil at $98.28, the widening gap and operational uncertainty around shipping may be pressuring refiner profitability expectations.\n\nThe broader context is a refining sector caught between conflicting signals. U.S. refineries are running at 97.8% capacity utilization and storage levels remain tight, which normally supports margins \u2014 but escalating Middle East risk creates a disconnect: traders in commodities are pocketing windfall profits from geopolitical premiums, while refiners face input cost volatility and potential supply chain disruption without the same upside benefit.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 65,
-    "inputTokens": 60443,
-    "outputTokens": 14537,
-    "estimatedCostUsd": 0.133128,
-    "lastCallHour": "2026-12-08T14"
+    "callsThisMonth": 66,
+    "inputTokens": 61406,
+    "outputTokens": 14786,
+    "estimatedCostUsd": 0.135336,
+    "lastCallHour": "2026-12-08T15"
   }
 }
