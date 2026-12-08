@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-08T11:38:10.111218+00:00",
-  "text": "Marathon Petroleum fell 1.6% today as tensions in the Strait of Hormuz escalated following an LNG tanker attack and U.S. military actions against Iranian shipping. While crude oil prices remain elevated around $87\u2013$98 per barrel and U.S. refineries are running at 97.8% capacity\u2014normally supportive for a refiner like MPC\u2014the mounting geopolitical risk in a critical shipping chokepoint has weighed on energy stocks broadly and offset those operational tailwinds.\n\nThe decline also sits within a broader unease about oil oversupply ahead. Analyst commentary warns that 2027 could see a glut from record U.S. production, OPEC output increases, and rising volumes from the UAE, which could pressure crude prices downward and compress refining margins\u2014the profit spread between crude costs and refined product sales.",
+  "fetchedAt": "2026-12-08T13:02:16.919334+00:00",
+  "text": "MPC fell 1.57% today, closing a week of volatility that saw the stock drop sharply after hitting $379.86 on December 1st. The decline follows escalating tensions in the Strait of Hormuz\u2014a tanker was attacked and the U.S. disabled another attempting to breach its blockade of Iranian ports\u2014which typically would support oil prices and refiner margins. However, the market may be weighing this near-term geopolitical risk premium against the broader headwind: analyst commentary this week suggested oil could fall to $60 a barrel in 2027 as global supply surges from U.S. production, OPEC increases, and non-OPEC producers like the UAE raise output.\n\nRefineries are running at 97.8% capacity with healthy product inventories, so near-term operational conditions remain solid for the company. The tension between immediate geopolitical upside (Hormuz disruptions tightening supply) and next year's supply-glut outlook appears to be pulling the stock in both directions, with today's decline suggesting investors are increasingly pricing in the longer-term oversupply scenario.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 63,
-    "inputTokens": 58501,
-    "outputTokens": 14048,
-    "estimatedCostUsd": 0.128741,
-    "lastCallHour": "2026-12-08T11"
+    "callsThisMonth": 64,
+    "inputTokens": 59472,
+    "outputTokens": 14297,
+    "estimatedCostUsd": 0.130957,
+    "lastCallHour": "2026-12-08T13"
   }
 }

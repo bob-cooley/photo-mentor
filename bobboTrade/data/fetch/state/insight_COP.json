@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-08T11:37:43.873412+00:00",
-  "text": "ConocoPhillips fell 0.96% today, closing at $136.01, as crude oil prices declined amid mixed signals on global supply. U.S. oil dropped to $86.72 per barrel while world oil sits at $98.28\u2014a widening gap that reflects the tension between rising U.S. production and geopolitical risks. While tensions in the Strait of Hormuz have spiked (including an LNG tanker attack and stalled blockade negotiations), these haven't yet overwhelmed concerns about oversupply heading into 2027, when analysts expect record production from the U.S., OPEC, and non-OPEC producers like the UAE could push prices significantly lower.\n\nThe stock has drifted down 1.4% over the past week despite the Hormuz disruption headlines, suggesting that market participants are pricing in the longer-term supply glut rather than betting on sustained geopolitical risk premiums.",
+  "fetchedAt": "2026-12-08T13:01:43.085910+00:00",
+  "text": "ConocoPhillips fell 0.96% today, continuing a downward trend that has seen the stock lose nearly $4.50 since late November. The slide appears driven by growing concerns about oversupply next year \u2014 analysts are pointing to record U.S. oil production, OPEC and non-OPEC members all raising output, and South America coming online with new energy capacity, all of which could push crude prices significantly lower. With crude currently trading at $86.72 domestically, the prospect of a glut pushing prices toward $60 per barrel would directly hurt the earnings of an oil company like this one.\n\nThat said, tensions around the Strait of Hormuz are creating cross-currents \u2014 tanker attacks and a U.S. blockade of Iranian ports have already disrupted shipping and cost regional energy producers billions in delayed projects. If that escalates into actual military action, it could disrupt global oil flows and prop up prices. For now, the longer-term supply picture seems to be weighing more heavily on investors' minds than the near-term geopolitical premium.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 63,
-    "inputTokens": 54534,
-    "outputTokens": 13880,
-    "estimatedCostUsd": 0.123934,
-    "lastCallHour": "2026-12-08T11"
+    "callsThisMonth": 64,
+    "inputTokens": 55446,
+    "outputTokens": 14118,
+    "estimatedCostUsd": 0.126036,
+    "lastCallHour": "2026-12-08T13"
   }
 }
