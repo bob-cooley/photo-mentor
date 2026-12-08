@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-08T16:02:19.145857+00:00",
-  "text": "Marathon Petroleum fell 2.1% today, extending a slide that has wiped out nearly 2% over the past week. The drop coincides with escalating tensions in the Strait of Hormuz\u2014including an LNG tanker attack and the U.S. disabling a vessel attempting to breach Iran's blockade\u2014which typically boosts oil prices due to supply-disruption risk. Yet U.S. crude fell to $86.72 per barrel today while world oil hit $98.28, a widening gap that suggests the market is pricing in an actual disruption to flows rather than just pricing risk. For a U.S. refiner like this one, lower domestic crude prices are a headwind because refining margins depend on the spread between input costs and refined product prices.\n\nRefineries are running at 97.8% capacity with healthy gasoline and diesel inventories (218.8 million and 106.8 million barrels respectively), so the near-crisis conditions overseas aren't yet translating to tight U.S. supply or higher margins at the pump. The company's stock may be selling off on concern that escalating Middle East risk could eventually crimp demand or disrupt the global oil market in ways that hurt refining economics, even if domestic conditions remain favorable today.",
+  "fetchedAt": "2026-12-08T17:02:03.606865+00:00",
+  "text": "Marathon Petroleum fell 1.7% today, extending a sharp decline over the past week (down 4.2% since December 1st) as geopolitical tensions in the Strait of Hormuz have escalated without triggering the oil price spike that would normally benefit refiners. The U.S. blockade of Iranian ports, attacks on LNG tankers, and stalled peace talks have created regional instability, yet U.S. crude remains relatively modest at $86.72 per barrel while world oil sits at $98.28\u2014a wide gap that suggests markets aren't pricing in major supply disruptions yet. With refineries running at 97.8% capacity, the company is already operating near maximum throughput, limiting upside from any further supply tightening.\n\nThe muted market reaction to Hormuz risk may reflect uncertainty about how much actual oil flow disruption will occur. Traders and energy firms like Trafigura are capturing windfall profits from regional volatility, but a refiner like Marathon benefits primarily when crude becomes scarce and expensive\u2014a scenario that hasn't fully materialized even as tensions mount.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 67,
-    "inputTokens": 62367,
-    "outputTokens": 15065,
-    "estimatedCostUsd": 0.137692,
-    "lastCallHour": "2026-12-08T16"
+    "callsThisMonth": 68,
+    "inputTokens": 63328,
+    "outputTokens": 15310,
+    "estimatedCostUsd": 0.139878,
+    "lastCallHour": "2026-12-08T17"
   }
 }

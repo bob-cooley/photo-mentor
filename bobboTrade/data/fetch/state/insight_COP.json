@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-08T16:01:46.718823+00:00",
-  "text": "ConocoPhillips fell just barely today, continuing a sharp three-day slide that has erased most of a strong two-week rally. The decline reflects broad pressure on oil majors despite geopolitical tensions that might otherwise support prices: US crude is trading at $86.72 per barrel, down significantly from earlier highs, while the Strait of Hormuz remains under military strain with LNG tanker attacks and a US blockade of Iranian ports. These supply-side risks haven't been enough to offset weakness in the broader energy sector.\n\nThe gulf between US and global oil prices\u2014with global crude at $98.28 versus US at $86.72\u2014underscores how regional disruptions are affecting specific traders and shippers more than the overall market. While Qatar's energy minister is warning that Hormuz congestion is costing the region billions, and Trafigura is harvesting windfall profits from war-related volatility, the stock's pullback suggests investors are pricing in a slowdown in demand or relief from immediate escalation fears rather than betting on sustained supply constraints.",
+  "fetchedAt": "2026-12-08T17:01:30.918673+00:00",
+  "text": "ConocoPhillips ticked up 0.22% today and is up 3.1% over the past two weeks, riding a backdrop of geopolitical tension around the Strait of Hormuz that keeps oil prices elevated. The global oil benchmark (Brent) is at $98.28 per barrel while U.S. crude sits at $86.72\u2014that spread reflects a risk premium baked in by ongoing attacks on tankers and U.S. efforts to block Iranian shipping through one of the world's most critical chokepoints. As a major oil producer, ConocoPhillips benefits when oil prices stay high and volatile; the company's upstream business generates more revenue per barrel produced in this environment.\n\nThe broader trend here is that supply disruptions and geopolitical friction are supporting oil prices rather than any specific company news. Shipping delays through the Gulf\u2014which are now costing Qatar billions and constraining energy projects region-wide\u2014underscore how fragile this part of the global oil system is, and that fragility tends to keep premiums in place as long as the tension persists.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 67,
-    "inputTokens": 58163,
-    "outputTokens": 14824,
-    "estimatedCostUsd": 0.132283,
-    "lastCallHour": "2026-12-08T16"
+    "callsThisMonth": 68,
+    "inputTokens": 59065,
+    "outputTokens": 15064,
+    "estimatedCostUsd": 0.134385,
+    "lastCallHour": "2026-12-08T17"
   }
 }
