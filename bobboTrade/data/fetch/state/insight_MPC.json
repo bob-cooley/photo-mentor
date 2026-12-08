@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-08T13:02:16.919334+00:00",
-  "text": "MPC fell 1.57% today, closing a week of volatility that saw the stock drop sharply after hitting $379.86 on December 1st. The decline follows escalating tensions in the Strait of Hormuz\u2014a tanker was attacked and the U.S. disabled another attempting to breach its blockade of Iranian ports\u2014which typically would support oil prices and refiner margins. However, the market may be weighing this near-term geopolitical risk premium against the broader headwind: analyst commentary this week suggested oil could fall to $60 a barrel in 2027 as global supply surges from U.S. production, OPEC increases, and non-OPEC producers like the UAE raise output.\n\nRefineries are running at 97.8% capacity with healthy product inventories, so near-term operational conditions remain solid for the company. The tension between immediate geopolitical upside (Hormuz disruptions tightening supply) and next year's supply-glut outlook appears to be pulling the stock in both directions, with today's decline suggesting investors are increasingly pricing in the longer-term oversupply scenario.",
+  "fetchedAt": "2026-12-08T14:02:09.892366+00:00",
+  "text": "Marathon Petroleum fell 1.6% today as tensions in the Strait of Hormuz escalated\u2014an LNG tanker was attacked and the U.S. disabled a commercial vessel trying to breach its Iranian blockade. While these incidents briefly boost oil prices by creating supply risk, refiners like Marathon actually benefit more from stable or lower crude costs, since they buy oil and sell refined products. The stock has already pulled back roughly $6 over the past week despite oil holding near $87/barrel, suggesting investors are pricing in longer-term concern about supply disruptions outweighing near-term refining margins.\n\nThe broader headwind is structural: analysts are pointing to a potential oil glut in 2027 from record U.S. production, OPEC ramping output, and non-OPEC producers adding volume. A flooded market would compress refining margins (the difference between what refiners buy crude for and sell fuel for), which is a core driver of Marathon's earnings. With refineries already running at 97.8% capacity, there's little room to increase volumes to offset thinner profits.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 64,
-    "inputTokens": 59472,
-    "outputTokens": 14297,
-    "estimatedCostUsd": 0.130957,
-    "lastCallHour": "2026-12-08T13"
+    "callsThisMonth": 65,
+    "inputTokens": 60443,
+    "outputTokens": 14537,
+    "estimatedCostUsd": 0.133128,
+    "lastCallHour": "2026-12-08T14"
   }
 }
