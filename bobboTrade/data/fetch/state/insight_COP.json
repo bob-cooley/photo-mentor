@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-08T17:01:30.918673+00:00",
-  "text": "ConocoPhillips ticked up 0.22% today and is up 3.1% over the past two weeks, riding a backdrop of geopolitical tension around the Strait of Hormuz that keeps oil prices elevated. The global oil benchmark (Brent) is at $98.28 per barrel while U.S. crude sits at $86.72\u2014that spread reflects a risk premium baked in by ongoing attacks on tankers and U.S. efforts to block Iranian shipping through one of the world's most critical chokepoints. As a major oil producer, ConocoPhillips benefits when oil prices stay high and volatile; the company's upstream business generates more revenue per barrel produced in this environment.\n\nThe broader trend here is that supply disruptions and geopolitical friction are supporting oil prices rather than any specific company news. Shipping delays through the Gulf\u2014which are now costing Qatar billions and constraining energy projects region-wide\u2014underscore how fragile this part of the global oil system is, and that fragility tends to keep premiums in place as long as the tension persists.",
+  "fetchedAt": "2026-12-08T18:02:14.025441+00:00",
+  "text": "ConocoPhillips gained 0.66% today as oil prices remained relatively stable, with U.S. crude holding at $86.72 per barrel. The stock's modest move largely reflects sideways trading, though the broader 3.57% gain over two weeks correlates with geopolitical tensions around the Strait of Hormuz\u2014shipping disruptions and military posturing there have kept a risk premium baked into oil prices and supported energy sector valuations.\n\nTensions over the Hormuz Strait have tightened the global oil supply picture: a blockade is preventing Iranian oil from flowing freely, Qatar's energy projects are facing delays, and LNG tankers are being attacked. These disruptions support crude prices at elevated levels, which benefits oil majors like ConocoPhillips even as today's move was incremental. The divergence between U.S. oil ($86.72) and world oil ($98.28) suggests that geopolitical risk is priced most heavily into overseas barrels, where supply concerns loom largest.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 68,
-    "inputTokens": 59065,
-    "outputTokens": 15064,
-    "estimatedCostUsd": 0.134385,
-    "lastCallHour": "2026-12-08T17"
+    "callsThisMonth": 69,
+    "inputTokens": 59967,
+    "outputTokens": 15291,
+    "estimatedCostUsd": 0.136422,
+    "lastCallHour": "2026-12-08T18"
   }
 }
