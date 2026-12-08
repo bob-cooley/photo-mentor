@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-08T00:21:01.512466+00:00",
-  "text": "Marathon Petroleum dropped 1.6% today to $370.30, pulling back after a sharp three-day rally that peaked at $379.86 on December 1st. The decline coincides with renewed geopolitical tension in the Strait of Hormuz\u2014the U.S. disabled a tanker attempting to breach its Iranian blockade, and talks to ease the disruption have stalled. While this might sound bullish for oil refiners (tighter supply usually helps), the market appears focused on a competing narrative: analysts are warning that 2027 could see a glut of crude oil, with record U.S. production, OPEC boosting output, and the UAE raising volumes, potentially pushing prices down to $60 a barrel.\n\nRefinery utilization is running at a healthy 97.8%, but that matters less if crude prices are expected to fall. The gap between U.S. oil ($86.72) and world oil ($98.28) suggests some localized supply tightness, yet the broader trend favoring oversupply in 2027 may be weighing on the stock's near-term outlook.",
+  "fetchedAt": "2026-12-08T11:38:10.111218+00:00",
+  "text": "Marathon Petroleum fell 1.6% today as tensions in the Strait of Hormuz escalated following an LNG tanker attack and U.S. military actions against Iranian shipping. While crude oil prices remain elevated around $87\u2013$98 per barrel and U.S. refineries are running at 97.8% capacity\u2014normally supportive for a refiner like MPC\u2014the mounting geopolitical risk in a critical shipping chokepoint has weighed on energy stocks broadly and offset those operational tailwinds.\n\nThe decline also sits within a broader unease about oil oversupply ahead. Analyst commentary warns that 2027 could see a glut from record U.S. production, OPEC output increases, and rising volumes from the UAE, which could pressure crude prices downward and compress refining margins\u2014the profit spread between crude costs and refined product sales.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 62,
-    "inputTokens": 57530,
-    "outputTokens": 13858,
-    "estimatedCostUsd": 0.12682,
-    "lastCallHour": "2026-12-08T00"
+    "callsThisMonth": 63,
+    "inputTokens": 58501,
+    "outputTokens": 14048,
+    "estimatedCostUsd": 0.128741,
+    "lastCallHour": "2026-12-08T11"
   }
 }
