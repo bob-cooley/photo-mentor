@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-08T23:02:59.994363+00:00",
-  "text": "Marathon Petroleum fell 2.2% today, closing a sharp four-day slide that has taken the stock down nearly $18 from early December. The drop follows escalating tensions around the Strait of Hormuz, where the U.S. has been blocking Iranian tankers and an LNG vessel was attacked \u2014 events that typically spike oil prices and refining margins, yet crude remains relatively soft at $86.72 per barrel domestically. Despite refineries running at a robust 97.8% capacity utilization, the market appears to be pricing in concern that actual geopolitical disruption to global oil flows could crimp demand or create logistical headwinds that refiners can't easily monetize.\n\nThe timing suggests investors may be rotating away from refiner stocks despite near-peak operating rates, possibly because tensions in the Hormuz region threaten to disrupt the smooth flow of crude that underpins strong refinery economics \u2014 or simply because commodity traders and investors with direct exposure to energy volatility are capturing the upside instead, as evidenced by the $8 billion windfall Trafigura announced to its traders today.",
+  "fetchedAt": "2026-12-09T09:25:57.572218+00:00",
+  "text": "Marathon Petroleum fell 2.2% today after losing nearly $18 per share over the past week, as geopolitical tensions in the Middle East escalated without translating into higher oil prices for refiners. Despite Houthi attacks on Saudi Arabia, U.S. blockades of Iranian tankers, and threats to shipping through the Strait of Hormuz, U.S. crude oil prices fell to $86.72 per barrel while global prices held at $98.28\u2014a widening spread that squeezes refining margins. With U.S. refineries already running at 97.8% capacity and gasoline inventories elevated at 218.8 million barrels, there's limited upside for a refiner even if geopolitical risk premiums spike elsewhere.\n\nThe disconnect matters: while energy traders and shipping companies are capturing windfall profits from the Iran tensions (as Trafigura's $8 billion dividend payout showed), refiners like Marathon gain little from supply disruptions that keep global oil high but fail to push domestic crude prices higher\u2014the opposite of what would boost their profits.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 73,
-    "inputTokens": 68133,
-    "outputTokens": 16468,
-    "estimatedCostUsd": 0.150473,
-    "lastCallHour": "2026-12-08T23"
+    "callsThisMonth": 74,
+    "inputTokens": 69111,
+    "outputTokens": 16710,
+    "estimatedCostUsd": 0.152661,
+    "lastCallHour": "2026-12-09T09"
   }
 }

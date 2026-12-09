@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-08T23:02:29.415374+00:00",
-  "text": "ConocoPhillips rose slightly today as oil prices held steady, with U.S. crude near $86.70 and global crude at $98.28\u2014both levels that keep the company's production and refining operations in reasonable working territory. The stock has drifted lower over the past week from its early December peak of $140, but today's modest gain suggests the market is stabilizing after absorbing some recent volatility.\n\nThe underlying story is tension in the Middle East: LNG tankers have been attacked in the Strait of Hormuz, the U.S. is blocking Iranian shipments, and peace talks are stalling. This geopolitical risk usually pushes oil prices higher by creating scarcity fears, yet global oil prices remain well below the $100+ levels that often accompany major disruptions. That gap\u2014between real conflict risk and muted price response\u2014may be why energy stocks like ConocoPhillips haven't rallied sharply despite the headlines. Traders appear to be waiting to see whether Hormuz tensions actually choke off supply, or whether diplomatic efforts contain the crisis.",
+  "fetchedAt": "2026-12-09T09:25:26.459307+00:00",
+  "text": "ConocoPhillips rose slightly today as global oil prices remained elevated amid escalating tensions in the Middle East, particularly around the Strait of Hormuz. A Houthi strike on Riyadh and ongoing U.S. actions against Iran's oil shipments have kept geopolitical risk premiums in crude markets \u2014 world oil is trading at $98.28 per barrel, well above the U.S. domestic price of $86.72, reflecting concerns about potential supply disruptions through one of the world's most critical shipping chokepoints.\n\nThe stock's modest gain today comes after a sharper dip on the past few trading days, suggesting some stabilization as markets digest the ongoing tensions. The wide gap between global and U.S. oil prices indicates that international markets are pricing in real risk to Middle Eastern production and transit, which typically benefits large integrated oil producers like ConocoPhillips that have both exploration and refining operations exposed to these price moves.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 73,
-    "inputTokens": 63575,
-    "outputTokens": 16249,
-    "estimatedCostUsd": 0.14482,
-    "lastCallHour": "2026-12-08T23"
+    "callsThisMonth": 74,
+    "inputTokens": 64492,
+    "outputTokens": 16458,
+    "estimatedCostUsd": 0.146782,
+    "lastCallHour": "2026-12-09T09"
   }
 }
