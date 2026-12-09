@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-09T09:25:26.459307+00:00",
-  "text": "ConocoPhillips rose slightly today as global oil prices remained elevated amid escalating tensions in the Middle East, particularly around the Strait of Hormuz. A Houthi strike on Riyadh and ongoing U.S. actions against Iran's oil shipments have kept geopolitical risk premiums in crude markets \u2014 world oil is trading at $98.28 per barrel, well above the U.S. domestic price of $86.72, reflecting concerns about potential supply disruptions through one of the world's most critical shipping chokepoints.\n\nThe stock's modest gain today comes after a sharper dip on the past few trading days, suggesting some stabilization as markets digest the ongoing tensions. The wide gap between global and U.S. oil prices indicates that international markets are pricing in real risk to Middle Eastern production and transit, which typically benefits large integrated oil producers like ConocoPhillips that have both exploration and refining operations exposed to these price moves.",
+  "fetchedAt": "2026-12-09T13:02:24.817397+00:00",
+  "text": "ConocoPhillips ticked up slightly today, gaining 0.54%, but the stock is essentially flat over the past week despite significant geopolitical risk building in the Middle East. The Houthi attack on Riyadh and ongoing tensions around the Strait of Hormuz\u2014including attacks on LNG tankers and U.S. efforts to block Iranian oil\u2014are classic supply-shock scenarios that typically lift oil prices. Yet U.S. crude is trading at $86.72 per barrel, well below the $98.28 Brent price, suggesting the market is pricing in limited near-term disruption to American oil flows even if regional tensions stay high.\n\nThe 3.45% gain over two weeks, combined with today's modest move, reflects a tug-of-war: geopolitical premiums are supporting oil prices in headline terms, but the actual price action has been directionless since early December. Traders appear to be waiting for concrete evidence of whether these Hormuz disruptions will actually crimp the global supply that feeds refiner margins and explorer volumes\u2014so far, the premium priced into Brent over WTI suggests caution rather than conviction that this escalation will severely constrain flows.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 74,
-    "inputTokens": 64492,
-    "outputTokens": 16458,
-    "estimatedCostUsd": 0.146782,
-    "lastCallHour": "2026-12-09T09"
+    "callsThisMonth": 75,
+    "inputTokens": 65409,
+    "outputTokens": 16726,
+    "estimatedCostUsd": 0.149039,
+    "lastCallHour": "2026-12-09T13"
   }
 }

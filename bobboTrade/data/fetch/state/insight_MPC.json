@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-09T09:25:57.572218+00:00",
-  "text": "Marathon Petroleum fell 2.2% today after losing nearly $18 per share over the past week, as geopolitical tensions in the Middle East escalated without translating into higher oil prices for refiners. Despite Houthi attacks on Saudi Arabia, U.S. blockades of Iranian tankers, and threats to shipping through the Strait of Hormuz, U.S. crude oil prices fell to $86.72 per barrel while global prices held at $98.28\u2014a widening spread that squeezes refining margins. With U.S. refineries already running at 97.8% capacity and gasoline inventories elevated at 218.8 million barrels, there's limited upside for a refiner even if geopolitical risk premiums spike elsewhere.\n\nThe disconnect matters: while energy traders and shipping companies are capturing windfall profits from the Iran tensions (as Trafigura's $8 billion dividend payout showed), refiners like Marathon gain little from supply disruptions that keep global oil high but fail to push domestic crude prices higher\u2014the opposite of what would boost their profits.",
+  "fetchedAt": "2026-12-09T13:03:37.774141+00:00",
+  "text": "Marathon Petroleum fell 2.2% today, extending a sharp decline from last week that has wiped out most of its two-week gains. The drop comes as U.S. oil prices fell to $86.72 per barrel while geopolitical tensions in the Middle East\u2014Houthi strikes on Saudi infrastructure, U.S. blockades of Iranian tankers, and attacks on shipping in the Strait of Hormuz\u2014have so far failed to disrupt actual oil flows enough to push prices higher. With U.S. refineries running at 97.8% capacity and oil storage holding steady at nearly 693 million barrels, there's limited tightness in the market that would support refiner margins or stock prices.\n\nThe muted price response to serious Middle East escalation suggests markets are pricing in a prolonged standoff rather than a sudden supply shock. If tensions persist without triggering actual disruptions to oil transit through the Strait of Hormuz, refiners like Marathon face an extended period of modest margins and ample supply\u2014a headwind for the stock even as geopolitical risk remains on the table.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 74,
-    "inputTokens": 69111,
-    "outputTokens": 16710,
-    "estimatedCostUsd": 0.152661,
-    "lastCallHour": "2026-12-09T09"
+    "callsThisMonth": 75,
+    "inputTokens": 70089,
+    "outputTokens": 16953,
+    "estimatedCostUsd": 0.154854,
+    "lastCallHour": "2026-12-09T13"
   }
 }
