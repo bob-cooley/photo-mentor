@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-09T18:02:03.974543+00:00",
-  "text": "Marathon Petroleum stock fell 0.22% today to $361.30, continuing a sharp decline from last week's $378.74 high\u2014a drop of roughly 4.6% in just one week. The decline accelerates despite tight refining conditions (97.8% capacity utilization), suggesting investor concern about near-term demand or margins rather than supply tightness. The trigger appears to be escalating geopolitical risk in the Middle East: Houthi strikes on Saudi Arabia, attacks on tankers in the Strait of Hormuz, and U.S. military posturing around Iran all create uncertainty about oil flows and regional stability, yet U.S. crude remains relatively modest at $86.72 per barrel while global crude sits at $98.28\u2014a wide spread that hints at concern the U.S. may face supply pressures if Persian Gulf routes tighten further.\n\nRefiners like Marathon have been benefiting from the gap between profitable crude processing, but that gap depends on smooth global oil movement. When shipping routes face attacks or blockades\u2014as the news shows is happening now\u2014the costs and risks of moving oil spike, which can compress refining margins even if crude prices don't move much. The stock's one-week tumble suggests the market is pricing in that this geopolitical friction may persist long enough to matter to Q4 earnings.",
+  "fetchedAt": "2026-12-09T19:02:16.353608+00:00",
+  "text": "The stock fell slightly today, extending a sharp decline over the past week. The slide comes as geopolitical tensions in the Middle East\u2014Houthi strikes on Saudi Arabia, U.S. blockades of Iranian tankers, and attacks on shipping in the Strait of Hormuz\u2014have created uncertainty about oil supply and shipping costs. Paradoxically, while crude oil prices remain elevated (U.S. oil at $84/barrel, world at $101), these geopolitical risks are creating volatility that may be weighing on refiner stocks even as refinery utilization stays very high at 97.7%.\n\nThe mismatch between strong refinery operations and stock weakness suggests investors are concerned about margins and future demand rather than current refining conditions. With oil storage at comfortable levels and all product tanks well-stocked, the market appears to be pricing in either a slowdown in fuel demand ahead or worry that escalating Middle East tensions could disrupt operations\u2014even though U.S. refiners benefit from higher prices when supplies tighten elsewhere.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 80,
-    "inputTokens": 74975,
-    "outputTokens": 18295,
-    "estimatedCostUsd": 0.16645,
-    "lastCallHour": "2026-12-09T18"
+    "callsThisMonth": 81,
+    "inputTokens": 75952,
+    "outputTokens": 18521,
+    "estimatedCostUsd": 0.168557,
+    "lastCallHour": "2026-12-09T19"
   }
 }

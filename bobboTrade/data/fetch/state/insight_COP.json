@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-09T18:01:35.185366+00:00",
-  "text": "ConocoPhillips fell slightly today as oil prices weakened despite geopolitical tensions in the Middle East. US crude dropped to $86.72 per barrel, and the stock has been sliding since early December when it peaked near $141. Even though Houthi attacks on Saudi infrastructure and US military actions in the Strait of Hormuz are creating real supply-chain disruptions\u2014including an LNG tanker attack and blockades of Iranian ports\u2014these risks haven't translated into the sustained oil price rally that would normally lift an oil major's stock.\n\nThe disconnect points to a broader market dynamic at play: while energy traders and specialized commodities firms like Trafigura are pocketing windfall profits from geopolitical premiums, oil producers themselves face a more complicated picture. The gap between US oil ($86.72) and global benchmarks ($98.28) suggests markets are pricing in enough disruption risk to keep prices elevated in some regions, but not enough to drive broad strength in equities tied to crude production.",
+  "fetchedAt": "2026-12-09T19:01:42.159777+00:00",
+  "text": "ConocoPhillips fell slightly today as crude oil prices softened despite ongoing geopolitical tensions in the Middle East. US oil dropped to $84.21 per barrel, down from recent highs, while the spread between global and US prices widened significantly (world oil at $101.36)\u2014this gap typically reflects supply concerns and regional disruption premiums. The company has drifted lower over the past week even as headlines about Houthi strikes on Saudi Arabia, US sanctions on Iran, and tanker attacks in the Strait of Hormuz have mounted, suggesting that immediate oil price weakness is outweighing the risk premium from regional conflict.\n\nThe divergence between US and world oil prices hints at the underlying dynamic: Middle East turmoil is real and ongoing, but it hasn't yet translated into sustained crude strength at the pump, likely because global supply concerns remain balanced against demand softness elsewhere. For an oil producer like ConocoPhillips, realized prices matter more than headline risk\u2014until Middle East disruptions actually choke off supply flows in a material way, the market is treating geopolitical noise as priced-in rather than a fresh catalyst.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 80,
-    "inputTokens": 69994,
-    "outputTokens": 17895,
-    "estimatedCostUsd": 0.159469,
-    "lastCallHour": "2026-12-09T18"
+    "callsThisMonth": 81,
+    "inputTokens": 70911,
+    "outputTokens": 18146,
+    "estimatedCostUsd": 0.161641,
+    "lastCallHour": "2026-12-09T19"
   }
 }
