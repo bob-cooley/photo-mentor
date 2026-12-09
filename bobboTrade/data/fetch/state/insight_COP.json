@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-09T20:01:09.380271+00:00",
-  "text": "ConocoPhillips fell 0.78% today as oil prices weakened despite intense geopolitical tensions in the Middle East. US crude dropped to $84.21 per barrel, down from recent highs, even as headlines about Houthi strikes on Saudi Arabia, attacks on LNG tankers in the Strait of Hormuz, and escalating US sanctions on Iran should theoretically support prices. The stock has now given back most of its modest two-week gain, sliding $5 over the past week as the market appears to be pricing in either a ceasefire or reduced worry that these tensions will actually disrupt global oil supply in a sustained way.\n\nThe gap between US and global oil prices\u2014with Brent crude at $101.36 versus WTI at $84.21\u2014suggests the market sees Middle East supply concerns as regional rather than systemic. For a major integrated oil producer like ConocoPhillips, that discount matters: it reflects skepticism that Hormuz disruptions will tighten global markets enough to lift prices broadly.",
+  "fetchedAt": "2026-12-09T21:01:28.940772+00:00",
+  "text": "ConocoPhillips fell slightly today as oil prices remained under pressure, with U.S. crude holding at $84 per barrel. The stock has drifted downward over the past week, losing nearly $4.50 from its December 2nd close of $140.68. While geopolitical tensions in the Middle East\u2014Houthi strikes on Saudi Arabia, attacks in the Strait of Hormuz, and U.S. actions against Iranian oil shipments\u2014would typically support energy prices, global crude (Brent) is trading at $101, suggesting these risks are already priced in and not driving prices higher.\n\nThe broader picture is one of competing forces: Middle East tensions create upside risk for oil, but softer demand concerns and the relatively weak U.S. oil price ($17 below global crude) appear to be winning out for now. Major commodities traders like Trafigura are reaping windfall profits from Iran-related trades, which hints that oil markets see more restriction than supply shock from current geopolitical developments.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 82,
-    "inputTokens": 71828,
-    "outputTokens": 18377,
-    "estimatedCostUsd": 0.163713,
-    "lastCallHour": "2026-12-09T20"
+    "callsThisMonth": 83,
+    "inputTokens": 72729,
+    "outputTokens": 18607,
+    "estimatedCostUsd": 0.165764,
+    "lastCallHour": "2026-12-09T21"
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-09T20:01:38.212292+00:00",
-  "text": "The stock fell slightly today after a sharp drop yesterday, as geopolitical tensions in the Middle East\u2014especially around the Strait of Hormuz\u2014have created conflicting pressures on refining profits. While higher global oil prices (up to $101 a barrel) typically help refiners, the news of Houthi strikes on Saudi Arabia, attacks on tankers, and U.S. blockade actions has injected uncertainty. At the same time, U.S. refineries are running at 97.7% capacity with stable fuel inventories, which should support margins\u2014yet the stock has lost 4.5% in just two trading days.\n\nThe broader tension is that geopolitical risk in the Middle East tends to push crude prices higher but can disrupt shipping and create supply-chain chaos that actually pressures refining operations. For a company like Marathon Petroleum, which relies on steady feedstock flows, the escalating conflict signals unpredictable costs ahead, even if global energy markets appear tight enough to support prices.",
+  "fetchedAt": "2026-12-09T21:01:58.091142+00:00",
+  "text": "Marathon Petroleum stock ticked up slightly today, gaining about 1%, as refineries nationwide continued running at a high utilization rate of 97.7 percent. This elevated operating capacity supports stronger margins for refiners like Marathon, which profit when they can run more crude through their plants \u2014 though the stock has still fallen about 3% over the past two weeks despite this operational strength, suggesting other forces have weighed on it.\n\nGeopolitical tensions in the Middle East are likely adding complexity to the refining outlook. Recent attacks by Houthi forces and ongoing U.S. military involvement around Iran and the Strait of Hormuz create uncertainty about global oil supply, which can whipsaw refiner stocks. At the same time, the sharp gap between U.S. oil prices ($84 per barrel) and global prices ($101) may be constraining some of Marathon's export-related profits, even as domestic refining capacity remains robust.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 82,
-    "inputTokens": 76929,
-    "outputTokens": 18741,
-    "estimatedCostUsd": 0.170634,
-    "lastCallHour": "2026-12-09T20"
+    "callsThisMonth": 83,
+    "inputTokens": 77889,
+    "outputTokens": 18944,
+    "estimatedCostUsd": 0.172609,
+    "lastCallHour": "2026-12-09T21"
   }
 }
