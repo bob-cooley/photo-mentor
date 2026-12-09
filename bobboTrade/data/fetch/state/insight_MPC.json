@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-09T16:03:00.692983+00:00",
-  "text": "The stock fell slightly today after losing more than 4% over the past two days, despite a sharp rally earlier in the week. The decline follows escalating geopolitical tensions in the Middle East\u2014Houthi attacks on Saudi Arabia and military actions in the Strait of Hormuz\u2014which have driven the global oil price to $98.28 per barrel. For a refiner like this company, higher crude costs eat into profits on fuel sales, since refineries lock in raw material prices ahead of when they sell the finished gasoline and diesel, creating a squeeze when oil spikes on supply fears.\n\nThe bigger picture is that these tensions have been building for days, triggering a major sell-off between December 2nd and 8th (down from $379 to $362). U.S. refineries are running at 97.8% capacity\u2014near their peak\u2014so the company can't easily boost production to offset tighter margins. Meanwhile, gasoline and diesel storage remain relatively high, which suggests demand isn't strong enough to absorb higher crude costs and restore refinery margins. The stock's modest bounce back this week may reflect traders pricing in that these headline risks won't spiral into actual supply disruptions, though the data alone doesn't confirm that sentiment has shifted today.",
+  "fetchedAt": "2026-12-09T17:02:50.264500+00:00",
+  "text": "The stock edged up 0.67% today after falling sharply over the past week\u2014a modest bounce following a nearly 4% drop from December 2nd to December 8th. The rebound came as geopolitical tensions in the Middle East intensified with Houthi strikes on Saudi Arabia and attacks on shipping in the Strait of Hormuz, developments that typically support oil refiner margins by raising crude prices and tightening global supply. US oil closed today at $86.72 per barrel, up from lows earlier in the week, and US refineries are running at 97.8% capacity, meaning they're capturing whatever margin premium exists in a tighter market.\n\nThe underlying tension for Marathon Petroleum this week has been real: even as geopolitical risk pushed crude higher, the stock sold off hard before today, suggesting investors were pricing in broader headwinds\u2014possibly concern that disruption in the Hormuz would ultimately constrict demand or that the company faced other operational or market pressures. Today's small recovery reflects a stabilization, not a breakout, with crude and refinery utilization signaling the refiner still has tailwinds from supply tightness, but the week's selloff indicates the market is not confident those will outweigh other factors.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 78,
-    "inputTokens": 73021,
-    "outputTokens": 17722,
-    "estimatedCostUsd": 0.161631,
-    "lastCallHour": "2026-12-09T16"
+    "callsThisMonth": 79,
+    "inputTokens": 73998,
+    "outputTokens": 17999,
+    "estimatedCostUsd": 0.163993,
+    "lastCallHour": "2026-12-09T17"
   }
 }
