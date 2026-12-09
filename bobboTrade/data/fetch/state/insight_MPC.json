@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-09T17:02:50.264500+00:00",
-  "text": "The stock edged up 0.67% today after falling sharply over the past week\u2014a modest bounce following a nearly 4% drop from December 2nd to December 8th. The rebound came as geopolitical tensions in the Middle East intensified with Houthi strikes on Saudi Arabia and attacks on shipping in the Strait of Hormuz, developments that typically support oil refiner margins by raising crude prices and tightening global supply. US oil closed today at $86.72 per barrel, up from lows earlier in the week, and US refineries are running at 97.8% capacity, meaning they're capturing whatever margin premium exists in a tighter market.\n\nThe underlying tension for Marathon Petroleum this week has been real: even as geopolitical risk pushed crude higher, the stock sold off hard before today, suggesting investors were pricing in broader headwinds\u2014possibly concern that disruption in the Hormuz would ultimately constrict demand or that the company faced other operational or market pressures. Today's small recovery reflects a stabilization, not a breakout, with crude and refinery utilization signaling the refiner still has tailwinds from supply tightness, but the week's selloff indicates the market is not confident those will outweigh other factors.",
+  "fetchedAt": "2026-12-09T18:02:03.974543+00:00",
+  "text": "Marathon Petroleum stock fell 0.22% today to $361.30, continuing a sharp decline from last week's $378.74 high\u2014a drop of roughly 4.6% in just one week. The decline accelerates despite tight refining conditions (97.8% capacity utilization), suggesting investor concern about near-term demand or margins rather than supply tightness. The trigger appears to be escalating geopolitical risk in the Middle East: Houthi strikes on Saudi Arabia, attacks on tankers in the Strait of Hormuz, and U.S. military posturing around Iran all create uncertainty about oil flows and regional stability, yet U.S. crude remains relatively modest at $86.72 per barrel while global crude sits at $98.28\u2014a wide spread that hints at concern the U.S. may face supply pressures if Persian Gulf routes tighten further.\n\nRefiners like Marathon have been benefiting from the gap between profitable crude processing, but that gap depends on smooth global oil movement. When shipping routes face attacks or blockades\u2014as the news shows is happening now\u2014the costs and risks of moving oil spike, which can compress refining margins even if crude prices don't move much. The stock's one-week tumble suggests the market is pricing in that this geopolitical friction may persist long enough to matter to Q4 earnings.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 79,
-    "inputTokens": 73998,
-    "outputTokens": 17999,
-    "estimatedCostUsd": 0.163993,
-    "lastCallHour": "2026-12-09T17"
+    "callsThisMonth": 80,
+    "inputTokens": 74975,
+    "outputTokens": 18295,
+    "estimatedCostUsd": 0.16645,
+    "lastCallHour": "2026-12-09T18"
   }
 }
