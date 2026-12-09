@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-09T14:02:37.201194+00:00",
-  "text": "MPC fell 2.2% today, closing a volatile decline that started December 1st and has now shed $17.78 per share over eight trading days. The drop comes as geopolitical tensions in the Middle East\u2014Houthi strikes on Saudi Arabia, U.S. blockades of Iranian tankers, and attacks on shipping in the Strait of Hormuz\u2014have created real risk to oil supply flows, yet U.S. crude prices remain relatively modest at $86.72 per barrel. For a refiner, this matters because rising geopolitical risk usually pushes oil prices higher and tightens margins; instead, prices have stayed contained while refinery utilization sits very high at 97.8%, meaning Marathon is running near full capacity in an environment where fuel demand may be softening or where the market is pricing in that tension won't fully disrupt supply.\n\nThe broader issue is that refiners profit most when they can buy cheap crude and sell finished fuel at a premium\u2014but high refinery operating rates paired with stable crude prices and large inventories of gasoline and diesel suggest limited pricing power right now, even as geopolitical risk persists.",
+  "fetchedAt": "2026-12-09T15:42:10.358548+00:00",
+  "text": "The stock fell 0.4% today after a sharp decline over the past week, dropping $18 from early December highs despite refineries running at nearly 98% capacity. The decline reflects mounting geopolitical tensions in the Middle East\u2014Houthi attacks on Saudi Arabia, an LNG tanker strike in the Strait of Hormuz, and escalating U.S. sanctions on Iran\u2014that have created uncertainty about global oil supply flows, even though crude prices remain relatively stable at $86.72 per barrel domestically.\n\nThe broader weakness also follows a rare moment of refinery profitability concerns: while U.S. refineries are running at peak utilization, gasoline and diesel inventories are building (218.82 million and 106.8 million barrels respectively), which typically pressures refining margins when storage levels rise. The geopolitical risk premium embedded in oil prices may be priced in already, but the real threat to Marathon's near-term outlook is the possibility that Hormuz disruptions could crimp the flow of cheap crude into U.S. refineries without immediately translating into higher product prices.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 76,
-    "inputTokens": 71067,
-    "outputTokens": 17204,
-    "estimatedCostUsd": 0.157087,
-    "lastCallHour": "2026-12-09T14"
+    "callsThisMonth": 77,
+    "inputTokens": 72044,
+    "outputTokens": 17450,
+    "estimatedCostUsd": 0.159294,
+    "lastCallHour": "2026-12-09T15"
   }
 }

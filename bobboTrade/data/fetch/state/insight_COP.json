@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-09T14:02:10.128196+00:00",
-  "text": "ConocoPhillips rose 0.54% today as oil markets absorbed mixed signals from the Middle East. While U.S. crude fell slightly to $86.72 per barrel, global crude held firm at $98.28 \u2014 a $11+ spread that reflects geopolitical risk premium built into international prices. The stock's modest gain reflects the company's exposure to both higher global oil prices and the potential supply disruption risk from escalating tensions around Iran sanctions, Houthi attacks on Saudi infrastructure, and shipping disruptions in the Strait of Hormuz.\n\nOver the past two weeks, ConocoPhillips has climbed 3.45%, riding a broader energy sector rally driven by supply-side concerns. The gap between U.S. and world oil prices widened this week as news of tanker attacks and U.S. blockade actions reinforced fears of tighter global supply \u2014 a dynamic that tends to support major producers' stock valuations, even though it also signals real risks to shipping and refining operations downstream.",
+  "fetchedAt": "2026-12-09T15:41:40.890788+00:00",
+  "text": "ConocoPhillips fell 0.57% today to close at $135.97, continuing a steady decline from $140.68 just a week ago. The stock's weakness comes despite escalating geopolitical tensions in the Middle East\u2014Houthi attacks on Saudi Arabia, U.S. sanctions on Iran, and disruptions in the Strait of Hormuz\u2014that typically push oil prices higher. The disconnect suggests investors may be pricing in a slowdown in global energy demand or profit-taking after the stock's earlier moves, rather than betting that regional tensions will sustain higher crude prices.\n\nThe price action is puzzling given the data. U.S. crude sits at $86.72 per barrel, well below the global price of $98.28, and the geopolitical risks documented over the past week should theoretically tighten supply and lift valuations for major oil producers. The stock's downward trend through early December hints that oil majors like ConocoPhillips may be facing headwinds unrelated to headlines\u2014possibly economic concerns, sector rotation, or expectations that disruption premiums will fade once tensions cool.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 76,
-    "inputTokens": 66326,
-    "outputTokens": 16951,
-    "estimatedCostUsd": 0.151081,
-    "lastCallHour": "2026-12-09T14"
+    "callsThisMonth": 77,
+    "inputTokens": 67243,
+    "outputTokens": 17198,
+    "estimatedCostUsd": 0.153233,
+    "lastCallHour": "2026-12-09T15"
   }
 }
