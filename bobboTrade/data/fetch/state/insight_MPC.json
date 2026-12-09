@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-09T13:03:37.774141+00:00",
-  "text": "Marathon Petroleum fell 2.2% today, extending a sharp decline from last week that has wiped out most of its two-week gains. The drop comes as U.S. oil prices fell to $86.72 per barrel while geopolitical tensions in the Middle East\u2014Houthi strikes on Saudi infrastructure, U.S. blockades of Iranian tankers, and attacks on shipping in the Strait of Hormuz\u2014have so far failed to disrupt actual oil flows enough to push prices higher. With U.S. refineries running at 97.8% capacity and oil storage holding steady at nearly 693 million barrels, there's limited tightness in the market that would support refiner margins or stock prices.\n\nThe muted price response to serious Middle East escalation suggests markets are pricing in a prolonged standoff rather than a sudden supply shock. If tensions persist without triggering actual disruptions to oil transit through the Strait of Hormuz, refiners like Marathon face an extended period of modest margins and ample supply\u2014a headwind for the stock even as geopolitical risk remains on the table.",
+  "fetchedAt": "2026-12-09T14:02:37.201194+00:00",
+  "text": "MPC fell 2.2% today, closing a volatile decline that started December 1st and has now shed $17.78 per share over eight trading days. The drop comes as geopolitical tensions in the Middle East\u2014Houthi strikes on Saudi Arabia, U.S. blockades of Iranian tankers, and attacks on shipping in the Strait of Hormuz\u2014have created real risk to oil supply flows, yet U.S. crude prices remain relatively modest at $86.72 per barrel. For a refiner, this matters because rising geopolitical risk usually pushes oil prices higher and tightens margins; instead, prices have stayed contained while refinery utilization sits very high at 97.8%, meaning Marathon is running near full capacity in an environment where fuel demand may be softening or where the market is pricing in that tension won't fully disrupt supply.\n\nThe broader issue is that refiners profit most when they can buy cheap crude and sell finished fuel at a premium\u2014but high refinery operating rates paired with stable crude prices and large inventories of gasoline and diesel suggest limited pricing power right now, even as geopolitical risk persists.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 75,
-    "inputTokens": 70089,
-    "outputTokens": 16953,
-    "estimatedCostUsd": 0.154854,
-    "lastCallHour": "2026-12-09T13"
+    "callsThisMonth": 76,
+    "inputTokens": 71067,
+    "outputTokens": 17204,
+    "estimatedCostUsd": 0.157087,
+    "lastCallHour": "2026-12-09T14"
   }
 }

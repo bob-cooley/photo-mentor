@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-09T13:02:24.817397+00:00",
-  "text": "ConocoPhillips ticked up slightly today, gaining 0.54%, but the stock is essentially flat over the past week despite significant geopolitical risk building in the Middle East. The Houthi attack on Riyadh and ongoing tensions around the Strait of Hormuz\u2014including attacks on LNG tankers and U.S. efforts to block Iranian oil\u2014are classic supply-shock scenarios that typically lift oil prices. Yet U.S. crude is trading at $86.72 per barrel, well below the $98.28 Brent price, suggesting the market is pricing in limited near-term disruption to American oil flows even if regional tensions stay high.\n\nThe 3.45% gain over two weeks, combined with today's modest move, reflects a tug-of-war: geopolitical premiums are supporting oil prices in headline terms, but the actual price action has been directionless since early December. Traders appear to be waiting for concrete evidence of whether these Hormuz disruptions will actually crimp the global supply that feeds refiner margins and explorer volumes\u2014so far, the premium priced into Brent over WTI suggests caution rather than conviction that this escalation will severely constrain flows.",
+  "fetchedAt": "2026-12-09T14:02:10.128196+00:00",
+  "text": "ConocoPhillips rose 0.54% today as oil markets absorbed mixed signals from the Middle East. While U.S. crude fell slightly to $86.72 per barrel, global crude held firm at $98.28 \u2014 a $11+ spread that reflects geopolitical risk premium built into international prices. The stock's modest gain reflects the company's exposure to both higher global oil prices and the potential supply disruption risk from escalating tensions around Iran sanctions, Houthi attacks on Saudi infrastructure, and shipping disruptions in the Strait of Hormuz.\n\nOver the past two weeks, ConocoPhillips has climbed 3.45%, riding a broader energy sector rally driven by supply-side concerns. The gap between U.S. and world oil prices widened this week as news of tanker attacks and U.S. blockade actions reinforced fears of tighter global supply \u2014 a dynamic that tends to support major producers' stock valuations, even though it also signals real risks to shipping and refining operations downstream.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 75,
-    "inputTokens": 65409,
-    "outputTokens": 16726,
-    "estimatedCostUsd": 0.149039,
-    "lastCallHour": "2026-12-09T13"
+    "callsThisMonth": 76,
+    "inputTokens": 66326,
+    "outputTokens": 16951,
+    "estimatedCostUsd": 0.151081,
+    "lastCallHour": "2026-12-09T14"
   }
 }
