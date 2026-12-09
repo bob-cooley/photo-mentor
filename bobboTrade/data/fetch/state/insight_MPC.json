@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-09T19:02:16.353608+00:00",
-  "text": "The stock fell slightly today, extending a sharp decline over the past week. The slide comes as geopolitical tensions in the Middle East\u2014Houthi strikes on Saudi Arabia, U.S. blockades of Iranian tankers, and attacks on shipping in the Strait of Hormuz\u2014have created uncertainty about oil supply and shipping costs. Paradoxically, while crude oil prices remain elevated (U.S. oil at $84/barrel, world at $101), these geopolitical risks are creating volatility that may be weighing on refiner stocks even as refinery utilization stays very high at 97.7%.\n\nThe mismatch between strong refinery operations and stock weakness suggests investors are concerned about margins and future demand rather than current refining conditions. With oil storage at comfortable levels and all product tanks well-stocked, the market appears to be pricing in either a slowdown in fuel demand ahead or worry that escalating Middle East tensions could disrupt operations\u2014even though U.S. refiners benefit from higher prices when supplies tighten elsewhere.",
+  "fetchedAt": "2026-12-09T20:01:38.212292+00:00",
+  "text": "The stock fell slightly today after a sharp drop yesterday, as geopolitical tensions in the Middle East\u2014especially around the Strait of Hormuz\u2014have created conflicting pressures on refining profits. While higher global oil prices (up to $101 a barrel) typically help refiners, the news of Houthi strikes on Saudi Arabia, attacks on tankers, and U.S. blockade actions has injected uncertainty. At the same time, U.S. refineries are running at 97.7% capacity with stable fuel inventories, which should support margins\u2014yet the stock has lost 4.5% in just two trading days.\n\nThe broader tension is that geopolitical risk in the Middle East tends to push crude prices higher but can disrupt shipping and create supply-chain chaos that actually pressures refining operations. For a company like Marathon Petroleum, which relies on steady feedstock flows, the escalating conflict signals unpredictable costs ahead, even if global energy markets appear tight enough to support prices.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 81,
-    "inputTokens": 75952,
-    "outputTokens": 18521,
-    "estimatedCostUsd": 0.168557,
-    "lastCallHour": "2026-12-09T19"
+    "callsThisMonth": 82,
+    "inputTokens": 76929,
+    "outputTokens": 18741,
+    "estimatedCostUsd": 0.170634,
+    "lastCallHour": "2026-12-09T20"
   }
 }

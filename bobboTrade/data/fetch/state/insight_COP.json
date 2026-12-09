@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-09T19:01:42.159777+00:00",
-  "text": "ConocoPhillips fell slightly today as crude oil prices softened despite ongoing geopolitical tensions in the Middle East. US oil dropped to $84.21 per barrel, down from recent highs, while the spread between global and US prices widened significantly (world oil at $101.36)\u2014this gap typically reflects supply concerns and regional disruption premiums. The company has drifted lower over the past week even as headlines about Houthi strikes on Saudi Arabia, US sanctions on Iran, and tanker attacks in the Strait of Hormuz have mounted, suggesting that immediate oil price weakness is outweighing the risk premium from regional conflict.\n\nThe divergence between US and world oil prices hints at the underlying dynamic: Middle East turmoil is real and ongoing, but it hasn't yet translated into sustained crude strength at the pump, likely because global supply concerns remain balanced against demand softness elsewhere. For an oil producer like ConocoPhillips, realized prices matter more than headline risk\u2014until Middle East disruptions actually choke off supply flows in a material way, the market is treating geopolitical noise as priced-in rather than a fresh catalyst.",
+  "fetchedAt": "2026-12-09T20:01:09.380271+00:00",
+  "text": "ConocoPhillips fell 0.78% today as oil prices weakened despite intense geopolitical tensions in the Middle East. US crude dropped to $84.21 per barrel, down from recent highs, even as headlines about Houthi strikes on Saudi Arabia, attacks on LNG tankers in the Strait of Hormuz, and escalating US sanctions on Iran should theoretically support prices. The stock has now given back most of its modest two-week gain, sliding $5 over the past week as the market appears to be pricing in either a ceasefire or reduced worry that these tensions will actually disrupt global oil supply in a sustained way.\n\nThe gap between US and global oil prices\u2014with Brent crude at $101.36 versus WTI at $84.21\u2014suggests the market sees Middle East supply concerns as regional rather than systemic. For a major integrated oil producer like ConocoPhillips, that discount matters: it reflects skepticism that Hormuz disruptions will tighten global markets enough to lift prices broadly.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 81,
-    "inputTokens": 70911,
-    "outputTokens": 18146,
-    "estimatedCostUsd": 0.161641,
-    "lastCallHour": "2026-12-09T19"
+    "callsThisMonth": 82,
+    "inputTokens": 71828,
+    "outputTokens": 18377,
+    "estimatedCostUsd": 0.163713,
+    "lastCallHour": "2026-12-09T20"
   }
 }
