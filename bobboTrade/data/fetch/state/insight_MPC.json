@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-10T17:01:46.428002+00:00",
-  "text": "Marathon Petroleum fell 1.9% today, closing at $358.95, continuing a sharp three-day decline from $376.21 on December 4th. The selloff coincides with U.S. oil prices dropping to $84.21 per barrel\u2014the lowest point in this two-week window\u2014even as refineries run at near-peak capacity (97.7%) and global oil sits at a $17-per-barrel premium. The geopolitical risks that have dominated recent headlines (Iran nuclear tensions, Houthi attacks, Strait of Hormuz incidents) haven't triggered the sustained oil rally that might have supported refinery profits; instead, U.S. crude is trading weaker, which pressures refining margins.\n\nThe broader picture is that refinery stocks like Marathon have been caught between two opposing forces: supply-chain stress in the Middle East and tighter global oil markets (Brent at $101) supporting higher crude costs, but simultaneous softness in U.S. domestic crude and rising crude inventories (691.6 million barrels) dampening margin expansion. The company's stock performance over two weeks (+3.66%) masks the sharp recent reversal, suggesting investors may be taking profits after the initial geopolitical premium faded as actual oil prices failed to sustain a rally.",
+  "fetchedAt": "2026-12-10T18:02:24.706336+00:00",
+  "text": "Marathon Petroleum fell 1.84% today, breaking a two-week winning streak that had gained 3.72%. The decline follows a sharp drop yesterday and comes as U.S. crude oil prices sit at $84.21 per barrel\u2014notably lower than the global price of $101.36\u2014while refineries operate at near-peak capacity (97.7%). With domestic oil priced below world levels and gasoline inventories elevated, the refining margin that Marathon depends on has narrowed, squeezing profitability even as the company runs full.\n\nThe broader context is mixed: geopolitical tensions in the Middle East\u2014Houthi strikes on Saudi Arabia, attacks near the Strait of Hormuz, and Trump administration focus on Iran nuclear concerns\u2014have kept global oil prices elevated, but U.S. supply pressures and ample storage have kept domestic crude cheap by comparison. This spread between world and U.S. oil typically benefits refiners, but only if they can sell refined products at correspondingly higher margins; the recent inventory builds suggest they're struggling to do so.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 89,
-    "inputTokens": 83665,
-    "outputTokens": 20379,
-    "estimatedCostUsd": 0.18556,
-    "lastCallHour": "2026-12-10T17"
+    "callsThisMonth": 90,
+    "inputTokens": 84627,
+    "outputTokens": 20613,
+    "estimatedCostUsd": 0.187692,
+    "lastCallHour": "2026-12-10T18"
   }
 }

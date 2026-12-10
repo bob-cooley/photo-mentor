@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-10T17:01:11.022973+00:00",
-  "text": "ConocoPhillips fell 0.45% today to $135.51, continuing a drift downward over the past week despite the company facing no obvious negative news. The backdrop of geopolitical tensions\u2014Houthi strikes on Saudi infrastructure, Iranian nuclear concerns keeping U.S. troops in the region, and threats to shipping in the Strait of Hormuz\u2014would normally support oil prices and energy stocks. However, U.S. crude (WTI) is trading at $84.21 per barrel, well below the global price of $101.36, which suggests ample supply domestically and may be capping gains for U.S.-based oil producers.\n\nThe divergence between U.S. and global oil prices is the key headwind here. Even with Middle East tensions real and ongoing, the domestic crude glut keeps U.S. refiners and producers from benefiting as much as international peers would. ConocoPhillips operates primarily in the U.S. and Alaska, so it captures less upside from the geopolitical premium that's supporting Brent crude at over $101 a barrel.",
+  "fetchedAt": "2026-12-10T18:01:48.741481+00:00",
+  "text": "ConocoPhillips fell nearly flat today despite significant geopolitical tension in the Middle East and the Persian Gulf. The move is minimal and doesn't clearly reflect the day's news, but the broader context shows mixed signals: the company faces support from escalating conflict (which typically boosts oil prices and refiner margins), yet the global Brent crude price at $101 remains moderately elevated while U.S. crude sits at $84\u2014a wide gap that can compress refinery profitability if demand weakens or supply pressures ease.\n\nOver two weeks the stock is up slightly despite multiple headlines about Iranian sanctions, Houthi attacks on Saudi targets, and threats to shipping through the Strait of Hormuz. These geopolitical risks have historically lifted energy stocks by tightening supply and raising risk premiums, but the modest gain suggests investors are pricing in that any spike in tensions may already be reflected in current oil valuations, or they're waiting to see whether U.S. military posturing translates into sustained action.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 89,
-    "inputTokens": 78142,
-    "outputTokens": 20044,
-    "estimatedCostUsd": 0.178362,
-    "lastCallHour": "2026-12-10T17"
+    "callsThisMonth": 90,
+    "inputTokens": 79044,
+    "outputTokens": 20265,
+    "estimatedCostUsd": 0.180369,
+    "lastCallHour": "2026-12-10T18"
   }
 }
