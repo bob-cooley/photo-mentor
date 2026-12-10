@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-10T19:01:57.782202+00:00",
-  "text": "Marathon Petroleum fell 2.3% today to $357.46, extending a sharp four-day decline from $376 that wiped out most of this month's gains. The drop comes as crude oil prices have diverged sharply\u2014U.S. oil sits at $84 per barrel while global oil trades at $101, a spread that typically squeezes refiner profits since refineries buy crude at global prices but sell products into a weaker U.S. market. Refineries are running at 97.7% capacity, near maximum, which limits pricing power when demand softens or supply pressure builds.\n\nThe recent geopolitical headlines\u2014escalating Houthi strikes on Saudi Arabia, tighter Iran sanctions, and ongoing Middle East tensions\u2014have actually pushed global oil prices higher, but that's widening the gap against U.S. oil rather than lifting both evenly. This split matters for Marathon: when the global-to-U.S. price gap widens, the profit margin on refining narrows, even though headline oil news sounds bullish.",
+  "fetchedAt": "2026-12-10T20:02:47.422508+00:00",
+  "text": "MPC fell 2% today to $358.59, closing a volatile week that's seen the stock down 4.6% since Tuesday. The immediate pressure likely comes from a sharp drop in crude oil prices: U.S. oil fell to $84.21 per barrel today, well below the $101+ level for global crude, suggesting weakening domestic demand or rising supply concerns. For a refiner like Marathon, lower oil prices can initially look good for margins, but the recent sharp decline signals broader uncertainty\u2014and refineries are running at 97.7% capacity with high product inventory (gasoline and diesel storage both elevated), leaving little room to benefit from price swings.\n\nThe geopolitical backdrop has also shifted. While Iran tensions and Middle East friction (Houthi strikes, U.S. sanctions escalation) had supported oil prices earlier in the week, the Trump administration's focus on Venezuela oil deals and its stated intent to maintain troop presence in Iran's neighborhood suggests a longer-term push to increase global oil supply rather than constrain it. That supply-friendly posture, combined with a week of falling crude prices, appears to have soured investor sentiment on refiners despite their high utilization rates.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 91,
-    "inputTokens": 85559,
-    "outputTokens": 20844,
-    "estimatedCostUsd": 0.189779,
-    "lastCallHour": "2026-12-10T19"
+    "callsThisMonth": 92,
+    "inputTokens": 86491,
+    "outputTokens": 21103,
+    "estimatedCostUsd": 0.192006,
+    "lastCallHour": "2026-12-10T20"
   }
 }

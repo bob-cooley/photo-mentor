@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-10T19:01:18.045921+00:00",
-  "text": "COP fell 0.4% today to $135.57, extending a gradual decline over the past week. The modest drop likely reflects mixed signals in the oil market: while geopolitical tensions in the Middle East (Houthi strikes on Saudi Arabia, U.S. commitment to countering Iran) typically support crude prices, U.S. oil sits at $84 per barrel against a global price of $101\u2014a significant spread that suggests abundant domestic supply and muted demand. That disconnect has weighed on refiner and producer stocks, even as geopolitical risk premiums support global benchmarks.\n\nThe broader energy market is also caught between competing narratives: administration focus on Iran sanctions and military posture should theoretically support oil prices, but recent commentary from Wall Street voices skeptical of higher oil prices\u2014and chatter about AI buildout driving different energy plays\u2014may be tempering investor conviction in traditional oil stocks right now.",
+  "fetchedAt": "2026-12-10T20:01:58.292994+00:00",
+  "text": "ConocoPhillips fell 0.55% today as global oil prices remained volatile and geopolitical tensions kept crude markets unsettled. The gap between U.S. oil ($84.21/barrel) and world oil ($101.36/barrel) is unusually wide\u2014more than $17 apart\u2014reflecting regional supply disruptions and uncertainty around Iran sanctions and Middle East conflicts. While oil prices alone don't fully explain today's modest decline, the lack of a clear upside catalyst amid these tensions appears to have weighed on the stock after it rose yesterday.\n\nThe past week's selloff reflects a broader drift lower as geopolitical drama (Houthi strikes on Saudi Arabia, Iran nuclear concerns, Venezuela deal uncertainty) fails to lift crude enough to sustain energy stocks. The fact that Wall Street debate has shifted toward whether oil can even reach $60/barrel suggests some investors are betting on longer-term oversupply, which would eventually pressure refiner and producer margins even if near-term headlines remain volatile.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 91,
-    "inputTokens": 79916,
-    "outputTokens": 20465,
-    "estimatedCostUsd": 0.182241,
-    "lastCallHour": "2026-12-10T19"
+    "callsThisMonth": 92,
+    "inputTokens": 80788,
+    "outputTokens": 20683,
+    "estimatedCostUsd": 0.184203,
+    "lastCallHour": "2026-12-10T20"
   }
 }
