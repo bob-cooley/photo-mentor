@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-09T21:01:28.940772+00:00",
-  "text": "ConocoPhillips fell slightly today as oil prices remained under pressure, with U.S. crude holding at $84 per barrel. The stock has drifted downward over the past week, losing nearly $4.50 from its December 2nd close of $140.68. While geopolitical tensions in the Middle East\u2014Houthi strikes on Saudi Arabia, attacks in the Strait of Hormuz, and U.S. actions against Iranian oil shipments\u2014would typically support energy prices, global crude (Brent) is trading at $101, suggesting these risks are already priced in and not driving prices higher.\n\nThe broader picture is one of competing forces: Middle East tensions create upside risk for oil, but softer demand concerns and the relatively weak U.S. oil price ($17 below global crude) appear to be winning out for now. Major commodities traders like Trafigura are reaping windfall profits from Iran-related trades, which hints that oil markets see more restriction than supply shock from current geopolitical developments.",
+  "fetchedAt": "2026-12-10T00:34:14.402763+00:00",
+  "text": "ConocoPhillips fell slightly today as oil prices remained under pressure, with U.S. crude holding at $84.21 per barrel\u2014still down significantly from earlier in the week. The stock has drifted lower over the past week despite ongoing geopolitical tensions in the Middle East, suggesting that near-term market concerns about global oil supply are outweighing the typical upside these risks bring to energy producers.\n\nThe gap between U.S. and world oil prices (U.S. at $84.21 versus Brent at $101.36) reflects regional supply dynamics that complicate the picture for a major U.S. oil producer. While Houthi attacks on Saudi infrastructure and escalating tensions around the Strait of Hormuz would normally support oil prices and company profits, the broader market appears focused on demand concerns or oversupply elsewhere\u2014keeping a lid on crude prices even as geopolitical risks remain live.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 83,
-    "inputTokens": 72729,
-    "outputTokens": 18607,
-    "estimatedCostUsd": 0.165764,
-    "lastCallHour": "2026-12-09T21"
+    "callsThisMonth": 84,
+    "inputTokens": 73630,
+    "outputTokens": 18811,
+    "estimatedCostUsd": 0.167685,
+    "lastCallHour": "2026-12-10T00"
   }
 }
