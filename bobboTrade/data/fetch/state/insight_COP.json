@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-10T00:34:14.402763+00:00",
-  "text": "ConocoPhillips fell slightly today as oil prices remained under pressure, with U.S. crude holding at $84.21 per barrel\u2014still down significantly from earlier in the week. The stock has drifted lower over the past week despite ongoing geopolitical tensions in the Middle East, suggesting that near-term market concerns about global oil supply are outweighing the typical upside these risks bring to energy producers.\n\nThe gap between U.S. and world oil prices (U.S. at $84.21 versus Brent at $101.36) reflects regional supply dynamics that complicate the picture for a major U.S. oil producer. While Houthi attacks on Saudi infrastructure and escalating tensions around the Strait of Hormuz would normally support oil prices and company profits, the broader market appears focused on demand concerns or oversupply elsewhere\u2014keeping a lid on crude prices even as geopolitical risks remain live.",
+  "fetchedAt": "2026-12-10T13:01:47.999099+00:00",
+  "text": "ConocoPhillips fell 0.46% today to $136.12, continuing a decline that started two days ago from $140.68. The drop comes despite geopolitical tensions that typically support oil prices: Houthi attacks on Saudi Arabia, threats to Iran's nuclear program, and escalating risks in the Strait of Hormuz have all made headlines in the past 48 hours. These events would normally push crude prices higher, yet U.S. oil has stayed relatively flat around $84 per barrel while the global price sits at $101\u2014suggesting the market isn't pricing in a major supply disruption from the Middle East right now.\n\nThe gap between world oil ($101) and U.S. oil ($84) is unusually wide, which may be weighing on a U.S.-focused driller like ConocoPhillips. This spread often widens when the market sees Middle Eastern supply as secure or when demand concerns outweigh geopolitical risk. While the administration's efforts to protect U.S. oil interests in Venezuela and maintain Iran sanctions could benefit American producers longer-term, today's price action suggests investors aren't yet convinced these moves will translate into higher crude prices in the near term.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 84,
-    "inputTokens": 73630,
-    "outputTokens": 18811,
-    "estimatedCostUsd": 0.167685,
-    "lastCallHour": "2026-12-10T00"
+    "callsThisMonth": 85,
+    "inputTokens": 74533,
+    "outputTokens": 19075,
+    "estimatedCostUsd": 0.169908,
+    "lastCallHour": "2026-12-10T13"
   }
 }
