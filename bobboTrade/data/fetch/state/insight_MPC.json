@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-10T15:01:27.734763+00:00",
-  "text": "Marathon Petroleum fell 2.2% today, closing a rough stretch over the past week that has cost it about 4.8% since early December. The decline tracks a sharp pullback in crude prices: U.S. oil dropped from the mid-$90s to $84 a barrel in that span, while the gap between U.S. and world oil prices has widened to $17 \u2014 a sign that geopolitical tensions in the Middle East are spiking the global price without lifting domestic crude. For a refiner, that dynamic is a margin squeeze: they buy crude at lower U.S. prices but sell refined products into a world market priced for higher risk, and when that gap widens too fast, their profit per barrel contracts.\n\nThe backdrop is a string of escalations in the region \u2014 Houthi attacks, fresh Iran sanctions, and military posturing \u2014 that have spooked global oil markets even as U.S. domestic supply remains ample (refineries running at 97.7% capacity, oil in storage still elevated). These geopolitical risk premiums show up in the world price but don't reflect actual U.S. supply tightness, which means refiners' ability to benefit from high margins is constrained.",
+  "fetchedAt": "2026-12-10T16:02:33.159186+00:00",
+  "text": "Marathon Petroleum fell 2.1% today after losing over $17 a barrel in the past three trading days\u2014a sharp reversal from last week's gains. The decline tracks closely with broader oil price weakness: U.S. crude dropped from the mid-$90s to $84.21, while the company remains exposed to refining margins that compress when oil prices fall faster than refined product prices can follow. Despite refineries running at 97.7% utilization (near full capacity), there's no pricing power when the raw material gets cheaper; the company's stock tends to move with both crude prices and the margins available to convert oil into gasoline and diesel.\n\nGeopolitical risk premiums that briefly supported oil prices earlier this week\u2014Iran tensions, Houthi attacks on Saudi infrastructure, and shipping threats in the Strait of Hormuz\u2014have apparently eased from traders' near-term outlook. Even with these risks still present, the market appears to have already priced them in, leaving crude vulnerable to demand concerns or the perception that supplies are adequate despite global tensions.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 87,
-    "inputTokens": 81741,
-    "outputTokens": 19861,
-    "estimatedCostUsd": 0.181046,
-    "lastCallHour": "2026-12-10T15"
+    "callsThisMonth": 88,
+    "inputTokens": 82703,
+    "outputTokens": 20092,
+    "estimatedCostUsd": 0.183163,
+    "lastCallHour": "2026-12-10T16"
   }
 }

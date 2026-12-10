@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-10T15:00:54.499953+00:00",
-  "text": "ConocoPhillips moved essentially flat today, with barely any change in price. The lack of movement is striking given the dramatic geopolitical backdrop: the past two days have brought news of Houthi strikes on Saudi Arabia, an LNG tanker attack in the Strait of Hormuz, escalating U.S.-Iran tensions, and talk of maintaining military presence in the Middle East. Normally these events would create upside pressure on oil majors' stock prices. The mismatch suggests the market may already be pricing in the geopolitical risk, or traders are waiting for clearer signals about whether these tensions will actually disrupt oil supplies.\n\nThe oil market itself is showing conflicting signals that may explain the stock's indecision. U.S. crude is trading at $84 per barrel while global crude sits at $101\u2014a nearly $17 gap that typically reflects regional supply concerns or refining economics. For an oil major like ConocoPhillips, that spread can matter as much as the absolute price, but the two-week chart shows the stock has drifted down slightly overall despite geopolitical headlines that would normally be bullish for energy producers. This suggests investors are either unconvinced these tensions will escalate into actual supply disruptions, or other headwinds in the broader market are offsetting the geopolitical premium.",
+  "fetchedAt": "2026-12-10T16:01:27.892640+00:00",
+  "text": "ConocoPhillips fell 0.82% today to $135, continuing a gradual slide over the past week. The decline reflects tension between two opposing forces: Middle East geopolitical risk (Houthi strikes on Saudi infrastructure, Iranian nuclear concerns, and attacks on shipping in the Strait of Hormuz) would normally support oil prices, but U.S. crude has weakened to $84.21 per barrel while global oil sits at $101.36\u2014a widening gap that signals the market is pricing in either softer U.S. demand or expectations that Middle East tensions won't severely disrupt supply flows. For a large integrated oil company like ConocoPhillips, that narrower margin between U.S. and global oil prices, combined with moderating crude overall, leaves less upside momentum.\n\nThe geopolitical premium that traders and commodity firms have been riding is real (Trafigura just paid $8 billion partly on Iran-related gains), but it hasn't been enough to lift the stock, suggesting investors are skeptical that regional unrest will translate into sustained crude rallies or that the company will capture outsized returns from current volatility.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 87,
-    "inputTokens": 76338,
-    "outputTokens": 19544,
-    "estimatedCostUsd": 0.174058,
-    "lastCallHour": "2026-12-10T15"
+    "callsThisMonth": 88,
+    "inputTokens": 77240,
+    "outputTokens": 19799,
+    "estimatedCostUsd": 0.176235,
+    "lastCallHour": "2026-12-10T16"
   }
 }
