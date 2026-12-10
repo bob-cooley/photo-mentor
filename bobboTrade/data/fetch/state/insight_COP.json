@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-10T14:01:40.464668+00:00",
-  "text": "ConocoPhillips fell slightly today as oil prices remained under pressure, with U.S. crude trading at $84.21 per barrel\u2014notably lower than the global benchmark at $101.36. The stock has drifted down over the past week despite modest gains two weeks ago, tracking weakness in oil markets even as geopolitical risks simmer in the Middle East and around Iran's nuclear program.\n\nThe gap between U.S. and world oil prices suggests the broader market is pricing in enough supply concerns from Middle East tensions (Houthi attacks, Iran sanctions, potential Strait of Hormuz disruptions) to keep global oil elevated, but U.S. crude remains softer\u2014the kind of environment where large integrated oil producers like ConocoPhillips see less immediate upside despite headline geopolitical risk.",
+  "fetchedAt": "2026-12-10T15:00:54.499953+00:00",
+  "text": "ConocoPhillips moved essentially flat today, with barely any change in price. The lack of movement is striking given the dramatic geopolitical backdrop: the past two days have brought news of Houthi strikes on Saudi Arabia, an LNG tanker attack in the Strait of Hormuz, escalating U.S.-Iran tensions, and talk of maintaining military presence in the Middle East. Normally these events would create upside pressure on oil majors' stock prices. The mismatch suggests the market may already be pricing in the geopolitical risk, or traders are waiting for clearer signals about whether these tensions will actually disrupt oil supplies.\n\nThe oil market itself is showing conflicting signals that may explain the stock's indecision. U.S. crude is trading at $84 per barrel while global crude sits at $101\u2014a nearly $17 gap that typically reflects regional supply concerns or refining economics. For an oil major like ConocoPhillips, that spread can matter as much as the absolute price, but the two-week chart shows the stock has drifted down slightly overall despite geopolitical headlines that would normally be bullish for energy producers. This suggests investors are either unconvinced these tensions will escalate into actual supply disruptions, or other headwinds in the broader market are offsetting the geopolitical premium.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 86,
-    "inputTokens": 75436,
-    "outputTokens": 19254,
-    "estimatedCostUsd": 0.171706,
-    "lastCallHour": "2026-12-10T14"
+    "callsThisMonth": 87,
+    "inputTokens": 76338,
+    "outputTokens": 19544,
+    "estimatedCostUsd": 0.174058,
+    "lastCallHour": "2026-12-10T15"
   }
 }

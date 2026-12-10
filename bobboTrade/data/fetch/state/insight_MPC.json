@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-10T14:02:29.028082+00:00",
-  "text": "Marathon Petroleum stock ticked up slightly today after three days of sharp losses that wiped out most of the company's two-week gains. The stock has recovered a bit from yesterday's $362 close, but it's still down about $13 from last Tuesday, reflecting broader concern about geopolitical risk in the Middle East\u2014Houthi attacks on Saudi infrastructure and rising tensions around Iran have unsettled energy markets even as U.S. oil refineries run near full capacity at 97.7%.\n\nThe real tension for a U.S. refiner right now is the gap between domestic and global oil prices: West Texas crude is trading at $84, but Brent (the global benchmark) sits at $101, a spread driven entirely by geopolitical premium from Middle East conflict risk. For Marathon, tighter global supplies and higher global prices are theoretically good for margins, but the uncertainty itself\u2014with talk of potential military escalation in the Strait of Hormuz and Venezuelan oil policy in flux\u2014appears to be spooking investors more than any near-term windfall can compensate for.",
+  "fetchedAt": "2026-12-10T15:01:27.734763+00:00",
+  "text": "Marathon Petroleum fell 2.2% today, closing a rough stretch over the past week that has cost it about 4.8% since early December. The decline tracks a sharp pullback in crude prices: U.S. oil dropped from the mid-$90s to $84 a barrel in that span, while the gap between U.S. and world oil prices has widened to $17 \u2014 a sign that geopolitical tensions in the Middle East are spiking the global price without lifting domestic crude. For a refiner, that dynamic is a margin squeeze: they buy crude at lower U.S. prices but sell refined products into a world market priced for higher risk, and when that gap widens too fast, their profit per barrel contracts.\n\nThe backdrop is a string of escalations in the region \u2014 Houthi attacks, fresh Iran sanctions, and military posturing \u2014 that have spooked global oil markets even as U.S. domestic supply remains ample (refineries running at 97.7% capacity, oil in storage still elevated). These geopolitical risk premiums show up in the world price but don't reflect actual U.S. supply tightness, which means refiners' ability to benefit from high margins is constrained.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 86,
-    "inputTokens": 80779,
-    "outputTokens": 19591,
-    "estimatedCostUsd": 0.178734,
-    "lastCallHour": "2026-12-10T14"
+    "callsThisMonth": 87,
+    "inputTokens": 81741,
+    "outputTokens": 19861,
+    "estimatedCostUsd": 0.181046,
+    "lastCallHour": "2026-12-10T15"
   }
 }
