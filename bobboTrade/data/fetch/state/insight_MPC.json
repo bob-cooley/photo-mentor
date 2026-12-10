@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-10T20:02:47.422508+00:00",
-  "text": "MPC fell 2% today to $358.59, closing a volatile week that's seen the stock down 4.6% since Tuesday. The immediate pressure likely comes from a sharp drop in crude oil prices: U.S. oil fell to $84.21 per barrel today, well below the $101+ level for global crude, suggesting weakening domestic demand or rising supply concerns. For a refiner like Marathon, lower oil prices can initially look good for margins, but the recent sharp decline signals broader uncertainty\u2014and refineries are running at 97.7% capacity with high product inventory (gasoline and diesel storage both elevated), leaving little room to benefit from price swings.\n\nThe geopolitical backdrop has also shifted. While Iran tensions and Middle East friction (Houthi strikes, U.S. sanctions escalation) had supported oil prices earlier in the week, the Trump administration's focus on Venezuela oil deals and its stated intent to maintain troop presence in Iran's neighborhood suggests a longer-term push to increase global oil supply rather than constrain it. That supply-friendly posture, combined with a week of falling crude prices, appears to have soured investor sentiment on refiners despite their high utilization rates.",
+  "fetchedAt": "2026-12-10T21:01:35.399854+00:00",
+  "text": "Marathon Petroleum stock fell 2.1% today to $358.19, extending a sharp four-day decline from $376 to current levels. The drop comes as crude oil prices remain under pressure\u2014US crude at $84.21 per barrel is well below the $101+ level for global oil, a gap that typically squeezes refiner margins. Refineries are running at nearly 98% capacity with substantial fuel inventories on hand (gasoline and diesel storage both elevated), which limits pricing power for the refined products Marathon sells.\n\nThe geopolitical tensions highlighted in the news\u2014Houthi strikes on Saudi Arabia, escalating Iran sanctions, and uncertainty over Venezuelan oil policy\u2014haven't prevented oil prices from staying soft relative to refiner needs. This suggests markets are pricing in either abundant global supply or reduced near-term demand, both scenarios that pressure the profit refiners make by turning crude into gasoline and diesel.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 92,
-    "inputTokens": 86491,
-    "outputTokens": 21103,
-    "estimatedCostUsd": 0.192006,
-    "lastCallHour": "2026-12-10T20"
+    "callsThisMonth": 93,
+    "inputTokens": 87423,
+    "outputTokens": 21301,
+    "estimatedCostUsd": 0.193928,
+    "lastCallHour": "2026-12-10T21"
   }
 }

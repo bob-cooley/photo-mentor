@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-10T20:01:58.292994+00:00",
-  "text": "ConocoPhillips fell 0.55% today as global oil prices remained volatile and geopolitical tensions kept crude markets unsettled. The gap between U.S. oil ($84.21/barrel) and world oil ($101.36/barrel) is unusually wide\u2014more than $17 apart\u2014reflecting regional supply disruptions and uncertainty around Iran sanctions and Middle East conflicts. While oil prices alone don't fully explain today's modest decline, the lack of a clear upside catalyst amid these tensions appears to have weighed on the stock after it rose yesterday.\n\nThe past week's selloff reflects a broader drift lower as geopolitical drama (Houthi strikes on Saudi Arabia, Iran nuclear concerns, Venezuela deal uncertainty) fails to lift crude enough to sustain energy stocks. The fact that Wall Street debate has shifted toward whether oil can even reach $60/barrel suggests some investors are betting on longer-term oversupply, which would eventually pressure refiner and producer margins even if near-term headlines remain volatile.",
+  "fetchedAt": "2026-12-10T21:01:05.904303+00:00",
+  "text": "ConocoPhillips fell 0.73% today as oil prices weakened, with US crude dropping to $84.21 per barrel\u2014the lowest level in this recent stretch. The stock has been sliding over the past week despite persistent geopolitical tensions (Houthi attacks on Saudi infrastructure, Trump's commitment to maintain a military presence over Iran's nuclear program) that might otherwise support energy prices. The disconnect suggests that broader oil market sentiment\u2014possibly concerns about global demand or oversupply\u2014is outweighing the support from supply-side risks.\n\nThe gap between US oil ($84.21) and world oil ($101.36) is unusually wide, which can constrain returns for US-focused refiners and producers. This pricing disconnect, combined with flat two-week performance despite headline geopolitical drama, points to a market more focused on demand fundamentals than crisis premium right now.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 92,
-    "inputTokens": 80788,
-    "outputTokens": 20683,
-    "estimatedCostUsd": 0.184203,
-    "lastCallHour": "2026-12-10T20"
+    "callsThisMonth": 93,
+    "inputTokens": 81660,
+    "outputTokens": 20876,
+    "estimatedCostUsd": 0.18604,
+    "lastCallHour": "2026-12-10T21"
   }
 }
