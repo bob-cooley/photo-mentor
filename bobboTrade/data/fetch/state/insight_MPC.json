@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-10T18:02:24.706336+00:00",
-  "text": "Marathon Petroleum fell 1.84% today, breaking a two-week winning streak that had gained 3.72%. The decline follows a sharp drop yesterday and comes as U.S. crude oil prices sit at $84.21 per barrel\u2014notably lower than the global price of $101.36\u2014while refineries operate at near-peak capacity (97.7%). With domestic oil priced below world levels and gasoline inventories elevated, the refining margin that Marathon depends on has narrowed, squeezing profitability even as the company runs full.\n\nThe broader context is mixed: geopolitical tensions in the Middle East\u2014Houthi strikes on Saudi Arabia, attacks near the Strait of Hormuz, and Trump administration focus on Iran nuclear concerns\u2014have kept global oil prices elevated, but U.S. supply pressures and ample storage have kept domestic crude cheap by comparison. This spread between world and U.S. oil typically benefits refiners, but only if they can sell refined products at correspondingly higher margins; the recent inventory builds suggest they're struggling to do so.",
+  "fetchedAt": "2026-12-10T19:01:57.782202+00:00",
+  "text": "Marathon Petroleum fell 2.3% today to $357.46, extending a sharp four-day decline from $376 that wiped out most of this month's gains. The drop comes as crude oil prices have diverged sharply\u2014U.S. oil sits at $84 per barrel while global oil trades at $101, a spread that typically squeezes refiner profits since refineries buy crude at global prices but sell products into a weaker U.S. market. Refineries are running at 97.7% capacity, near maximum, which limits pricing power when demand softens or supply pressure builds.\n\nThe recent geopolitical headlines\u2014escalating Houthi strikes on Saudi Arabia, tighter Iran sanctions, and ongoing Middle East tensions\u2014have actually pushed global oil prices higher, but that's widening the gap against U.S. oil rather than lifting both evenly. This split matters for Marathon: when the global-to-U.S. price gap widens, the profit margin on refining narrows, even though headline oil news sounds bullish.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 90,
-    "inputTokens": 84627,
-    "outputTokens": 20613,
-    "estimatedCostUsd": 0.187692,
-    "lastCallHour": "2026-12-10T18"
+    "callsThisMonth": 91,
+    "inputTokens": 85559,
+    "outputTokens": 20844,
+    "estimatedCostUsd": 0.189779,
+    "lastCallHour": "2026-12-10T19"
   }
 }

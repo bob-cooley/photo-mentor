@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-10T18:01:48.741481+00:00",
-  "text": "ConocoPhillips fell nearly flat today despite significant geopolitical tension in the Middle East and the Persian Gulf. The move is minimal and doesn't clearly reflect the day's news, but the broader context shows mixed signals: the company faces support from escalating conflict (which typically boosts oil prices and refiner margins), yet the global Brent crude price at $101 remains moderately elevated while U.S. crude sits at $84\u2014a wide gap that can compress refinery profitability if demand weakens or supply pressures ease.\n\nOver two weeks the stock is up slightly despite multiple headlines about Iranian sanctions, Houthi attacks on Saudi targets, and threats to shipping through the Strait of Hormuz. These geopolitical risks have historically lifted energy stocks by tightening supply and raising risk premiums, but the modest gain suggests investors are pricing in that any spike in tensions may already be reflected in current oil valuations, or they're waiting to see whether U.S. military posturing translates into sustained action.",
+  "fetchedAt": "2026-12-10T19:01:18.045921+00:00",
+  "text": "COP fell 0.4% today to $135.57, extending a gradual decline over the past week. The modest drop likely reflects mixed signals in the oil market: while geopolitical tensions in the Middle East (Houthi strikes on Saudi Arabia, U.S. commitment to countering Iran) typically support crude prices, U.S. oil sits at $84 per barrel against a global price of $101\u2014a significant spread that suggests abundant domestic supply and muted demand. That disconnect has weighed on refiner and producer stocks, even as geopolitical risk premiums support global benchmarks.\n\nThe broader energy market is also caught between competing narratives: administration focus on Iran sanctions and military posture should theoretically support oil prices, but recent commentary from Wall Street voices skeptical of higher oil prices\u2014and chatter about AI buildout driving different energy plays\u2014may be tempering investor conviction in traditional oil stocks right now.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 90,
-    "inputTokens": 79044,
-    "outputTokens": 20265,
-    "estimatedCostUsd": 0.180369,
-    "lastCallHour": "2026-12-10T18"
+    "callsThisMonth": 91,
+    "inputTokens": 79916,
+    "outputTokens": 20465,
+    "estimatedCostUsd": 0.182241,
+    "lastCallHour": "2026-12-10T19"
   }
 }
