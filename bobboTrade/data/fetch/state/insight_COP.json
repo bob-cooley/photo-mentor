@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-10T16:01:27.892640+00:00",
-  "text": "ConocoPhillips fell 0.82% today to $135, continuing a gradual slide over the past week. The decline reflects tension between two opposing forces: Middle East geopolitical risk (Houthi strikes on Saudi infrastructure, Iranian nuclear concerns, and attacks on shipping in the Strait of Hormuz) would normally support oil prices, but U.S. crude has weakened to $84.21 per barrel while global oil sits at $101.36\u2014a widening gap that signals the market is pricing in either softer U.S. demand or expectations that Middle East tensions won't severely disrupt supply flows. For a large integrated oil company like ConocoPhillips, that narrower margin between U.S. and global oil prices, combined with moderating crude overall, leaves less upside momentum.\n\nThe geopolitical premium that traders and commodity firms have been riding is real (Trafigura just paid $8 billion partly on Iran-related gains), but it hasn't been enough to lift the stock, suggesting investors are skeptical that regional unrest will translate into sustained crude rallies or that the company will capture outsized returns from current volatility.",
+  "fetchedAt": "2026-12-10T17:01:11.022973+00:00",
+  "text": "ConocoPhillips fell 0.45% today to $135.51, continuing a drift downward over the past week despite the company facing no obvious negative news. The backdrop of geopolitical tensions\u2014Houthi strikes on Saudi infrastructure, Iranian nuclear concerns keeping U.S. troops in the region, and threats to shipping in the Strait of Hormuz\u2014would normally support oil prices and energy stocks. However, U.S. crude (WTI) is trading at $84.21 per barrel, well below the global price of $101.36, which suggests ample supply domestically and may be capping gains for U.S.-based oil producers.\n\nThe divergence between U.S. and global oil prices is the key headwind here. Even with Middle East tensions real and ongoing, the domestic crude glut keeps U.S. refiners and producers from benefiting as much as international peers would. ConocoPhillips operates primarily in the U.S. and Alaska, so it captures less upside from the geopolitical premium that's supporting Brent crude at over $101 a barrel.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 88,
-    "inputTokens": 77240,
-    "outputTokens": 19799,
-    "estimatedCostUsd": 0.176235,
-    "lastCallHour": "2026-12-10T16"
+    "callsThisMonth": 89,
+    "inputTokens": 78142,
+    "outputTokens": 20044,
+    "estimatedCostUsd": 0.178362,
+    "lastCallHour": "2026-12-10T17"
   }
 }

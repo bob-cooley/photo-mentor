@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-10T16:02:33.159186+00:00",
-  "text": "Marathon Petroleum fell 2.1% today after losing over $17 a barrel in the past three trading days\u2014a sharp reversal from last week's gains. The decline tracks closely with broader oil price weakness: U.S. crude dropped from the mid-$90s to $84.21, while the company remains exposed to refining margins that compress when oil prices fall faster than refined product prices can follow. Despite refineries running at 97.7% utilization (near full capacity), there's no pricing power when the raw material gets cheaper; the company's stock tends to move with both crude prices and the margins available to convert oil into gasoline and diesel.\n\nGeopolitical risk premiums that briefly supported oil prices earlier this week\u2014Iran tensions, Houthi attacks on Saudi infrastructure, and shipping threats in the Strait of Hormuz\u2014have apparently eased from traders' near-term outlook. Even with these risks still present, the market appears to have already priced them in, leaving crude vulnerable to demand concerns or the perception that supplies are adequate despite global tensions.",
+  "fetchedAt": "2026-12-10T17:01:46.428002+00:00",
+  "text": "Marathon Petroleum fell 1.9% today, closing at $358.95, continuing a sharp three-day decline from $376.21 on December 4th. The selloff coincides with U.S. oil prices dropping to $84.21 per barrel\u2014the lowest point in this two-week window\u2014even as refineries run at near-peak capacity (97.7%) and global oil sits at a $17-per-barrel premium. The geopolitical risks that have dominated recent headlines (Iran nuclear tensions, Houthi attacks, Strait of Hormuz incidents) haven't triggered the sustained oil rally that might have supported refinery profits; instead, U.S. crude is trading weaker, which pressures refining margins.\n\nThe broader picture is that refinery stocks like Marathon have been caught between two opposing forces: supply-chain stress in the Middle East and tighter global oil markets (Brent at $101) supporting higher crude costs, but simultaneous softness in U.S. domestic crude and rising crude inventories (691.6 million barrels) dampening margin expansion. The company's stock performance over two weeks (+3.66%) masks the sharp recent reversal, suggesting investors may be taking profits after the initial geopolitical premium faded as actual oil prices failed to sustain a rally.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 88,
-    "inputTokens": 82703,
-    "outputTokens": 20092,
-    "estimatedCostUsd": 0.183163,
-    "lastCallHour": "2026-12-10T16"
+    "callsThisMonth": 89,
+    "inputTokens": 83665,
+    "outputTokens": 20379,
+    "estimatedCostUsd": 0.18556,
+    "lastCallHour": "2026-12-10T17"
   }
 }
