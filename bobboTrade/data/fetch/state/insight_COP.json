@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-10T13:01:47.999099+00:00",
-  "text": "ConocoPhillips fell 0.46% today to $136.12, continuing a decline that started two days ago from $140.68. The drop comes despite geopolitical tensions that typically support oil prices: Houthi attacks on Saudi Arabia, threats to Iran's nuclear program, and escalating risks in the Strait of Hormuz have all made headlines in the past 48 hours. These events would normally push crude prices higher, yet U.S. oil has stayed relatively flat around $84 per barrel while the global price sits at $101\u2014suggesting the market isn't pricing in a major supply disruption from the Middle East right now.\n\nThe gap between world oil ($101) and U.S. oil ($84) is unusually wide, which may be weighing on a U.S.-focused driller like ConocoPhillips. This spread often widens when the market sees Middle Eastern supply as secure or when demand concerns outweigh geopolitical risk. While the administration's efforts to protect U.S. oil interests in Venezuela and maintain Iran sanctions could benefit American producers longer-term, today's price action suggests investors aren't yet convinced these moves will translate into higher crude prices in the near term.",
+  "fetchedAt": "2026-12-10T14:01:40.464668+00:00",
+  "text": "ConocoPhillips fell slightly today as oil prices remained under pressure, with U.S. crude trading at $84.21 per barrel\u2014notably lower than the global benchmark at $101.36. The stock has drifted down over the past week despite modest gains two weeks ago, tracking weakness in oil markets even as geopolitical risks simmer in the Middle East and around Iran's nuclear program.\n\nThe gap between U.S. and world oil prices suggests the broader market is pricing in enough supply concerns from Middle East tensions (Houthi attacks, Iran sanctions, potential Strait of Hormuz disruptions) to keep global oil elevated, but U.S. crude remains softer\u2014the kind of environment where large integrated oil producers like ConocoPhillips see less immediate upside despite headline geopolitical risk.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 85,
-    "inputTokens": 74533,
-    "outputTokens": 19075,
-    "estimatedCostUsd": 0.169908,
-    "lastCallHour": "2026-12-10T13"
+    "callsThisMonth": 86,
+    "inputTokens": 75436,
+    "outputTokens": 19254,
+    "estimatedCostUsd": 0.171706,
+    "lastCallHour": "2026-12-10T14"
   }
 }

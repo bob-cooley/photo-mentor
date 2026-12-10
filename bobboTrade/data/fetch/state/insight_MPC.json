@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-10T13:02:38.456406+00:00",
-  "text": "Marathon Petroleum gained about 1% today, recovering slightly after a sharp 1.6% drop on December 8th. The bounce follows escalating geopolitical tensions in the Middle East\u2014a Houthi strike on Saudi Arabia and an LNG tanker attack in the Strait of Hormuz\u2014which typically tighten oil supply concerns and support refiner margins. U.S. crude is trading at $84 per barrel while global crude sits at $101, and U.S. refineries are running at 97.7% capacity, suggesting strong operational demand even as the company absorbed recent headlines about military posturing toward Iran.\n\nThe two-week 3% gain reflects the market's pricing in of geopolitical risk premium. Tightening oil markets and elevated global prices relative to U.S. prices can favor refiners who process domestically sourced crude, though the recent volatility suggests investors remain uncertain about how far Middle East tensions will escalate and whether they will actually disrupt supply flows.",
+  "fetchedAt": "2026-12-10T14:02:29.028082+00:00",
+  "text": "Marathon Petroleum stock ticked up slightly today after three days of sharp losses that wiped out most of the company's two-week gains. The stock has recovered a bit from yesterday's $362 close, but it's still down about $13 from last Tuesday, reflecting broader concern about geopolitical risk in the Middle East\u2014Houthi attacks on Saudi infrastructure and rising tensions around Iran have unsettled energy markets even as U.S. oil refineries run near full capacity at 97.7%.\n\nThe real tension for a U.S. refiner right now is the gap between domestic and global oil prices: West Texas crude is trading at $84, but Brent (the global benchmark) sits at $101, a spread driven entirely by geopolitical premium from Middle East conflict risk. For Marathon, tighter global supplies and higher global prices are theoretically good for margins, but the uncertainty itself\u2014with talk of potential military escalation in the Strait of Hormuz and Venezuelan oil policy in flux\u2014appears to be spooking investors more than any near-term windfall can compensate for.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 85,
-    "inputTokens": 79815,
-    "outputTokens": 19354,
-    "estimatedCostUsd": 0.176585,
-    "lastCallHour": "2026-12-10T13"
+    "callsThisMonth": 86,
+    "inputTokens": 80779,
+    "outputTokens": 19591,
+    "estimatedCostUsd": 0.178734,
+    "lastCallHour": "2026-12-10T14"
   }
 }
