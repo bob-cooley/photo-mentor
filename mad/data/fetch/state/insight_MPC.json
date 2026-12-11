@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-04T06:18:57.095417+00:00",
-  "text": "Marathon Petroleum fell 0.78% today to close at $375.78, pulling back after a four-day rally that took the stock from $346 to nearly $380. The decline came as oil prices softened slightly (US crude at $86.72, down from the $90+ range that fueled the recent run-up) and amid broader uncertainty about geopolitical tensions in the Middle East\u2014Iran threatened regional retaliation if its energy sites are targeted, which creates unpredictability for refinery margins and crude supply flows that refiners like Marathon depend on.\n\nThe refining environment remains solid with refineries running at 97.8% capacity, but the recent string of pro-oil headlines (Trump's permit reform law, signals to unblock oil and gas projects) may have already priced in some upside earlier this week. Today's pullback looks more like profit-taking after a sharp four-day gain than a fundamental shift in the refining or energy backdrop.",
+  "fetchedAt": "2026-12-11T05:32:20.662849+00:00",
+  "text": "Marathon Petroleum stock fell 2.1% today, extending a sharp decline from earlier in the week. The drop tracks a broader slide in oil prices driven by news that the U.S. House is advancing a resolution to halt the Iran conflict, which raised hopes for de-escalation and took pressure off energy markets. When geopolitical risk recedes, crude prices typically fall\u2014and refiners like Marathon feel that squeeze because lower oil costs can compress their margins if they're not fully hedged.\n\nThe sell-off fits a larger pattern this week: the stock is down roughly 4.4% from its early December peak, while U.S. crude has fallen from the mid-80s range. Refineries are running at high capacity (97.7%), and gasoline and diesel inventories are substantial, meaning there's less scarcity to support prices and margins. The disconnect between U.S. oil (now $84/barrel) and world oil ($101/barrel) also suggests weakening domestic demand relative to global supply.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 4,
-    "inputTokens": 3592,
-    "outputTokens": 810,
-    "estimatedCostUsd": 0.007642,
-    "lastCallHour": "2026-12-04T06"
+    "callsThisMonth": 5,
+    "inputTokens": 4502,
+    "outputTokens": 1030,
+    "estimatedCostUsd": 0.009652,
+    "lastCallHour": "2026-12-11T05"
   }
 }

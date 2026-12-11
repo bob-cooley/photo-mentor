@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-04T06:18:45.804778+00:00",
-  "text": "ConocoPhillips fell 2.3% today after climbing steadily over the prior three trading days to hit $140.67. The drop came as oil prices softened\u2014U.S. crude slipped to $86.72 per barrel today\u2014and follows a day of mixed energy headlines on December 3rd. While Trump's permit reform law signed that day was generally bullish for oil and gas developers, Iran's threat to target regional energy infrastructure if hit, combined with reports of Iranian oil slipping past U.S. blockades, likely weighed on crude prices and energy stocks as traders recalculated supply-disruption risk.\n\nThe sell-off also reflects a minor profit-taking moment after a sharp three-day rally. The stock had climbed nearly $5 from November 25 to December 2, so a pullback of this size is a normal consolidation before the next leg of a move, especially as broader oil sentiment remains mixed between structural tailwinds (faster permitting for energy projects) and near-term headwinds (softer prices and geopolitical uncertainty in the Middle East).",
+  "fetchedAt": "2026-12-11T05:32:08.803821+00:00",
+  "text": "ConocoPhillips fell 0.68% today as oil prices slid on easing geopolitical tensions. News over the past two days\u2014particularly a House resolution moving forward to halt further Iran conflict and signals of potential de-escalation between the U.S. and Israel\u2014sparked a sell-off in crude, with global oil prices dropping from recent highs. When oil gets cheaper, the revenue and profit outlook for oil producers like ConocoPhillips contracts, which is why the stock moved down despite only a modest daily decline.\n\nThe move fits a broader pattern: over the past week, ConocoPhillips has drifted lower as market attention shifted from supply concerns to hopes of reduced Middle East tension. The gap between U.S. oil ($84.21/barrel) and world prices ($101.36/barrel) remains wide, but that spread alone hasn't prevented the stock from sliding as investors repriced their view of longer-term demand and geopolitical risk.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 4,
-    "inputTokens": 3344,
-    "outputTokens": 932,
-    "estimatedCostUsd": 0.008004,
-    "lastCallHour": "2026-12-04T06"
+    "callsThisMonth": 5,
+    "inputTokens": 4192,
+    "outputTokens": 1145,
+    "estimatedCostUsd": 0.009917,
+    "lastCallHour": "2026-12-11T05"
   }
 }
