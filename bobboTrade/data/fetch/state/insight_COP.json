@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-11T05:29:23.496568+00:00",
-  "text": "ConocoPhillips fell 0.67% today as oil prices slid on signs that geopolitical tensions with Iran may be easing. A House resolution to halt an Iran war advanced, and political shifts in the U.S. and Israel sparked hopes for de-escalation\u2014news that sent crude prices lower. When global oil prices drop, refiners and producers like ConocoPhillips see less revenue per barrel, putting pressure on the stock even though the broader energy sector is mixed.\n\nThe decline fits a recent downward trend: the stock has lost about 1.4% over the past week. Notably, there's a wide gap between U.S. crude ($84.21/barrel) and global prices ($101.36/barrel), which may reflect some insulation for domestic producers, but the direction of oil futures\u2014not just the spread\u2014drives investor sentiment for large integrated companies with global exposure.",
+  "fetchedAt": "2026-12-11T07:33:53.379549+00:00",
+  "text": "ConocoPhillips slipped 0.68% today as oil prices declined on optimism about de-escalation in the Iran conflict. The House advanced a resolution to halt Iran war measures, and political shifts raised hopes of reducing Middle East tensions\u2014typically bearish for oil markets since it eases supply concerns. With U.S. crude at $84.21 a barrel, down from earlier levels, energy stocks across the sector felt pressure.\n\nThe stock has drifted lower over the past week despite holding relatively steady two weeks ago, reflecting the broader uncertainty around geopolitical risk premiums in oil pricing. The wide gap between U.S. oil ($84) and global oil ($101) also suggests traders are pricing in softer demand or supply relief expectations going forward.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 94,
-    "inputTokens": 82508,
-    "outputTokens": 21073,
-    "estimatedCostUsd": 0.187873,
-    "lastCallHour": "2026-12-11T05"
+    "callsThisMonth": 95,
+    "inputTokens": 83356,
+    "outputTokens": 21239,
+    "estimatedCostUsd": 0.189551,
+    "lastCallHour": "2026-12-11T07"
   }
 }
