@@ -428,6 +428,19 @@ z=Math.max(0.75,Math.min(1,z));if(z<1)d.style.zoom=z})();
   var GAL_DRIFT_SPEED = 120;     // px per second while the mouse moves over the sublinks
   var GAL_DRIFT_HOLD_MS = 80;    // drift stops this long after the mouse stops
 
+  /* "docu" dropdown (2026-12-11): a vertical list under the "docu" sublink. IO200's menu has only
+     one sub level (cms_links.sub is a yes/no field), so these links live here instead of in the
+     IO200 menu. "#" = placeholder until the galleries exist (initNavFade cancels those clicks).
+     Desktop: opens on hover over "docu" (or tap / keyboard focus) once the sublinks have settled,
+     freezes the sublink drift while open, closes on leaving "docu" and its list or right away on
+     hovering another sublink. Phone: always shown under "docu" once galleries is opened. */
+  var DOCU_LINKS = [
+    { label: "docu nyc", href: "#" },
+    { label: "orfanatos", href: "#" }
+  ];
+  var DOCU_OPEN_DELAY_MS = 100;
+  var DOCU_CLOSE_DELAY_MS = 300;
+
   function easeOutCubic(t) {
     return 1 - Math.pow(1 - t, 3);
   }
@@ -458,6 +471,34 @@ z=Math.max(0.75,Math.min(1,z));if(z<1)d.style.zoom=z})();
     var items = sub.querySelectorAll(":scope > li");
     if (!items.length) return;
 
+    // build the "docu" dropdown inside its sublink (all widths; CSS styles desktop and phone)
+    var docuLi = null, docuLink = null;
+    Array.prototype.forEach.call(items, function (it) {
+      var a = it.querySelector(":scope > .nav-item-title");
+      if (a && a.textContent.trim().toLowerCase() === "docu") {
+        docuLi = it;
+        docuLink = a;
+      }
+    });
+    if (docuLi && !docuLi.querySelector(":scope > ul")) {
+      var dd = document.createElement("ul");
+      dd.className = "level-2 gal-docu-menu";
+      DOCU_LINKS.forEach(function (d) {
+        var dli = document.createElement("li");
+        var da = document.createElement("a");
+        da.className = "nav-item-title";
+        da.href = d.href;
+        da.textContent = d.label;
+        dli.appendChild(da);
+        dd.appendChild(dli);
+      });
+      docuLi.classList.add("has-docu-menu");
+      docuLi.appendChild(dd);
+      docuLink.setAttribute("aria-haspopup", "true");
+      docuLink.setAttribute("aria-expanded", "false");
+    }
+    var docuOpen = false, docuOpenTimer = 0, docuCloseTimer = 0;
+
     var desktop = window.matchMedia("(min-width: 1000px)");
     var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     var phase = "closed";      // closed | opening | open | closing
@@ -471,6 +512,17 @@ z=Math.max(0.75,Math.min(1,z));if(z<1)d.style.zoom=z})();
     var openTimer = 0, closeTimer = 0;
     var lastPointer = "mouse";
     var driftDir = 0, driftLastMove = 0, driftLastX = null, lastFrame = 0;
+
+    function docuSet(on) {
+      window.clearTimeout(docuOpenTimer);
+      window.clearTimeout(docuCloseTimer);
+      if (!docuLi || docuOpen === on) return;
+      if (on && (phase !== "open" || !desktop.matches)) return;
+      docuOpen = on;
+      docuLi.classList.toggle("docu-open", on);
+      header.classList.toggle("gal-docu-open", on);
+      docuLink.setAttribute("aria-expanded", on ? "true" : "false");
+    }
 
     function write() {
       header.style.setProperty("--gal-rise", rise.toFixed(4));
@@ -533,7 +585,7 @@ z=Math.max(0.75,Math.min(1,z));if(z<1)d.style.zoom=z})();
         }
       });
       // drift: fixed speed, opposite to the mouse, only while the menu is fully open
-      if (phase === "open" && !tweens.x && driftDir && now - driftLastMove < GAL_DRIFT_HOLD_MS) {
+      if (phase === "open" && !docuOpen && !tweens.x && driftDir && now - driftLastMove < GAL_DRIFT_HOLD_MS) {
         x = Math.max(0, Math.min(driftMax, x + driftDir * GAL_DRIFT_SPEED * dt));
         busy = true;
       }
@@ -576,6 +628,8 @@ z=Math.max(0.75,Math.min(1,z));if(z<1)d.style.zoom=z})();
       if (phase !== "opening") return;
       phase = "open";
       header.classList.add("gal-note-shown");
+      // the pointer (or keyboard focus) reached "docu" while the sublinks were still sliding in
+      if (docuLi && (docuLi.matches(":hover") || docuLi.contains(document.activeElement))) docuSet(true);
     }
 
     function close(instant) {
@@ -583,6 +637,7 @@ z=Math.max(0.75,Math.min(1,z));if(z<1)d.style.zoom=z})();
       window.clearTimeout(closeTimer);
       if (phase === "closed" || phase === "closing") return;
       phase = "closing";
+      docuSet(false);
       header.classList.remove("gal-note-shown", "gal-open");
       if (instant || reduced || !desktop.matches) {
         tweens = {};
@@ -647,6 +702,50 @@ z=Math.max(0.75,Math.min(1,z));if(z<1)d.style.zoom=z})();
       driftDir = 0;
     });
 
+    // ---- "docu" dropdown: hover ----
+    if (docuLi) {
+      docuLi.addEventListener("pointerenter", function (e) {
+        if ((e.pointerType || "mouse") !== "mouse" || !desktop.matches) return;
+        window.clearTimeout(docuCloseTimer);
+        if (docuOpen) return;
+        window.clearTimeout(docuOpenTimer);
+        docuOpenTimer = window.setTimeout(function () { docuSet(true); }, DOCU_OPEN_DELAY_MS);
+      });
+      docuLi.addEventListener("pointerleave", function (e) {
+        if ((e.pointerType || "mouse") !== "mouse") return;
+        window.clearTimeout(docuOpenTimer);
+        if (!docuOpen) return;
+        window.clearTimeout(docuCloseTimer);
+        docuCloseTimer = window.setTimeout(function () { docuSet(false); }, DOCU_CLOSE_DELAY_MS);
+      });
+      // hovering another sublink closes it right away
+      Array.prototype.forEach.call(items, function (it) {
+        if (it === docuLi) return;
+        it.addEventListener("pointerenter", function (e) {
+          if ((e.pointerType || "mouse") === "mouse") docuSet(false);
+        });
+      });
+      // keyboard
+      docuLi.addEventListener("focusin", function (e) {
+        var visible = false;
+        try { visible = e.target.matches(":focus-visible"); } catch (err) { visible = false; }
+        if (visible) docuSet(true);
+      });
+      docuLi.addEventListener("focusout", function (e) {
+        if (e.relatedTarget && docuLi.contains(e.relatedTarget)) return;
+        docuSet(false);
+      });
+    }
+
+    // ---- phone hamburger: tap "galleries" reveals its sublinks and the note ----
+    document.addEventListener("click", function (e) {
+      if (desktop.matches) return;
+      if (!e.target.closest || e.target.closest(".nav-item-title") !== link) return;
+      var on = !li.classList.contains("gal-phone-open");
+      li.classList.toggle("gal-phone-open", on);
+      link.setAttribute("aria-expanded", on ? "true" : "false");
+    }, true);
+
     // ---- touch: tap "galleries" toggles; tap elsewhere closes ----
     // document capture runs before initNavFade's header listener, which cancels the click itself
     document.addEventListener("pointerdown", function (e) {
@@ -655,7 +754,13 @@ z=Math.max(0.75,Math.min(1,z));if(z<1)d.style.zoom=z})();
     }, true);
     document.addEventListener("click", function (e) {
       if (lastPointer === "mouse" || !desktop.matches) return;
-      if (!e.target.closest || e.target.closest(".nav-item-title") !== link) return;
+      var tapped = e.target.closest ? e.target.closest(".nav-item-title") : null;
+      if (docuLink && tapped === docuLink) {  // tap "docu" toggles its dropdown
+        docuSet(!docuOpen);
+        return;
+      }
+      if (docuOpen && !docuLi.contains(e.target)) docuSet(false);
+      if (tapped !== link) return;
       if (phase === "open" || phase === "opening") close(false); else open();
     }, true);
 
@@ -674,6 +779,9 @@ z=Math.max(0.75,Math.min(1,z));if(z<1)d.style.zoom=z})();
     // ---- layout changes: snap closed (positions depend on width and zoom) ----
     function reset() {
       close(true);
+      docuSet(false);
+      li.classList.remove("gal-phone-open");
+      link.removeAttribute("aria-expanded");
       tweens = {};
       rise = 0;
       x = 0;

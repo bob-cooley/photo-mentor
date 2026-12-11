@@ -328,11 +328,12 @@ header nav .nav-galleries-note a:focus-visible{color:#00968A;}
   /* "galleries" stays teal (the hover color) while the submenu is open */
   header.has-gal-sub.gal-open nav > ul.primary > li.has-galleries-note > .nav-item-title{color:#00968A;}
 
-  /* "coming soon" note: now under the sublink row, same 11px gap it had under "galleries",
-     right edge still aligned with "galleries" (--gal-note-right, measured by injections.js) */
+  /* "coming soon" note: under the sublink row, right edge still aligned with "galleries"
+     (--gal-note-right, measured by injections.js). Moved down 2026-12-11 so the "docu"
+     dropdown (bottom ~100% + 88px) never overlaps it; ~28px gap. */
   header.has-gal-sub nav > ul > li.has-galleries-note > .nav-galleries-note{
     display:none;
-    top:calc(100% + 22px);  /* sublink row bottom (100% - 22px + 33px line) + 11px */
+    top:calc(100% + 132px);
     right:var(--gal-note-right, 0px);
     margin-top:0;
   }
@@ -373,6 +374,106 @@ header nav .nav-galleries-note a:focus-visible{color:#00968A;}
     color:#007A70;
   }
 }
+
+/* "docu" dropdown (2026-12-11), built by injections.js (DOCU_LINKS). A vertical list under the
+   "docu" sublink, in a shaded box so the smaller type stands out: Courier Prime 18px (sublinks
+   are 22px), #999999 on #222222 (5.6:1 contrast), teal on hover. Desktop: hidden until
+   li.docu-open, short fade and 4px slide down. Phone: always shown under "docu" once
+   "galleries" is tapped open (li.gal-phone-open). */
+@media (min-width:1000px){
+  /* the sublink row clips sideways only, so the dropdown can hang below it */
+  @supports (overflow:clip){
+    html body header.has-gal-sub nav > ul.primary > li > ul.level-1{overflow-x:clip;overflow-y:visible;}
+  }
+  html body header.has-gal-sub nav > ul.primary > li > ul.level-1 > li.has-docu-menu{position:relative;}
+  html body header.has-gal-sub nav ul.level-1 > li > ul.gal-docu-menu{
+    display:block;
+    position:absolute;
+    top:calc(100% + 6px);
+    left:-14px;             /* = padding-left, so the text lines up with "docu" */
+    z-index:30;
+    margin:0;
+    padding:6px 14px;
+    list-style:none;
+    white-space:nowrap;
+    background:#222222;
+    border-radius:4px;
+    box-shadow:none;
+    pointer-events:auto;
+    visibility:hidden;
+    opacity:0;
+    transform:translateY(-4px);
+    transition:opacity 180ms ease-out, transform 180ms ease-out, visibility 0s linear 180ms;
+  }
+  html body header.has-gal-sub nav ul.level-1 > li.docu-open > ul.gal-docu-menu{
+    visibility:visible;
+    opacity:1;
+    transform:none;
+    transition:opacity 180ms ease-out, transform 180ms ease-out, visibility 0s;
+  }
+  /* invisible bridge over the 6px gap so the list stays open while the pointer moves down */
+  html body header.has-gal-sub nav ul.level-1 > li > ul.gal-docu-menu::before{
+    content:"";
+    position:absolute;
+    left:0;
+    right:0;
+    top:-8px;
+    height:8px;
+  }
+  html body header.has-gal-sub nav ul.gal-docu-menu > li{
+    display:block;
+    position:static;
+    padding:0;
+    line-height:1.6;
+  }
+  /* "docu" stays teal while its list is open */
+  html body header.has-gal-sub nav ul.level-1 > li.docu-open > .nav-item-title{color:#00968A;}
+}
+html body header nav ul.gal-docu-menu > li > .nav-item-title{
+  display:inline;
+  padding:0;
+  font-family:"Courier Prime", "Courier New", Courier, monospace;
+  font-size:18px;
+  font-weight:400;
+  letter-spacing:-0.04em;
+  line-height:1.6;
+  text-transform:lowercase;
+  text-decoration:none;
+  color:#999999;
+  background:none;
+}
+html body header nav ul.gal-docu-menu > li > .nav-item-title:hover,
+html body header nav ul.gal-docu-menu > li > .nav-item-title:focus-visible{color:#00968A;}
+@media (min-width:1000px) and (prefers-reduced-motion:reduce){
+  html body header.has-gal-sub nav ul.level-1 > li > ul.gal-docu-menu{transform:none;transition:none;}
+}
+@media (max-width:999px){
+  /* galleries' sublinks and note stay hidden until "galleries" is tapped */
+  html body header nav > ul.primary > li.has-galleries-note:not(.gal-phone-open) > ul.level-1,
+  html body header nav > ul.primary > li.has-galleries-note:not(.gal-phone-open) > .nav-galleries-note{display:none;}
+  html body header nav ul.level-1 > li > ul.gal-docu-menu{
+    display:block;
+    position:static;
+    width:max-content;
+    margin:2px auto 8px;
+    padding:4px 14px;
+    list-style:none;
+    background:#222222;
+    border-radius:4px;
+    box-shadow:none;
+    visibility:visible;
+    opacity:1;
+    transform:none;
+  }
+  html body header nav ul.gal-docu-menu > li{display:block;padding:0;}
+}
+/* light mode */
+html.theme-light body header nav ul.level-1 > li > ul.gal-docu-menu,
+html.theme-light body header.has-gal-sub nav ul.level-1 > li > ul.gal-docu-menu{background:#D9D9D9;}
+html.theme-light body header nav ul.gal-docu-menu > li > .nav-item-title{color:#555555;}
+html.theme-light body header nav ul.gal-docu-menu > li > .nav-item-title:hover,
+html.theme-light body header nav ul.gal-docu-menu > li > .nav-item-title:focus-visible,
+html.theme-light body header.has-gal-sub nav ul.level-1 > li.docu-open > .nav-item-title{color:#007A70;}
 
 /* Contact page: match Bio page's 900px reading width */
 main.template-contact div.custom-html,
