@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-11T07:33:53.379549+00:00",
-  "text": "ConocoPhillips slipped 0.68% today as oil prices declined on optimism about de-escalation in the Iran conflict. The House advanced a resolution to halt Iran war measures, and political shifts raised hopes of reducing Middle East tensions\u2014typically bearish for oil markets since it eases supply concerns. With U.S. crude at $84.21 a barrel, down from earlier levels, energy stocks across the sector felt pressure.\n\nThe stock has drifted lower over the past week despite holding relatively steady two weeks ago, reflecting the broader uncertainty around geopolitical risk premiums in oil pricing. The wide gap between U.S. oil ($84) and global oil ($101) also suggests traders are pricing in softer demand or supply relief expectations going forward.",
+  "fetchedAt": "2026-12-12T01:07:31.852090+00:00",
+  "text": "ConocoPhillips fell 5% today as crude oil prices plummeted to multi-month lows, driven by a broad tech sell-off and broader hopes for de-escalation in the Middle East conflict with Iran. The sharp drop in oil\u2014which fell 6% on the day\u2014directly pressures an oil major's profits, since the company's core business depends on selling crude at higher prices. US oil dropped to $84.21 per barrel, while geopolitical tensions that might have supported prices earlier this week have eased as political shifts in Washington and Israel suggest possible Iran war de-escalation.\n\nThe two-week decline of 6% reflects a shift in investor sentiment: earlier this week, fears of Middle East escalation and an Iranian naval blockade kept energy prices supported, but by Friday those fears had faded enough to let oil fall sharply. When geopolitical premiums come off crude prices and equities broadly sell off due to tech concerns and Federal Reserve hawkishness, integrated oil companies like ConocoPhillips\u2014which don't benefit from supply fears\u2014face downward pressure on both their stock multiple and their underlying commodity.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 95,
-    "inputTokens": 83356,
-    "outputTokens": 21239,
-    "estimatedCostUsd": 0.189551,
-    "lastCallHour": "2026-12-11T07"
+    "callsThisMonth": 96,
+    "inputTokens": 84188,
+    "outputTokens": 21488,
+    "estimatedCostUsd": 0.191628,
+    "lastCallHour": "2026-12-12T01"
   }
 }

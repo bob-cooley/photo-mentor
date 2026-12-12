@@ -1,7 +1,7 @@
 {
   "payload": {
     "ticker": "MPC",
-    "fetchedAt": "2026-12-10T13:02:04.696718+00:00",
+    "fetchedAt": "2026-12-12T01:07:48.381945+00:00",
     "source": "SEC XBRL company facts (data.sec.gov)",
     "currency": "USD",
     "current": {
@@ -11,7 +11,7 @@
       "perShare": 1.0,
       "exDate": null,
       "payDate": "2026-12-10",
-      "status": "upcoming"
+      "status": "paid"
     },
     "history": [
       {

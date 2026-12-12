@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-11T07:34:22.233919+00:00",
-  "text": "Marathon Petroleum fell 2.1% today as oil prices slid on easing geopolitical tension. News that the U.S. House advanced a resolution to halt the Iran conflict, combined with political shifts raising hopes of de-escalation, sent crude prices lower\u2014U.S. oil dropped to $84.21 a barrel. Refiners like Marathon profit when crude is expensive and plentiful relative to finished products like gasoline and diesel, so lower oil prices directly reduce refining margins and profitability.\n\nThe stock has been volatile over the past week, dropping sharply on December 8th and again today, as market sentiment around the Iran situation has shifted. U.S. refineries are running at 97.7% capacity with high product inventories (gasoline and diesel storage both elevated), leaving little room for the company to benefit from supply tightness\u2014so when crude prices fall on reduced geopolitical risk, the pressure on refining economics becomes harder to absorb.",
+  "fetchedAt": "2026-12-12T01:07:59.351060+00:00",
+  "text": "Marathon Petroleum fell 2.9% today as crude oil prices dropped sharply on Friday following political developments that raised hopes of de-escalation in the Iran conflict. Oil fell 6% on the day, and the stock has now lost about 3.4% over the past two weeks as geopolitical tensions that had supported higher prices began to ease. For a refiner like Marathon, lower crude prices reduce the value of inventory and can compress profit margins if refined product prices don't fall at the same pace.\n\nThe broader picture adds complexity: while crude is cheaper right now, the IEA also cut its 2027 oil supply forecast citing security risks and tanker attacks, which could support prices ahead. U.S. refineries are running at 97.7% capacity with strong fuel storage levels, suggesting the refining sector is well-supplied but tightly balanced \u2014 so any swing in crude volatility or geopolitical risk will move stocks like this one quickly.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 95,
-    "inputTokens": 89243,
-    "outputTokens": 21690,
-    "estimatedCostUsd": 0.197693,
-    "lastCallHour": "2026-12-11T07"
+    "callsThisMonth": 96,
+    "inputTokens": 90166,
+    "outputTokens": 21897,
+    "estimatedCostUsd": 0.199651,
+    "lastCallHour": "2026-12-12T01"
   }
 }

@@ -1,7 +1,7 @@
 {
   "payload": {
     "ticker": "MPC",
-    "fetchedAt": "2026-12-11T05:29:43.548353+00:00",
+    "fetchedAt": "2026-12-12T01:07:52.326256+00:00",
     "source": "finance.yahoo.com",
     "windowDays": 60,
     "status": "ok",
@@ -65,26 +65,6 @@
         "targetAction": "Raises",
         "targetFrom": 318.0,
         "targetTo": 518.0
-      },
-      {
-        "date": "2026-10-12",
-        "firm": "Barclays",
-        "kind": "maintained",
-        "fromGrade": "Overweight",
-        "toGrade": "Overweight",
-        "targetAction": "Raises",
-        "targetFrom": 321.0,
-        "targetTo": 488.0
-      },
-      {
-        "date": "2026-10-12",
-        "firm": "Evercore ISI Group",
-        "kind": "maintained",
-        "fromGrade": "In-Line",
-        "toGrade": "In-Line",
-        "targetAction": "Raises",
-        "targetFrom": 330.0,
-        "targetTo": 420.0
       }
     ]
   }
