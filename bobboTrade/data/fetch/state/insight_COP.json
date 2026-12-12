@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-12T01:07:31.852090+00:00",
-  "text": "ConocoPhillips fell 5% today as crude oil prices plummeted to multi-month lows, driven by a broad tech sell-off and broader hopes for de-escalation in the Middle East conflict with Iran. The sharp drop in oil\u2014which fell 6% on the day\u2014directly pressures an oil major's profits, since the company's core business depends on selling crude at higher prices. US oil dropped to $84.21 per barrel, while geopolitical tensions that might have supported prices earlier this week have eased as political shifts in Washington and Israel suggest possible Iran war de-escalation.\n\nThe two-week decline of 6% reflects a shift in investor sentiment: earlier this week, fears of Middle East escalation and an Iranian naval blockade kept energy prices supported, but by Friday those fears had faded enough to let oil fall sharply. When geopolitical premiums come off crude prices and equities broadly sell off due to tech concerns and Federal Reserve hawkishness, integrated oil companies like ConocoPhillips\u2014which don't benefit from supply fears\u2014face downward pressure on both their stock multiple and their underlying commodity.",
+  "fetchedAt": "2026-12-12T16:27:03.964334+00:00",
+  "text": "ConocoPhillips fell 5% today as oil prices collapsed to multi-month lows, driven by a tech-sector selloff that spooked global markets and reduced demand expectations. The broader weakness accelerated an already downward trend over the past week \u2014 the stock has lost 6% since early December. Oil itself dropped 6% on Friday as geopolitical tensions eased; the market now sees a lower chance of an Iran conflict escalating, which had been supporting prices.\n\nThe gap between U.S. crude ($84/barrel) and global oil ($101/barrel) suggests supply concerns remain, but investor focus has clearly shifted to near-term demand risks from the tech downturn and tighter monetary policy. For oil companies like this one, falling crude prices directly compress both revenue and margins, which is why the stock is moving in lockstep with the broader energy sell-off.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 96,
-    "inputTokens": 84188,
-    "outputTokens": 21488,
-    "estimatedCostUsd": 0.191628,
-    "lastCallHour": "2026-12-12T01"
+    "callsThisMonth": 97,
+    "inputTokens": 85023,
+    "outputTokens": 21680,
+    "estimatedCostUsd": 0.193423,
+    "lastCallHour": "2026-12-12T16"
   }
 }

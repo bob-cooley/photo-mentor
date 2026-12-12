@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-12T01:07:59.351060+00:00",
-  "text": "Marathon Petroleum fell 2.9% today as crude oil prices dropped sharply on Friday following political developments that raised hopes of de-escalation in the Iran conflict. Oil fell 6% on the day, and the stock has now lost about 3.4% over the past two weeks as geopolitical tensions that had supported higher prices began to ease. For a refiner like Marathon, lower crude prices reduce the value of inventory and can compress profit margins if refined product prices don't fall at the same pace.\n\nThe broader picture adds complexity: while crude is cheaper right now, the IEA also cut its 2027 oil supply forecast citing security risks and tanker attacks, which could support prices ahead. U.S. refineries are running at 97.7% capacity with strong fuel storage levels, suggesting the refining sector is well-supplied but tightly balanced \u2014 so any swing in crude volatility or geopolitical risk will move stocks like this one quickly.",
+  "fetchedAt": "2026-12-12T16:27:31.642436+00:00",
+  "text": "Marathon Petroleum's stock fell 2.9% today, extending a broader decline over the past week that's tracked closely with falling crude oil prices. Oil dropped 6% on Friday after political signals suggested possible de-escalation in the Iran conflict, reducing immediate geopolitical risk and easing supply concerns that had supported higher prices. That pullback in crude\u2014from the $101+ range toward $84 per barrel\u2014directly pressures refiner margins (the profit spread between crude input costs and refined product sales), which is the core driver of refiner stock performance.\n\nThe weakness has accumulated as mixed signals pile up: while the IEA cut its 2027 oil supply forecast citing tanker attacks and security risks, those same geopolitical fears are now receding in market pricing, leaving refiners caught between lower crude costs and uncertain demand. With refineries running at 97.7% capacity and storage levels stable, there's no operational distress here\u2014the stock move is purely about margin compression from cheaper oil.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 96,
-    "inputTokens": 90166,
-    "outputTokens": 21897,
-    "estimatedCostUsd": 0.199651,
-    "lastCallHour": "2026-12-12T01"
+    "callsThisMonth": 97,
+    "inputTokens": 91096,
+    "outputTokens": 22113,
+    "estimatedCostUsd": 0.201661,
+    "lastCallHour": "2026-12-12T16"
   }
 }
