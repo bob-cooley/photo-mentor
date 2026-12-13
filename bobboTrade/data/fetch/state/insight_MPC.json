@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-13T15:03:55.405025+00:00",
-  "text": "Marathon Petroleum stock fell 2.9% today, extending a broader slide over the past week, as oil prices remained under pressure from de-escalation hopes in the Middle East conflict. Crude oil has weakened significantly on sentiment that tensions with Iran may ease, which removes a supply-disruption premium that had been supporting prices \u2014 and refinery profits depend partly on the spread between crude costs and product prices. With U.S. oil at $84 and global crude at $101, that spread has tightened, and refineries running at nearly 98% capacity have less room to benefit from unexpected supply squeezes.\n\nThe near-term chart shows selling that started around December 4th and hasn't reversed, suggesting investors are pricing in a world where geopolitical risk to oil supply is falling. While storage levels remain relatively high and refineries are running flat-out, the market seems to be betting that crude will stay soft if the Iran situation stabilizes\u2014which would leave Marathon with lower feedstock costs but also less upside from crisis premiums.",
+  "fetchedAt": "2026-12-13T16:03:08.524474+00:00",
+  "text": "Marathon Petroleum's stock fell 2.9% today, extending a broader slide over the past week that's taken it down 8% from early December. The move reflects a sharp reversal in oil market sentiment: crude dropped 6% on Friday (December 11) when political developments in the U.S. and Israel sparked hopes that the Iran conflict might de-escalate, but those hopes have been shaken by reports on December 13 that Iranian tankers were hit by mines in the Strait of Hormuz. For a refiner like Marathon, lower oil prices cut into profits on crude processing, while geopolitical uncertainty around Middle East oil supply creates pricing volatility that investors dislike.\n\nThe underlying tension is real: refineries are running at 97.7% capacity with high inventory levels (691 million barrels of oil in storage), which suggests weak demand and downward pressure on margins. When oil prices fall, as they did with de-escalation hopes, refiners' cost of raw materials drops but so do the prices they can charge for fuel\u2014the net effect often hurts profitability. The tanker incidents in the Strait of Hormuz have renewed fears of supply disruption, but so far oil prices haven't recovered; the market appears skeptical that the conflict will truly escalate.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 101,
-    "inputTokens": 94788,
-    "outputTokens": 23039,
-    "estimatedCostUsd": 0.209983,
-    "lastCallHour": "2026-12-13T15"
+    "callsThisMonth": 102,
+    "inputTokens": 95717,
+    "outputTokens": 23319,
+    "estimatedCostUsd": 0.212312,
+    "lastCallHour": "2026-12-13T16"
   }
 }

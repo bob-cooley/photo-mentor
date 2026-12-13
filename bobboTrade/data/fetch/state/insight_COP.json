@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-13T15:03:13.110425+00:00",
-  "text": "ConocoPhillips fell 5% today, extending a sharp week-long decline that has wiped out $9 per share since December 4th. The immediate trigger appears to be yesterday's tech-driven selloff that sent oil prices plunging to multi-month lows \u2014 U.S. crude is now trading at $84 per barrel, down significantly from levels that supported the stock earlier this month. For an oil major like ConocoPhillips, lower crude prices directly erode both production revenue and the value of reserves in the ground.\n\nThe broader backdrop adds complexity: while geopolitical tensions in the Middle East (Iran claiming tanker incidents, U.S. naval operations) have created supply-risk premiums that briefly supported energy stocks, those haven't been strong enough to offset the macro headwinds of hawkish Fed policy and risk-off sentiment crushing equities and commodities alike. The gap between U.S. oil ($84) and world prices ($101) suggests some regional supply concerns remain, but global demand destruction from the tech downturn is clearly overwhelming any geopolitical support.",
+  "fetchedAt": "2026-12-13T16:02:42.413510+00:00",
+  "text": "ConocoPhillips fell 5% today, extending a sharp week-long decline that's now down 6% since December 4th. The immediate driver appears to be the tech-driven sell-off that hit global stocks and pushed oil prices to multi-month lows on December 11th \u2014 US crude is now trading at $84 a barrel, down sharply from recent levels. Even though geopolitical risk in the Middle East has spiked (Iranian tanker incidents, US naval activity near Iran), those concerns haven't been enough to offset the broader market pessimism and reduced energy demand expectations.\n\nThe gap between US and world oil prices \u2014 $84 versus $101 per barrel \u2014 reflects deep uncertainty about supply versus demand, with investors currently betting on weaker economic conditions and lower fuel consumption winning out over geopolitical supply risks. For a major producer like ConocoPhillips, that demand weakness and lower commodity prices directly compress profit margins regardless of headline geopolitical drama.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 101,
-    "inputTokens": 88402,
-    "outputTokens": 22529,
-    "estimatedCostUsd": 0.201047,
-    "lastCallHour": "2026-12-13T15"
+    "callsThisMonth": 102,
+    "inputTokens": 89240,
+    "outputTokens": 22743,
+    "estimatedCostUsd": 0.202955,
+    "lastCallHour": "2026-12-13T16"
   }
 }
