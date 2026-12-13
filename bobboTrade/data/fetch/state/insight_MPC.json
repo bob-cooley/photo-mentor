@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-13T16:03:08.524474+00:00",
-  "text": "Marathon Petroleum's stock fell 2.9% today, extending a broader slide over the past week that's taken it down 8% from early December. The move reflects a sharp reversal in oil market sentiment: crude dropped 6% on Friday (December 11) when political developments in the U.S. and Israel sparked hopes that the Iran conflict might de-escalate, but those hopes have been shaken by reports on December 13 that Iranian tankers were hit by mines in the Strait of Hormuz. For a refiner like Marathon, lower oil prices cut into profits on crude processing, while geopolitical uncertainty around Middle East oil supply creates pricing volatility that investors dislike.\n\nThe underlying tension is real: refineries are running at 97.7% capacity with high inventory levels (691 million barrels of oil in storage), which suggests weak demand and downward pressure on margins. When oil prices fall, as they did with de-escalation hopes, refiners' cost of raw materials drops but so do the prices they can charge for fuel\u2014the net effect often hurts profitability. The tanker incidents in the Strait of Hormuz have renewed fears of supply disruption, but so far oil prices haven't recovered; the market appears skeptical that the conflict will truly escalate.",
+  "fetchedAt": "2026-12-13T17:02:22.264354+00:00",
+  "text": "Marathon Petroleum's stock fell 2.9% today, extending a week-long slide that's down 3.4% from early December. The immediate driver appears to be conflicting signals on Middle East tension: while Iran claimed three oil tankers were hit by mines in the Strait of Hormuz on December 13th, broader market sentiment had already shifted toward de-escalation hopes over the past few days, which pushed crude prices down 6% on Friday. U.S. crude is currently trading at $84.21 per barrel, well below the $101+ world price, suggesting reduced near-term supply urgency despite the tanker incidents.\n\nFor a refiner like Marathon, lower oil prices on the input side are generally positive, but the stock's weakness suggests investors are pricing in softer margins or demand concerns. With U.S. refineries running at 97.7% capacity and gasoline and diesel inventories relatively full, there's limited room to push volumes higher even if feedstock costs fall\u2014the market may be pricing in a tightening profit window if crude stays depressed while refined product demand weakens.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 102,
-    "inputTokens": 95717,
-    "outputTokens": 23319,
-    "estimatedCostUsd": 0.212312,
-    "lastCallHour": "2026-12-13T16"
+    "callsThisMonth": 103,
+    "inputTokens": 96646,
+    "outputTokens": 23561,
+    "estimatedCostUsd": 0.214451,
+    "lastCallHour": "2026-12-13T17"
   }
 }
