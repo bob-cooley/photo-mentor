@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-13T20:03:03.564748+00:00",
-  "text": "ConocoPhillips fell 5% today as oil prices collapsed to multi-month lows, driven by a broader tech-fueled sell-off that spooked global investors and the Federal Reserve's hawkish stance. The stock has now dropped 6% over two weeks as crude slid from the mid-$130s to below $85 per barrel\u2014a sharp reversal that hits energy companies directly since their revenue depends on the price they can sell oil for.\n\nThe disconnect between U.S. crude ($84/barrel) and global oil prices ($101/barrel) reflects real geopolitical risk that hasn't materialized into higher prices yet. Reports of Iranian tanker incidents and warnings of a potential U.S. naval blockade suggest the Middle East tension could spike prices back up, but for now the market is pricing in demand concerns and economic slowdown fears more heavily than supply disruptions.",
+  "fetchedAt": "2026-12-13T21:02:20.593514+00:00",
+  "text": "ConocoPhillips fell 5% today, extending a sharp week-long decline that has wiped out $9 per share since December 4th. The immediate driver appears to be the broader tech-led market sell-off and recession concerns that sent oil prices down sharply on December 11th \u2014 US crude is now trading at $84 per barrel, down significantly from earlier levels. That weakness persisted even as geopolitical risk emerged over the weekend: Iran reported three tankers were hit by mines in the Strait of Hormuz on December 13th, an event that would normally support oil prices by threatening supply, but investor anxiety over slowing economic growth seems to be overriding any supply-disruption premium.\n\nThe energy sector is caught between two opposing forces right now. On one side, the Fed's hawkish stance and AI-trade volatility are driving broad selling and dimming demand expectations for oil. On the other, genuine Middle East escalation risks exist \u2014 a US naval blockade against Iran or further Strait of Hormuz incidents could trigger the kind of supply shock that would sharply lift crude prices. For now, the economic slowdown narrative is winning out, but that balance could flip quickly if Middle East tensions deepen.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 106,
-    "inputTokens": 92592,
-    "outputTokens": 23634,
-    "estimatedCostUsd": 0.210762,
-    "lastCallHour": "2026-12-13T20"
+    "callsThisMonth": 107,
+    "inputTokens": 93430,
+    "outputTokens": 23902,
+    "estimatedCostUsd": 0.21294,
+    "lastCallHour": "2026-12-13T21"
   }
 }
