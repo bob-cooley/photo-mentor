@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-13T13:03:26.641429+00:00",
-  "text": "Marathon Petroleum's stock fell 2.9% today, extending a weeklong decline that has now cost the company 7.6% of its value. The primary driver is the sharp drop in crude oil prices\u2014U.S. crude fell 6% on Friday (December 11) as political shifts in the U.S. and Israel raised hopes of de-escalation in the Iran conflict, reducing the geopolitical risk premium that had pushed oil higher. For a refiner, lower crude prices squeeze the margin between what they pay for raw oil and what they can sell refined products for, which directly hits profitability.\n\nThe broader context is that refineries are currently running at 97.7% capacity with high product inventories (gasoline and diesel storage both elevated), leaving little room for the company to benefit from operational leverage if demand weakens. The de-escalation narrative has persisted through this week\u2014political pressure in Congress to halt the Iran conflict continues to ease war-risk concerns\u2014meaning the crude price relief that started Friday is likely sticking around, keeping near-term refining margins pressured.",
+  "fetchedAt": "2026-12-13T14:02:27.587534+00:00",
+  "text": "Marathon Petroleum stock dropped 2.9% today, extending a seven-day slide that's cost it about 7.5% of its value. The decline tracks a sharp fall in crude oil prices on Friday (down 6%) as political developments in the U.S. and Israel raised hopes of de-escalation in the Iran conflict\u2014a major shift from earlier this week when war premium fears had pushed oil higher. Refiners like Marathon profit most when crude prices are high and they can sell refined products (gasoline, diesel) at favorable margins; falling oil prices compress those margins and reduce the value of crude sitting in their tanks.\n\nThe broader headwind is that oil storage is elevated at nearly 692 million barrels, and U.S. crude is trading at a steep $17-per-barrel discount to world prices, both signs of weakening demand or oversupply. Even at 97.7% utilization, refineries are running near capacity but can't push crude into products fast enough to tighten that gap, which limits how much margin improvement Marathon can achieve even if it wanted to increase throughput.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 99,
-    "inputTokens": 92938,
-    "outputTokens": 22576,
-    "estimatedCostUsd": 0.205818,
-    "lastCallHour": "2026-12-13T13"
+    "callsThisMonth": 100,
+    "inputTokens": 93859,
+    "outputTokens": 22815,
+    "estimatedCostUsd": 0.207934,
+    "lastCallHour": "2026-12-13T14"
   }
 }
