@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-13T19:03:07.452867+00:00",
-  "text": "Marathon Petroleum fell 2.9% today, extending a decline that's now hit 3.4% over two weeks. The immediate trigger appears to be conflicting signals about Middle East oil tensions: while Iran claimed tanker incidents in the Strait of Hormuz on Friday, U.S. and Israeli political shifts earlier in the week raised hopes for de-escalation, which pushed oil prices lower overall. With U.S. crude at $84 per barrel (down sharply from earlier geopolitical fears), the refining margin that Marathon depends on has compressed, hurting profitability even as refineries run at 97.7% capacity.\n\nThe broader headwind is that lower crude prices cut into what refiners earn per barrel processed. While high refinery utilization is normally healthy, it only pays off when the spread between oil input costs and refined product output is wide\u2014and that spread narrows when crude falls. The stock's slide mirrors the market's shift away from betting on sustained oil supply disruptions as the most likely outcome.",
+  "fetchedAt": "2026-12-13T20:04:09.429962+00:00",
+  "text": "Marathon Petroleum's stock fell 2.9% today, extending a steeper two-week decline of 3.4%. The drop reflects volatile oil markets this week: crude prices tumbled 6% on Friday as geopolitical tensions eased (hopes for de-escalation between the U.S. and Iran), but then swung back up with fresh reports of tanker attacks in the Strait of Hormuz on Friday evening. For a refiner, lower crude prices sound good at first\u2014cheaper feedstock\u2014but the real driver of refiner profits is the difference between what they pay for oil and what they can sell refined products for. When oil prices fall sharply on demand-destruction fears, that \"crack spread\" (the profit margin per barrel) typically narrows, hurting refiner margins even as input costs drop.\n\nThe broader picture adds pressure: refineries are running at 97.7% capacity with large inventories of gasoline (223 million barrels) and diesel (113 million barrels) sitting onshore. With supplies ample and oil prices swinging wildly on geopolitical noise rather than fundamental demand, there's little room for refiners to push prices higher or widen margins in the near term. The Iran war premium that briefly boosted crude prices earlier this week has largely evaporated.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 105,
-    "inputTokens": 98504,
-    "outputTokens": 24002,
-    "estimatedCostUsd": 0.218514,
-    "lastCallHour": "2026-12-13T19"
+    "callsThisMonth": 106,
+    "inputTokens": 99433,
+    "outputTokens": 24285,
+    "estimatedCostUsd": 0.220858,
+    "lastCallHour": "2026-12-13T20"
   }
 }
