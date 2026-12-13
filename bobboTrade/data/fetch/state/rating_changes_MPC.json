@@ -1,7 +1,7 @@
 {
   "payload": {
     "ticker": "MPC",
-    "fetchedAt": "2026-12-12T16:27:23.975233+00:00",
+    "fetchedAt": "2026-12-13T06:44:09.332498+00:00",
     "source": "finance.yahoo.com",
     "windowDays": 60,
     "status": "ok",
@@ -55,16 +55,6 @@
         "targetAction": "Raises",
         "targetFrom": 400.0,
         "targetTo": 560.0
-      },
-      {
-        "date": "2026-10-13",
-        "firm": "Citigroup",
-        "kind": "maintained",
-        "fromGrade": "Neutral",
-        "toGrade": "Neutral",
-        "targetAction": "Raises",
-        "targetFrom": 318.0,
-        "targetTo": 518.0
       }
     ]
   }
