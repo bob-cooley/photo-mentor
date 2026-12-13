@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-13T21:02:20.593514+00:00",
-  "text": "ConocoPhillips fell 5% today, extending a sharp week-long decline that has wiped out $9 per share since December 4th. The immediate driver appears to be the broader tech-led market sell-off and recession concerns that sent oil prices down sharply on December 11th \u2014 US crude is now trading at $84 per barrel, down significantly from earlier levels. That weakness persisted even as geopolitical risk emerged over the weekend: Iran reported three tankers were hit by mines in the Strait of Hormuz on December 13th, an event that would normally support oil prices by threatening supply, but investor anxiety over slowing economic growth seems to be overriding any supply-disruption premium.\n\nThe energy sector is caught between two opposing forces right now. On one side, the Fed's hawkish stance and AI-trade volatility are driving broad selling and dimming demand expectations for oil. On the other, genuine Middle East escalation risks exist \u2014 a US naval blockade against Iran or further Strait of Hormuz incidents could trigger the kind of supply shock that would sharply lift crude prices. For now, the economic slowdown narrative is winning out, but that balance could flip quickly if Middle East tensions deepen.",
+  "fetchedAt": "2026-12-13T22:33:21.791052+00:00",
+  "text": "ConocoPhillips fell 5% today, extending a sharp week-long decline that has now cost the stock over 6%. The primary driver is a broad oil market slump: U.S. crude has fallen to $84 per barrel, down significantly from recent highs, as a tech-driven stock market sell-off and signals of a hawkish Federal Reserve spooked investors away from energy and commodities. Oil prices typically move inversely to growth concerns, and when equities fall hard, crude tends to follow.\n\nThe stock is also caught in crosscurrents around Middle East risk. While a U.S. naval blockade against Iran and disputed tanker incidents in the Strait of Hormuz could theoretically tighten oil supply and lift prices, those geopolitical premiums have been overwhelmed by the broader recession fears driving the sell-off. For now, the demand destruction story is winning over the supply disruption story in how the market is pricing the sector.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 107,
-    "inputTokens": 93430,
-    "outputTokens": 23902,
-    "estimatedCostUsd": 0.21294,
-    "lastCallHour": "2026-12-13T21"
+    "callsThisMonth": 108,
+    "inputTokens": 94275,
+    "outputTokens": 24114,
+    "estimatedCostUsd": 0.214845,
+    "lastCallHour": "2026-12-13T22"
   }
 }

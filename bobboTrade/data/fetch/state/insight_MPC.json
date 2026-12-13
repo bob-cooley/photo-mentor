@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-13T21:02:55.994408+00:00",
-  "text": "Marathon Petroleum's stock fell 2.9% today, extending a seven-day losing streak that has now cost it roughly 7.5% of its value. The immediate trigger appears to be conflicting signals about Middle East tensions and their impact on oil markets: while Iran claimed tanker attacks in the Strait of Hormuz on December 13th, broader news from December 11th showed oil prices already falling sharply on de-escalation hopes tied to political shifts in the U.S. and Israel. With U.S. crude at $84.21 per barrel today versus the global price at $101.36\u2014a gap suggesting reduced geopolitical premium\u2014refiner profit margins have compressed, hurting a company whose earnings depend on the spread between crude costs and refined product sales.\n\nThe refinery data underscores the margin pressure: with refineries running at 97.7% capacity and gasoline and diesel inventories relatively elevated (223 million and 112 million barrels respectively), there's limited room for refiners to pass costs along or boost throughput to offset weaker crack spreads (the difference between crude input costs and finished fuel prices). The stock's sustained decline over two weeks reflects uncertainty about whether Middle East tensions will re-escalate or continue to cool, leaving investors reluctant to hold refiners until the geopolitical picture clarifies.",
+  "fetchedAt": "2026-12-13T22:33:48.638306+00:00",
+  "text": "Marathon Petroleum dropped 2.9% today and is down 3.4% over two weeks, tracking a broader pullback in oil refining stocks driven by falling crude prices. Crude oil has fallen sharply\u2014U.S. oil is at $84.21 per barrel, down from recent highs\u2014after political shifts in the U.S. and Israel sparked hopes that the Iran conflict could de-escalate, reducing the risk premium that had been pushing prices higher.\n\nThe bigger headwind for refiners is that lower oil prices compress their profit margins. Refiners make money on the spread between what they pay for crude and what they sell refined products for; when crude prices drop faster than product prices adjust, that spread narrows. With U.S. refineries already running at 97.7% capacity and gasoline and diesel inventories relatively stable, there's little room for refiners to boost volumes to offset tighter margins.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 107,
-    "inputTokens": 100362,
-    "outputTokens": 24576,
-    "estimatedCostUsd": 0.223242,
-    "lastCallHour": "2026-12-13T21"
+    "callsThisMonth": 108,
+    "inputTokens": 101298,
+    "outputTokens": 24777,
+    "estimatedCostUsd": 0.225183,
+    "lastCallHour": "2026-12-13T22"
   }
 }
