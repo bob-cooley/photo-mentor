@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-13T14:02:27.587534+00:00",
-  "text": "Marathon Petroleum stock dropped 2.9% today, extending a seven-day slide that's cost it about 7.5% of its value. The decline tracks a sharp fall in crude oil prices on Friday (down 6%) as political developments in the U.S. and Israel raised hopes of de-escalation in the Iran conflict\u2014a major shift from earlier this week when war premium fears had pushed oil higher. Refiners like Marathon profit most when crude prices are high and they can sell refined products (gasoline, diesel) at favorable margins; falling oil prices compress those margins and reduce the value of crude sitting in their tanks.\n\nThe broader headwind is that oil storage is elevated at nearly 692 million barrels, and U.S. crude is trading at a steep $17-per-barrel discount to world prices, both signs of weakening demand or oversupply. Even at 97.7% utilization, refineries are running near capacity but can't push crude into products fast enough to tighten that gap, which limits how much margin improvement Marathon can achieve even if it wanted to increase throughput.",
+  "fetchedAt": "2026-12-13T15:03:55.405025+00:00",
+  "text": "Marathon Petroleum stock fell 2.9% today, extending a broader slide over the past week, as oil prices remained under pressure from de-escalation hopes in the Middle East conflict. Crude oil has weakened significantly on sentiment that tensions with Iran may ease, which removes a supply-disruption premium that had been supporting prices \u2014 and refinery profits depend partly on the spread between crude costs and product prices. With U.S. oil at $84 and global crude at $101, that spread has tightened, and refineries running at nearly 98% capacity have less room to benefit from unexpected supply squeezes.\n\nThe near-term chart shows selling that started around December 4th and hasn't reversed, suggesting investors are pricing in a world where geopolitical risk to oil supply is falling. While storage levels remain relatively high and refineries are running flat-out, the market seems to be betting that crude will stay soft if the Iran situation stabilizes\u2014which would leave Marathon with lower feedstock costs but also less upside from crisis premiums.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 100,
-    "inputTokens": 93859,
-    "outputTokens": 22815,
-    "estimatedCostUsd": 0.207934,
-    "lastCallHour": "2026-12-13T14"
+    "callsThisMonth": 101,
+    "inputTokens": 94788,
+    "outputTokens": 23039,
+    "estimatedCostUsd": 0.209983,
+    "lastCallHour": "2026-12-13T15"
   }
 }

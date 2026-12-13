@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-13T14:01:59.787059+00:00",
-  "text": "ConocoPhillips dropped 5% today as oil prices plummeted to multi-month lows, driven by broad investor fears around a tech-fueled stock market selloff and expectations of a less hawkish Federal Reserve going forward. The company is also caught in a sharp reversal in geopolitical oil risk: earlier this week, escalation fears around Iran had supported crude prices, but new political signals from the U.S. and Israel shifted the market toward de-escalation hopes, erasing those supply concerns and pulling crude down 6% on Friday alone.\n\nThe gap between U.S. crude ($84/barrel) and global Brent crude ($101/barrel) also widened meaningfully, suggesting uneven regional demand\u2014a headwind for a producer like ConocoPhillips that sells into global markets. With oil now off sharply over two weeks and sentiment fragile on both macro and geopolitical grounds, the stock has followed the commodity down.",
+  "fetchedAt": "2026-12-13T15:03:13.110425+00:00",
+  "text": "ConocoPhillips fell 5% today, extending a sharp week-long decline that has wiped out $9 per share since December 4th. The immediate trigger appears to be yesterday's tech-driven selloff that sent oil prices plunging to multi-month lows \u2014 U.S. crude is now trading at $84 per barrel, down significantly from levels that supported the stock earlier this month. For an oil major like ConocoPhillips, lower crude prices directly erode both production revenue and the value of reserves in the ground.\n\nThe broader backdrop adds complexity: while geopolitical tensions in the Middle East (Iran claiming tanker incidents, U.S. naval operations) have created supply-risk premiums that briefly supported energy stocks, those haven't been strong enough to offset the macro headwinds of hawkish Fed policy and risk-off sentiment crushing equities and commodities alike. The gap between U.S. oil ($84) and world prices ($101) suggests some regional supply concerns remain, but global demand destruction from the tech downturn is clearly overwhelming any geopolitical support.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 100,
-    "inputTokens": 87564,
-    "outputTokens": 22289,
-    "estimatedCostUsd": 0.199009,
-    "lastCallHour": "2026-12-13T14"
+    "callsThisMonth": 101,
+    "inputTokens": 88402,
+    "outputTokens": 22529,
+    "estimatedCostUsd": 0.201047,
+    "lastCallHour": "2026-12-13T15"
   }
 }
