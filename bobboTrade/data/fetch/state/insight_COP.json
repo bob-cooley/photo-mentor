@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-13T06:43:49.526867+00:00",
-  "text": "ConocoPhillips fell 5% today as crude oil prices plunged to multi-month lows, driven by a broad tech-sector sell-off that spooked global investors and rising hopes that tensions with Iran might ease rather than escalate into a wider conflict. Oil dropped 6% on the day as political shifts suggested potential de-escalation, reducing the risk premium that had been built into prices. For an oil producer like ConocoPhillips, lower crude prices directly cut into revenue and profit per barrel.\n\nThe stock's decline also reflects a bigger two-week pattern: oil has been under pressure as markets worry less about Middle East supply disruptions and more about slowing global demand\u2014a concern tied to the AI trade turmoil and the Federal Reserve's hawkish stance. When geopolitical fear lifts without being replaced by strong demand growth, energy stocks tend to retreat with it.",
+  "fetchedAt": "2026-12-13T13:02:49.962088+00:00",
+  "text": "ConocoPhillips fell 5% today as crude oil prices plunged to multi-month lows, driven by a broad tech-driven market selloff and reduced geopolitical risk premiums. Oil dropped 6% on Friday after political shifts in the U.S. and Israel raised hopes the Iran conflict might de-escalate\u2014removing what had been an upward pressure on prices from war risk. The stock has now fallen 6% over two weeks as the oil market has cooled.\n\nThe sharp divergence between U.S. crude ($84/barrel) and global crude ($101/barrel) also matters for a major producer like ConocoPhillips: U.S. oil is significantly cheaper, which can weigh on domestic production economics and refining margins. Combined with the broader hawkish Fed and AI trade concerns spooking equities generally, the tailwinds that had supported oil prices earlier have shifted into headwinds.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 98,
-    "inputTokens": 85870,
-    "outputTokens": 21874,
-    "estimatedCostUsd": 0.19524,
-    "lastCallHour": "2026-12-13T06"
+    "callsThisMonth": 99,
+    "inputTokens": 86717,
+    "outputTokens": 22079,
+    "estimatedCostUsd": 0.197112,
+    "lastCallHour": "2026-12-13T13"
   }
 }

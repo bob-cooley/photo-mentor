@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-13T06:44:16.116704+00:00",
-  "text": "Marathon Petroleum's stock fell 2.94% today, continuing a week-long decline that has now erased about 3.4% of its value since December 4th. The drop tracks closely with oil prices falling sharply on Friday (December 11th) as political shifts in the U.S. and Israel raised hopes of de-escalating the Iran conflict \u2014 crude fell 6% that day. Refiners like Marathon profit when oil prices are high and spreads between crude and finished products are wide, so a sudden drop in crude (US oil now at $84/barrel) directly pressures margins and investor expectations of future earnings.\n\nThe backdrop matters: earlier hopes of an \"Iran war windfall\" pushing oil higher have reversed as the market now prices in potential peace talks rather than further supply disruptions. With U.S. refineries already running near full capacity at 97.7%, there's little room for Marathon to boost throughput or benefit from supply tightness \u2014 the company is essentially exposed to lower crude prices without an offsetting operational lever.",
+  "fetchedAt": "2026-12-13T13:03:26.641429+00:00",
+  "text": "Marathon Petroleum's stock fell 2.9% today, extending a weeklong decline that has now cost the company 7.6% of its value. The primary driver is the sharp drop in crude oil prices\u2014U.S. crude fell 6% on Friday (December 11) as political shifts in the U.S. and Israel raised hopes of de-escalation in the Iran conflict, reducing the geopolitical risk premium that had pushed oil higher. For a refiner, lower crude prices squeeze the margin between what they pay for raw oil and what they can sell refined products for, which directly hits profitability.\n\nThe broader context is that refineries are currently running at 97.7% capacity with high product inventories (gasoline and diesel storage both elevated), leaving little room for the company to benefit from operational leverage if demand weakens. The de-escalation narrative has persisted through this week\u2014political pressure in Congress to halt the Iran conflict continues to ease war-risk concerns\u2014meaning the crude price relief that started Friday is likely sticking around, keeping near-term refining margins pressured.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 98,
-    "inputTokens": 92017,
-    "outputTokens": 22340,
-    "estimatedCostUsd": 0.203717,
-    "lastCallHour": "2026-12-13T06"
+    "callsThisMonth": 99,
+    "inputTokens": 92938,
+    "outputTokens": 22576,
+    "estimatedCostUsd": 0.205818,
+    "lastCallHour": "2026-12-13T13"
   }
 }
