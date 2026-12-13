@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-13T18:04:00.180705+00:00",
-  "text": "Marathon Petroleum's stock fell 2.9% today, continuing a sharp week-long decline that has now erased 7.6% since early December. The pullback reflects conflicting signals in the oil market: while geopolitical tensions in the Strait of Hormuz have spiked (with Iran reporting attacks on tankers), oil prices have instead fallen 6% as recent political shifts in the U.S. and Israel have reduced expectations of wider conflict. For a refiner like Marathon, lower crude prices cut into profit margins on the fuel they produce, even though refineries are running at nearly 98% capacity utilization.\n\nThe broader trend here is that refiners profit most when crude is expensive but refined products (gasoline, diesel) stay relatively high\u2014a situation called a \"crack spread.\" As markets have moved from fearing escalation to pricing in de-escalation over the past few days, that spread has compressed, making the refining business less attractive to investors regardless of how hard the refineries are working.",
+  "fetchedAt": "2026-12-13T19:03:07.452867+00:00",
+  "text": "Marathon Petroleum fell 2.9% today, extending a decline that's now hit 3.4% over two weeks. The immediate trigger appears to be conflicting signals about Middle East oil tensions: while Iran claimed tanker incidents in the Strait of Hormuz on Friday, U.S. and Israeli political shifts earlier in the week raised hopes for de-escalation, which pushed oil prices lower overall. With U.S. crude at $84 per barrel (down sharply from earlier geopolitical fears), the refining margin that Marathon depends on has compressed, hurting profitability even as refineries run at 97.7% capacity.\n\nThe broader headwind is that lower crude prices cut into what refiners earn per barrel processed. While high refinery utilization is normally healthy, it only pays off when the spread between oil input costs and refined product output is wide\u2014and that spread narrows when crude falls. The stock's slide mirrors the market's shift away from betting on sustained oil supply disruptions as the most likely outcome.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 104,
-    "inputTokens": 97575,
-    "outputTokens": 23780,
-    "estimatedCostUsd": 0.216475,
-    "lastCallHour": "2026-12-13T18"
+    "callsThisMonth": 105,
+    "inputTokens": 98504,
+    "outputTokens": 24002,
+    "estimatedCostUsd": 0.218514,
+    "lastCallHour": "2026-12-13T19"
   }
 }

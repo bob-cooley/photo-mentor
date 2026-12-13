@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-13T18:03:16.435720+00:00",
-  "text": "ConocoPhillips fell 5% today, extending a sharp week-long decline from $137 to $128. The immediate driver is a broad-based sell-off in oil itself\u2014crude dropped to multi-month lows on December 11th amid a tech-driven stock market retreat and hawkish Federal Reserve signals that spooked investors. Oil prices matter directly to integrated energy companies like this one; when crude falls, so do revenues and profit margins from production and refining.\n\nThe decline also reflects conflicting signals in the geopolitical risk picture. While Iran's claims of mine strikes on oil tankers in the Strait of Hormuz and U.S. naval actions in the region *could* tighten global oil supply and support prices, traders appear to be discounting that scenario for now\u2014favoring instead the near-term macro headwinds (recession fears, Fed tightening) that push investors out of commodity stocks. The gap between U.S. crude ($84) and global crude ($101) is unusually wide, suggesting regional supply concerns haven't yet translated into sustained price support.",
+  "fetchedAt": "2026-12-13T19:02:05.765230+00:00",
+  "text": "ConocoPhillips fell 5% today, extending a sharp decline over the past week as oil prices have tumbled. The immediate driver is a broad tech-driven market sell-off that spooked investors globally and sent crude down to multi-month lows \u2014 U.S. oil dropped to $84 a barrel, well below the $101 world price. For an oil major, lower crude prices directly crimp profit margins and cash flow, which is why the stock has lost 6% over two weeks as this selling pressure built.\n\nThe situation contains contradictory crosscurrents that haven't yet stabilized investor sentiment. While geopolitical tensions in the Middle East \u2014 including reported mine strikes on oil tankers in the Strait of Hormuz and U.S. naval actions against Iran \u2014 typically support oil prices and energy stocks, the broader market panic and risk-off mood is overriding that upside for now. Until the tech sell-off settles and investors recalibrate their view of oil supply risk, energy stocks remain caught in the undertow.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 104,
-    "inputTokens": 90916,
-    "outputTokens": 23211,
-    "estimatedCostUsd": 0.206971,
-    "lastCallHour": "2026-12-13T18"
+    "callsThisMonth": 105,
+    "inputTokens": 91754,
+    "outputTokens": 23441,
+    "estimatedCostUsd": 0.208959,
+    "lastCallHour": "2026-12-13T19"
   }
 }
