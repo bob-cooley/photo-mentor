@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-13T17:02:22.264354+00:00",
-  "text": "Marathon Petroleum's stock fell 2.9% today, extending a week-long slide that's down 3.4% from early December. The immediate driver appears to be conflicting signals on Middle East tension: while Iran claimed three oil tankers were hit by mines in the Strait of Hormuz on December 13th, broader market sentiment had already shifted toward de-escalation hopes over the past few days, which pushed crude prices down 6% on Friday. U.S. crude is currently trading at $84.21 per barrel, well below the $101+ world price, suggesting reduced near-term supply urgency despite the tanker incidents.\n\nFor a refiner like Marathon, lower oil prices on the input side are generally positive, but the stock's weakness suggests investors are pricing in softer margins or demand concerns. With U.S. refineries running at 97.7% capacity and gasoline and diesel inventories relatively full, there's limited room to push volumes higher even if feedstock costs fall\u2014the market may be pricing in a tightening profit window if crude stays depressed while refined product demand weakens.",
+  "fetchedAt": "2026-12-13T18:04:00.180705+00:00",
+  "text": "Marathon Petroleum's stock fell 2.9% today, continuing a sharp week-long decline that has now erased 7.6% since early December. The pullback reflects conflicting signals in the oil market: while geopolitical tensions in the Strait of Hormuz have spiked (with Iran reporting attacks on tankers), oil prices have instead fallen 6% as recent political shifts in the U.S. and Israel have reduced expectations of wider conflict. For a refiner like Marathon, lower crude prices cut into profit margins on the fuel they produce, even though refineries are running at nearly 98% capacity utilization.\n\nThe broader trend here is that refiners profit most when crude is expensive but refined products (gasoline, diesel) stay relatively high\u2014a situation called a \"crack spread.\" As markets have moved from fearing escalation to pricing in de-escalation over the past few days, that spread has compressed, making the refining business less attractive to investors regardless of how hard the refineries are working.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 103,
-    "inputTokens": 96646,
-    "outputTokens": 23561,
-    "estimatedCostUsd": 0.214451,
-    "lastCallHour": "2026-12-13T17"
+    "callsThisMonth": 104,
+    "inputTokens": 97575,
+    "outputTokens": 23780,
+    "estimatedCostUsd": 0.216475,
+    "lastCallHour": "2026-12-13T18"
   }
 }

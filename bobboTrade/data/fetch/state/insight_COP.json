@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-13T17:01:57.625756+00:00",
-  "text": "ConocoPhillips fell 5% today, extending a sharp decline over the past week as crude oil prices have tumbled. The drop tracks a broader oil sector weakness tied to a tech sell-off and risk-off sentiment that pushed U.S. crude down to $84 a barrel\u2014a multi-month low. Even though geopolitical tensions in the Middle East (Iranian tanker incidents, U.S. naval activity) have created upside risk for oil prices, the immediate market moves are dominated by the Fed's hawkish stance and recession concerns driving investors away from energy.\n\nThere's a widening gap between U.S. and global crude prices\u2014U.S. crude at $84 versus world oil at $101\u2014which suggests supply disruptions from Middle Eastern tensions are being priced in overseas, but haven't yet translated to firm domestic prices. That disconnect, combined with the company's exposure to both refining operations and crude production, leaves the stock caught between downside from weak demand signals and potential upside from supply tightness if tensions escalate further.",
+  "fetchedAt": "2026-12-13T18:03:16.435720+00:00",
+  "text": "ConocoPhillips fell 5% today, extending a sharp week-long decline from $137 to $128. The immediate driver is a broad-based sell-off in oil itself\u2014crude dropped to multi-month lows on December 11th amid a tech-driven stock market retreat and hawkish Federal Reserve signals that spooked investors. Oil prices matter directly to integrated energy companies like this one; when crude falls, so do revenues and profit margins from production and refining.\n\nThe decline also reflects conflicting signals in the geopolitical risk picture. While Iran's claims of mine strikes on oil tankers in the Strait of Hormuz and U.S. naval actions in the region *could* tighten global oil supply and support prices, traders appear to be discounting that scenario for now\u2014favoring instead the near-term macro headwinds (recession fears, Fed tightening) that push investors out of commodity stocks. The gap between U.S. crude ($84) and global crude ($101) is unusually wide, suggesting regional supply concerns haven't yet translated into sustained price support.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 103,
-    "inputTokens": 90078,
-    "outputTokens": 22973,
-    "estimatedCostUsd": 0.204943,
-    "lastCallHour": "2026-12-13T17"
+    "callsThisMonth": 104,
+    "inputTokens": 90916,
+    "outputTokens": 23211,
+    "estimatedCostUsd": 0.206971,
+    "lastCallHour": "2026-12-13T18"
   }
 }
