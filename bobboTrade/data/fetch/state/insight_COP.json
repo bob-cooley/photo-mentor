@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-14T20:02:04.169561+00:00",
-  "text": "ConocoPhillips dropped 1.9% today and has fallen 9% over two weeks, as oil prices have come under pressure amid a broader tech-driven selloff that rattled global markets on December 11th. That initial plunge was compounded by mixed signals this week: while geopolitical tensions with Iran could support oil prices longer term, the immediate reality is that US crude has slid to $84 a barrel and global oil to $101\u2014both significant declines that directly cut into the cash flow of oil producers.\n\nThe sharp drop on December 11th appears to be the main culprit; the subsequent smaller losses suggest the market is still digesting both the weaker oil price environment and the uncertainty around how geopolitical events will ultimately play out. For a major crude producer like this one, every dollar drop in oil price flows straight through to earnings, which is why the two-week decline tracks closely with the oil market's weakness.",
+  "fetchedAt": "2026-12-14T21:02:23.826469+00:00",
+  "text": "ConocoPhillips fell 2.4% today, extending a steep two-week decline of nearly 10%. The drop reflects broad weakness in oil prices: US crude slumped to $84.21 per barrel today, down sharply from levels above $136 just a week ago, following a tech-driven market selloff and signals that the Federal Reserve may stay hawkish on interest rates. Oil refiners and producers like COP are directly exposed to crude prices, so when oil tanks, their revenue and profitability decline.\n\nThe broader picture shows energy markets caught between conflicting forces. While geopolitical risk in the Middle East\u2014including Trump's remarks about escalating against Iran\u2014would normally support oil prices, it's being overwhelmed right now by recession fears tied to aggressive Fed policy and AI-trade volatility. Additionally, India's higher-than-expected inflation could prompt rate hikes there, further dampening global demand for energy and other commodities.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 117,
-    "inputTokens": 102118,
-    "outputTokens": 25924,
-    "estimatedCostUsd": 0.231738,
-    "lastCallHour": "2026-12-14T20"
+    "callsThisMonth": 118,
+    "inputTokens": 102969,
+    "outputTokens": 26132,
+    "estimatedCostUsd": 0.233629,
+    "lastCallHour": "2026-12-14T21"
   }
 }
