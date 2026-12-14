@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-14T14:02:36.512922+00:00",
-  "text": "ConocoPhillips fell 5% today as oil prices collapsed to multi-month lows, driven by a broad tech sell-off and concerns about Federal Reserve policy keeping investors out of risk assets. US crude dropped to $84 a barrel\u2014a significant decline that directly reduces what an oil producer can earn per barrel pumped. The stock has now fallen 6% over two weeks as the energy sector has come under broader pressure alongside the market downturn.\n\nThe divergence between US and world oil prices (US at $84, global at $101) suggests demand concerns in America specifically, compounded by geopolitical uncertainty around Iran that could affect global supply. While a potential US-India trade deal and BP's exit from the North Sea could reshape the competitive landscape, today's move appears driven almost entirely by the immediate collapse in oil prices rather than company-specific news.",
+  "fetchedAt": "2026-12-14T15:02:13.699088+00:00",
+  "text": "ConocoPhillips fell 0.39% today, extending a steeper two-week decline of 7.66% that accelerated sharply on December 11th. The sharp drop tracks a broader oil market selloff triggered by a tech-driven stock market downturn and hawkish Federal Reserve signals that spooked investors out of risk assets including crude. US oil prices have fallen to $84.21 per barrel, down significantly from levels that supported the stock just days earlier.\n\nThe stock's weakness also reflects longer-term headwinds for major oil producers: escalating geopolitical tensions in the Middle East could tighten supply and support prices, but India's inflation data and broader economic uncertainty are keeping demand concerns front and center. For a large integrated oil company like ConocoPhillips, the gap between US crude ($84.21) and international prices ($101.36) matters for refining margins and global asset returns, and the current weakness in US pricing is a direct drag on near-term earnings potential.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 111,
-    "inputTokens": 96911,
-    "outputTokens": 24645,
-    "estimatedCostUsd": 0.220136,
-    "lastCallHour": "2026-12-14T14"
+    "callsThisMonth": 112,
+    "inputTokens": 97788,
+    "outputTokens": 24866,
+    "estimatedCostUsd": 0.222118,
+    "lastCallHour": "2026-12-14T15"
   }
 }

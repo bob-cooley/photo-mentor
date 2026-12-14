@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-14T14:03:17.060071+00:00",
-  "text": "Marathon Petroleum fell 2.9% today, extending a rough two-week slide of 3.4%. The decline reflects broad energy sector weakness tied to conflicting signals in crude markets: US oil prices are down sharply at $84/barrel (versus $101 globally), which pressures refining margins, while refineries are running at near-peak capacity (97.7%) with ample fuel inventories\u2014meaning there's limited room to pass costs along or boost production profitably. The stock's steady downward march over the past week suggests investors are pricing in sustained margin compression as supply pressures mount.\n\nThe backdrop of rising interest rates abroad (Bank of England hikes, India inflation pressures) and geopolitical uncertainty around the Iran conflict add to the headwinds. A weaker demand environment in key trading partners, combined with the refining industry's structural challenge of high utilization but weak pricing power, leaves little catalyst for near-term relief.",
+  "fetchedAt": "2026-12-14T15:02:45.731018+00:00",
+  "text": "Marathon Petroleum ticked up slightly today, gaining about half a percent to close at $349.55, but the stock has lost nearly 6% over the past two weeks. The small gain today appears to reflect the energy sector's resilience amid mixed signals\u2014U.S. crude is holding at $84 per barrel while refineries run at 97.7% capacity, but global oil prices remain elevated at $101 per barrel, which supports refiner margins. However, geopolitical uncertainty around Iran (a major oil producer) and rising interest rate expectations from the Bank of England are headwinds that have weighed on the stock throughout the period.\n\nThe two-week decline suggests investors are concerned about demand slowdown ahead. Rising interest rates in the U.K. and India's climbing inflation could eventually cool global energy consumption, and uncertainty about the direction of U.S. Iran policy adds to that pressure\u2014the energy market dislikes unpredictability. For now, strong refinery utilization is a stabilizing factor, but the broader trend this week has been cautious.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 111,
-    "inputTokens": 104234,
-    "outputTokens": 25452,
-    "estimatedCostUsd": 0.231494,
-    "lastCallHour": "2026-12-14T14"
+    "callsThisMonth": 112,
+    "inputTokens": 105209,
+    "outputTokens": 25682,
+    "estimatedCostUsd": 0.233619,
+    "lastCallHour": "2026-12-14T15"
   }
 }
