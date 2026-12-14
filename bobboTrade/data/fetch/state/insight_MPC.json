@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-14T19:02:42.397409+00:00",
-  "text": "Marathon Petroleum has fallen 0.3% today and 6.7% over two weeks, extending a steady slide from last Sunday's $370 close. The decline tracks a broader pullback in oil refiners driven by weakening global demand signals: crude oil prices have diverged sharply, with U.S. oil at $84 per barrel while global crude sits at $101, suggesting softer domestic fuel demand even as refineries run near full capacity at 97.7%. Meanwhile, inflation pressures abroad\u2014India's retail inflation jumped to 6.17% in November\u2014raise the risk of more interest rate hikes in major economies, which typically dampens economic growth and fuel consumption.\n\nThe geopolitical backdrop adds pressure: escalating U.S.-Iran rhetoric and BP's divestment from North Sea production signal an energy sector in flux, with investors uncertain whether supply disruptions from regional conflict will outweigh weakening demand. For a refiner like Marathon, narrower profit margins come as gasoline and diesel stockpiles remain elevated, limiting pricing power even at high utilization rates.",
+  "fetchedAt": "2026-12-14T20:04:02.051510+00:00",
+  "text": "Marathon Petroleum has fallen 0.47% today and 6.88% over the past two weeks, extending a slide that started early December. The sell-off reflects weakness in refining economics: crude oil prices have diverged sharply, with US oil at $84 but global crude at $101, compressing the profit margins refineries earn by turning cheap domestic crude into products. Meanwhile, refineries are running at 97.7% capacity with gasoline and diesel inventories elevated, meaning demand isn't strong enough to absorb output at premium prices.\n\nBroader headwinds are also at play. Rising interest rates\u2014the Bank of England signaled more hikes today\u2014typically hurt energy stocks by making future cash flows worth less in present-value terms, and signals of potential rate increases in India suggest global growth may be softening, reducing fuel demand over time. Geopolitical tension with Iran could eventually tighten global oil supply, but that hasn't yet offset the immediate pressure from weak refining margins and higher borrowing costs.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 116,
-    "inputTokens": 109084,
-    "outputTokens": 26572,
-    "estimatedCostUsd": 0.241944,
-    "lastCallHour": "2026-12-14T19"
+    "callsThisMonth": 117,
+    "inputTokens": 110034,
+    "outputTokens": 26793,
+    "estimatedCostUsd": 0.243999,
+    "lastCallHour": "2026-12-14T20"
   }
 }
