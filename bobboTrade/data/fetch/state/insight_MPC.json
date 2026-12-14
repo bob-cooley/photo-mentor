@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-13T22:33:48.638306+00:00",
-  "text": "Marathon Petroleum dropped 2.9% today and is down 3.4% over two weeks, tracking a broader pullback in oil refining stocks driven by falling crude prices. Crude oil has fallen sharply\u2014U.S. oil is at $84.21 per barrel, down from recent highs\u2014after political shifts in the U.S. and Israel sparked hopes that the Iran conflict could de-escalate, reducing the risk premium that had been pushing prices higher.\n\nThe bigger headwind for refiners is that lower oil prices compress their profit margins. Refiners make money on the spread between what they pay for crude and what they sell refined products for; when crude prices drop faster than product prices adjust, that spread narrows. With U.S. refineries already running at 97.7% capacity and gasoline and diesel inventories relatively stable, there's little room for refiners to boost volumes to offset tighter margins.",
+  "fetchedAt": "2026-12-14T10:27:31.449222+00:00",
+  "text": "Marathon Petroleum stock fell 2.9% today, extending a weeklong slide that has now cost it nearly 8% since early December. The decline tracks a broader selloff in refining stocks tied to weakening refinery margins\u2014the profit spread between crude oil input costs and refined product output. US crude is trading at $84 per barrel while global crude sits at $101, a widening gap that makes imported oil more expensive for US refiners; meanwhile, gasoline and diesel inventories remain elevated at 223 million and 113 million barrels respectively, putting downward pressure on the prices refiners can charge. Even with refineries running at a robust 97.7%, those input-output economics have deteriorated enough to weigh on the stock.\n\nThe geopolitical uncertainty around Iran\u2014with Trump signaling potential escalation in the ongoing conflict\u2014adds another layer of volatility. While higher oil prices from conflict risk might seem bullish for refiners, the real dynamic is margin compression: crude gets more expensive faster than refined products do, squeezing the wedge refiners depend on for profit. That tension, combined with ample product supplies, has driven the recent losses.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 108,
-    "inputTokens": 101298,
-    "outputTokens": 24777,
-    "estimatedCostUsd": 0.225183,
-    "lastCallHour": "2026-12-13T22"
+    "callsThisMonth": 109,
+    "inputTokens": 102282,
+    "outputTokens": 25029,
+    "estimatedCostUsd": 0.227427,
+    "lastCallHour": "2026-12-14T10"
   }
 }
