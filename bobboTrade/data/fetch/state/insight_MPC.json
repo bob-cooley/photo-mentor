@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-14T10:27:31.449222+00:00",
-  "text": "Marathon Petroleum stock fell 2.9% today, extending a weeklong slide that has now cost it nearly 8% since early December. The decline tracks a broader selloff in refining stocks tied to weakening refinery margins\u2014the profit spread between crude oil input costs and refined product output. US crude is trading at $84 per barrel while global crude sits at $101, a widening gap that makes imported oil more expensive for US refiners; meanwhile, gasoline and diesel inventories remain elevated at 223 million and 113 million barrels respectively, putting downward pressure on the prices refiners can charge. Even with refineries running at a robust 97.7%, those input-output economics have deteriorated enough to weigh on the stock.\n\nThe geopolitical uncertainty around Iran\u2014with Trump signaling potential escalation in the ongoing conflict\u2014adds another layer of volatility. While higher oil prices from conflict risk might seem bullish for refiners, the real dynamic is margin compression: crude gets more expensive faster than refined products do, squeezing the wedge refiners depend on for profit. That tension, combined with ample product supplies, has driven the recent losses.",
+  "fetchedAt": "2026-12-14T13:05:09.073144+00:00",
+  "text": "Marathon Petroleum fell 2.9% today, extending a week-long decline that's now down 3.4% over two weeks. The move reflects broader weakness in energy stocks tied to rising interest-rate expectations \u2014 the Bank of England's recent signals of back-to-back rate hikes are cooling demand outlooks globally, and India's inflation jump to 6.17% points to more rate hikes there too. Meanwhile, crude oil prices have remained under pressure, with U.S. crude at $84.21 per barrel, below the levels that maximize refining margins (the gap between what crude costs and what finished fuel sells for).\n\nThe refining environment itself is mixed: refineries are running at 97.7% capacity with solid fuel demand signals in storage levels, but the geopolitical backdrop \u2014 escalating U.S. rhetoric around Iran and BP's North Sea exit \u2014 introduces uncertainty into the energy outlook without providing the kind of supply shock that would sharply push crude prices higher and benefit refiners' margins.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 109,
-    "inputTokens": 102282,
-    "outputTokens": 25029,
-    "estimatedCostUsd": 0.227427,
-    "lastCallHour": "2026-12-14T10"
+    "callsThisMonth": 110,
+    "inputTokens": 103258,
+    "outputTokens": 25248,
+    "estimatedCostUsd": 0.229498,
+    "lastCallHour": "2026-12-14T13"
   }
 }

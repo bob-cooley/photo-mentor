@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-14T10:26:58.040423+00:00",
-  "text": "ConocoPhillips fell 5% today as oil prices collapsed to multi-month lows, with US crude sliding to $84 a barrel amid a broad tech-driven stock market sell-off and renewed concerns about Federal Reserve hawkishness. The company, as a major oil and gas producer, moves closely with commodity prices\u2014when oil drops sharply like this, the value of its reserves and production falls directly.\n\nThe broader context is that geopolitical tensions around Iran (which typically support oil prices) appear to be shifting, with Trump signaling a potential escalation that investors may worry could destabilize energy markets further rather than support them. Combined with the tech rout spooking global investors away from risk assets, the conditions have turned against energy stocks over the past week.",
+  "fetchedAt": "2026-12-14T13:03:38.672049+00:00",
+  "text": "ConocoPhillips fell 5% today as oil prices plummeted to multi-month lows following a broad tech-driven sell-off that spooked global markets. US crude dropped to $84.21 per barrel\u2014a significant decline\u2014while the broader market retreat amid Fed hawkishness and AI trade uncertainty pulled energy stocks down across the board. The company's stock has now lost 6% over two weeks as this selling pressure accumulated.\n\nThe sharp divergence between US oil ($84.21) and world oil prices ($101.36) adds another layer of pressure on a US-focused producer like ConocoPhillips. That gap suggests tightness elsewhere globally, but domestic US weakness is what matters most to the company's near-term cash flow, and that's where investors are focused right now.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 109,
-    "inputTokens": 95159,
-    "outputTokens": 24282,
-    "estimatedCostUsd": 0.216569,
-    "lastCallHour": "2026-12-14T10"
+    "callsThisMonth": 110,
+    "inputTokens": 96035,
+    "outputTokens": 24459,
+    "estimatedCostUsd": 0.21833,
+    "lastCallHour": "2026-12-14T13"
   }
 }
