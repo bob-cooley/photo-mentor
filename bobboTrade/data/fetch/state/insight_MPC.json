@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-14T13:05:09.073144+00:00",
-  "text": "Marathon Petroleum fell 2.9% today, extending a week-long decline that's now down 3.4% over two weeks. The move reflects broader weakness in energy stocks tied to rising interest-rate expectations \u2014 the Bank of England's recent signals of back-to-back rate hikes are cooling demand outlooks globally, and India's inflation jump to 6.17% points to more rate hikes there too. Meanwhile, crude oil prices have remained under pressure, with U.S. crude at $84.21 per barrel, below the levels that maximize refining margins (the gap between what crude costs and what finished fuel sells for).\n\nThe refining environment itself is mixed: refineries are running at 97.7% capacity with solid fuel demand signals in storage levels, but the geopolitical backdrop \u2014 escalating U.S. rhetoric around Iran and BP's North Sea exit \u2014 introduces uncertainty into the energy outlook without providing the kind of supply shock that would sharply push crude prices higher and benefit refiners' margins.",
+  "fetchedAt": "2026-12-14T14:03:17.060071+00:00",
+  "text": "Marathon Petroleum fell 2.9% today, extending a rough two-week slide of 3.4%. The decline reflects broad energy sector weakness tied to conflicting signals in crude markets: US oil prices are down sharply at $84/barrel (versus $101 globally), which pressures refining margins, while refineries are running at near-peak capacity (97.7%) with ample fuel inventories\u2014meaning there's limited room to pass costs along or boost production profitably. The stock's steady downward march over the past week suggests investors are pricing in sustained margin compression as supply pressures mount.\n\nThe backdrop of rising interest rates abroad (Bank of England hikes, India inflation pressures) and geopolitical uncertainty around the Iran conflict add to the headwinds. A weaker demand environment in key trading partners, combined with the refining industry's structural challenge of high utilization but weak pricing power, leaves little catalyst for near-term relief.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 110,
-    "inputTokens": 103258,
-    "outputTokens": 25248,
-    "estimatedCostUsd": 0.229498,
-    "lastCallHour": "2026-12-14T13"
+    "callsThisMonth": 111,
+    "inputTokens": 104234,
+    "outputTokens": 25452,
+    "estimatedCostUsd": 0.231494,
+    "lastCallHour": "2026-12-14T14"
   }
 }
