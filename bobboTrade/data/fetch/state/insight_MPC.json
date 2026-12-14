@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-14T18:02:47.443070+00:00",
-  "text": "Marathon Petroleum fell 0.28% today to $346.73, extending a two-week decline of 6.7%. The broader move reflects headwinds from rising interest rate expectations in the UK and potential rate hikes in India \u2014 both signals that global economic growth could slow, which typically weighs on energy demand and refinery margins. While US crude sits at $84/barrel, the gap to global crude at $101/barrel suggests regional oversupply, and refineries running at 97.7% capacity leave little room to ramp up production if demand softens.\n\nThe geopolitical uncertainty around Iran \u2014 with Trump signaling a potential escalation in the conflict \u2014 adds another layer of complexity for oil markets and refiner economics. Refiners benefit when crude prices rise faster than they can pass costs to customers, but sustained global growth slowdown would offset any near-term supply-shock gains.",
+  "fetchedAt": "2026-12-14T19:02:42.397409+00:00",
+  "text": "Marathon Petroleum has fallen 0.3% today and 6.7% over two weeks, extending a steady slide from last Sunday's $370 close. The decline tracks a broader pullback in oil refiners driven by weakening global demand signals: crude oil prices have diverged sharply, with U.S. oil at $84 per barrel while global crude sits at $101, suggesting softer domestic fuel demand even as refineries run near full capacity at 97.7%. Meanwhile, inflation pressures abroad\u2014India's retail inflation jumped to 6.17% in November\u2014raise the risk of more interest rate hikes in major economies, which typically dampens economic growth and fuel consumption.\n\nThe geopolitical backdrop adds pressure: escalating U.S.-Iran rhetoric and BP's divestment from North Sea production signal an energy sector in flux, with investors uncertain whether supply disruptions from regional conflict will outweigh weakening demand. For a refiner like Marathon, narrower profit margins come as gasoline and diesel stockpiles remain elevated, limiting pricing power even at high utilization rates.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 115,
-    "inputTokens": 108134,
-    "outputTokens": 26338,
-    "estimatedCostUsd": 0.239824,
-    "lastCallHour": "2026-12-14T18"
+    "callsThisMonth": 116,
+    "inputTokens": 109084,
+    "outputTokens": 26572,
+    "estimatedCostUsd": 0.241944,
+    "lastCallHour": "2026-12-14T19"
   }
 }
