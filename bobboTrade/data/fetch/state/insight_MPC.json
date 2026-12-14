@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-14T15:02:45.731018+00:00",
-  "text": "Marathon Petroleum ticked up slightly today, gaining about half a percent to close at $349.55, but the stock has lost nearly 6% over the past two weeks. The small gain today appears to reflect the energy sector's resilience amid mixed signals\u2014U.S. crude is holding at $84 per barrel while refineries run at 97.7% capacity, but global oil prices remain elevated at $101 per barrel, which supports refiner margins. However, geopolitical uncertainty around Iran (a major oil producer) and rising interest rate expectations from the Bank of England are headwinds that have weighed on the stock throughout the period.\n\nThe two-week decline suggests investors are concerned about demand slowdown ahead. Rising interest rates in the U.K. and India's climbing inflation could eventually cool global energy consumption, and uncertainty about the direction of U.S. Iran policy adds to that pressure\u2014the energy market dislikes unpredictability. For now, strong refinery utilization is a stabilizing factor, but the broader trend this week has been cautious.",
+  "fetchedAt": "2026-12-14T16:03:38.023469+00:00",
+  "text": "Marathon Petroleum moved barely at all today, up 0.12%, closing at $348.14 after a two-week slide of 6.3%. The lack of movement today appears disconnected from the day's news flow\u2014nothing in the broader energy or geopolitical stories released today offers a clear reason for a micro-move. That said, the two-week decline reflects real headwinds: US crude has fallen from the $90s range, oil refineries are running at high capacity (97.7%), and storage levels remain ample, all of which compress the margins refiners earn on turning crude into fuel.\n\nThe broader context suggests MPC has been caught in a pullback tied to softer oil prices and refinery oversupply. While geopolitical risks around Iran could theoretically tighten global oil markets, the actual price signals\u2014US crude at $84.21 versus world oil at $101.36\u2014show that US domestic supply remains relatively abundant. High refinery utilization rates and inventory levels don't support tighter margins ahead without a demand shock or oil rally neither the data nor today's news indicates is imminent.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 112,
-    "inputTokens": 105209,
-    "outputTokens": 25682,
-    "estimatedCostUsd": 0.233619,
-    "lastCallHour": "2026-12-14T15"
+    "callsThisMonth": 113,
+    "inputTokens": 106184,
+    "outputTokens": 25926,
+    "estimatedCostUsd": 0.235814,
+    "lastCallHour": "2026-12-14T16"
   }
 }

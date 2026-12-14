@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-14T15:02:13.699088+00:00",
-  "text": "ConocoPhillips fell 0.39% today, extending a steeper two-week decline of 7.66% that accelerated sharply on December 11th. The sharp drop tracks a broader oil market selloff triggered by a tech-driven stock market downturn and hawkish Federal Reserve signals that spooked investors out of risk assets including crude. US oil prices have fallen to $84.21 per barrel, down significantly from levels that supported the stock just days earlier.\n\nThe stock's weakness also reflects longer-term headwinds for major oil producers: escalating geopolitical tensions in the Middle East could tighten supply and support prices, but India's inflation data and broader economic uncertainty are keeping demand concerns front and center. For a large integrated oil company like ConocoPhillips, the gap between US crude ($84.21) and international prices ($101.36) matters for refining margins and global asset returns, and the current weakness in US pricing is a direct drag on near-term earnings potential.",
+  "fetchedAt": "2026-12-14T16:02:55.960829+00:00",
+  "text": "ConocoPhillips fell 1.6% today, continuing a sharp four-day slide that's erased 8.8% from the stock since early last week. The drop tracks the broader oil downturn: US crude is trading at $84.21 per barrel, down sharply from levels earlier this month, after a tech-driven sell-off and hawkish Federal Reserve stance spooked investors out of commodities on December 11th. Oil weakness hits energy companies directly \u2014 lower crude prices compress the profit margin between what refiners buy crude for and what they sell refined products for.\n\nThe gap between US and world oil prices (US at $84, world at $101) suggests demand concerns in America, possibly tied to economic uncertainty from the Fed tightening cycle. While geopolitical developments around Iran and energy infrastructure moves by competitors like BP's North Sea exit are in play, they don't appear to be the primary driver of today's or this week's move \u2014 the timing and magnitude align much more closely with the broader commodity and stock market jolt that hit on December 11th.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 112,
-    "inputTokens": 97788,
-    "outputTokens": 24866,
-    "estimatedCostUsd": 0.222118,
-    "lastCallHour": "2026-12-14T15"
+    "callsThisMonth": 113,
+    "inputTokens": 98664,
+    "outputTokens": 25101,
+    "estimatedCostUsd": 0.224169,
+    "lastCallHour": "2026-12-14T16"
   }
 }
