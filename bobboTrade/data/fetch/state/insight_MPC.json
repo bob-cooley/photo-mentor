@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-14T16:03:38.023469+00:00",
-  "text": "Marathon Petroleum moved barely at all today, up 0.12%, closing at $348.14 after a two-week slide of 6.3%. The lack of movement today appears disconnected from the day's news flow\u2014nothing in the broader energy or geopolitical stories released today offers a clear reason for a micro-move. That said, the two-week decline reflects real headwinds: US crude has fallen from the $90s range, oil refineries are running at high capacity (97.7%), and storage levels remain ample, all of which compress the margins refiners earn on turning crude into fuel.\n\nThe broader context suggests MPC has been caught in a pullback tied to softer oil prices and refinery oversupply. While geopolitical risks around Iran could theoretically tighten global oil markets, the actual price signals\u2014US crude at $84.21 versus world oil at $101.36\u2014show that US domestic supply remains relatively abundant. High refinery utilization rates and inventory levels don't support tighter margins ahead without a demand shock or oil rally neither the data nor today's news indicates is imminent.",
+  "fetchedAt": "2026-12-14T17:03:44.947670+00:00",
+  "text": "Marathon Petroleum stock fell 0.69% today and has lost 7.09% over the past two weeks, tracking a broader pullback in energy stocks tied to weakening crude prices and global economic concerns. US oil has dipped to $84.21 per barrel\u2014down significantly from earlier in the period\u2014while central banks in the UK and India are signaling more interest rate hikes ahead, which typically dampens economic growth and fuel demand. Even with refineries running at a robust 97.7% capacity and ample crude in storage, the demand-side uncertainty is weighing on the sector.\n\nThe geopolitical backdrop adds another layer of caution. While an escalation with Iran or India trade deal progress could theoretically benefit energy markets, the competing narrative right now is one of slowing growth in major economies\u2014particularly India, where inflation remains sticky and rate hikes are expected to continue. That growth slowdown matters more to refiners' near-term outlook than production changes in the North Sea or hypothetical trade gains.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 113,
-    "inputTokens": 106184,
-    "outputTokens": 25926,
-    "estimatedCostUsd": 0.235814,
-    "lastCallHour": "2026-12-14T16"
+    "callsThisMonth": 114,
+    "inputTokens": 107159,
+    "outputTokens": 26145,
+    "estimatedCostUsd": 0.237884,
+    "lastCallHour": "2026-12-14T17"
   }
 }

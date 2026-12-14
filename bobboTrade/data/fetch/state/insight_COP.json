@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-14T16:02:55.960829+00:00",
-  "text": "ConocoPhillips fell 1.6% today, continuing a sharp four-day slide that's erased 8.8% from the stock since early last week. The drop tracks the broader oil downturn: US crude is trading at $84.21 per barrel, down sharply from levels earlier this month, after a tech-driven sell-off and hawkish Federal Reserve stance spooked investors out of commodities on December 11th. Oil weakness hits energy companies directly \u2014 lower crude prices compress the profit margin between what refiners buy crude for and what they sell refined products for.\n\nThe gap between US and world oil prices (US at $84, world at $101) suggests demand concerns in America, possibly tied to economic uncertainty from the Fed tightening cycle. While geopolitical developments around Iran and energy infrastructure moves by competitors like BP's North Sea exit are in play, they don't appear to be the primary driver of today's or this week's move \u2014 the timing and magnitude align much more closely with the broader commodity and stock market jolt that hit on December 11th.",
+  "fetchedAt": "2026-12-14T17:03:03.948245+00:00",
+  "text": "ConocoPhillips fell 1.9% today, continuing a sharp slide that's wiped out 9% over the past week. The core driver is a collapse in oil prices: U.S. crude dropped to $84.21 per barrel this week amid a broad tech-led stock sell-off and persistent concerns about Fed tightening, according to market reports. Oil refiners and producers like ConocoPhillips are directly hit when crude prices fall, since lower commodity prices shrink their revenue and profit margins.\n\nThe broader context is a widening gap between U.S. and global oil markets\u2014Brent crude is trading at $101.36 per barrel while U.S. oil sits nearly $17 lower\u2014which typically pressures American producers' margins even further. Add in geopolitical uncertainty around the Iran conflict and trade negotiations, and energy stocks are caught between downward commodity pressure and macro headwinds that have no clear near-term resolution.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 113,
-    "inputTokens": 98664,
-    "outputTokens": 25101,
-    "estimatedCostUsd": 0.224169,
-    "lastCallHour": "2026-12-14T16"
+    "callsThisMonth": 114,
+    "inputTokens": 99540,
+    "outputTokens": 25312,
+    "estimatedCostUsd": 0.2261,
+    "lastCallHour": "2026-12-14T17"
   }
 }
