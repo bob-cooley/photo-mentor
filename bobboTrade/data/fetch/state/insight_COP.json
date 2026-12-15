@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-14T21:02:23.826469+00:00",
-  "text": "ConocoPhillips fell 2.4% today, extending a steep two-week decline of nearly 10%. The drop reflects broad weakness in oil prices: US crude slumped to $84.21 per barrel today, down sharply from levels above $136 just a week ago, following a tech-driven market selloff and signals that the Federal Reserve may stay hawkish on interest rates. Oil refiners and producers like COP are directly exposed to crude prices, so when oil tanks, their revenue and profitability decline.\n\nThe broader picture shows energy markets caught between conflicting forces. While geopolitical risk in the Middle East\u2014including Trump's remarks about escalating against Iran\u2014would normally support oil prices, it's being overwhelmed right now by recession fears tied to aggressive Fed policy and AI-trade volatility. Additionally, India's higher-than-expected inflation could prompt rate hikes there, further dampening global demand for energy and other commodities.",
+  "fetchedAt": "2026-12-15T08:15:53.698342+00:00",
+  "text": "ConocoPhillips fell 2.4% today, extending a steep two-week decline of 9.5% that accelerated sharply on December 11th when oil prices plunged during a broader tech-driven stock market sell-off. The timing matters: US oil dropped below $85 per barrel while crude fell to multi-month lows, and energy stocks\u2014especially integrated oil companies like COP that profit from crude price levels\u2014tend to fall in tandem with the commodity itself.\n\nThe backdrop suggests the losses reflect genuine demand concerns rather than company-specific trouble. A tech sector rout and tighter monetary policy from the Fed typically weaken the economic outlook and reduce expectations for fuel consumption. While geopolitical risk around Iran (mentioned in today's news) could theoretically support oil prices, it has not offset the broader market nervousness; the gap between US crude (now $84) and global prices ($101) reflects supply constraints, but the downward pressure on both has dominated COP's stock price.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 118,
-    "inputTokens": 102969,
-    "outputTokens": 26132,
-    "estimatedCostUsd": 0.233629,
-    "lastCallHour": "2026-12-14T21"
+    "callsThisMonth": 119,
+    "inputTokens": 103808,
+    "outputTokens": 26351,
+    "estimatedCostUsd": 0.235563,
+    "lastCallHour": "2026-12-15T08"
   }
 }

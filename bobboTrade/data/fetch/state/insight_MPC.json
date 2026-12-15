@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-14T21:03:33.205501+00:00",
-  "text": "Marathon Petroleum has fallen 1% today and 7.4% over two weeks as crude oil prices have weakened significantly. US oil dropped to $84.21 per barrel\u2014a meaningful decline that directly pressures refiner margins, since refiners buy crude and sell refined products (gasoline, diesel) at prices that don't always keep pace with oil declines. At the same time, the spread between US and world oil prices has widened to $17 per barrel, an unusual gap that can hurt refiner economics.\n\nThe broader backdrop adds headwind: Bank of England signals suggest tighter monetary policy ahead, which typically weakens economic growth and fuel demand globally. India's inflation data and talk of additional rate hikes there point to the same direction\u2014tightening financial conditions worldwide that could dampen energy consumption over the coming months. Refineries are running at 97.7% capacity, so there's little room to cut production if demand softens.",
+  "fetchedAt": "2026-12-15T08:16:43.533906+00:00",
+  "text": "Marathon Petroleum fell 1% today and is down 7.4% over two weeks, tracking a broader pullback in refiner stocks as crude oil prices have diverged sharply. US crude is trading at $84/barrel while global oil sits at $101/barrel\u2014a gap that narrows refining margins, the profit refiners make by turning cheap oil into gasoline and diesel. With refineries already running at 97.7% capacity and storage levels elevated (gasoline, diesel, and heating oil all above normal), there's less room for refiners to push out extra volume and offset thinner margins.\n\nThe timing matters: geopolitical tensions with Iran have been a bright spot for energy prices, but comments this week about potential US escalation haven't lifted crude enough to close the price gap, and talk of interest rate hikes from the Bank of England suggests tighter financial conditions ahead that could dampen fuel demand. Refiner stocks tend to struggle when margins compress and growth headwinds loom, which is what the data shows over the past two weeks.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 118,
-    "inputTokens": 110984,
-    "outputTokens": 26998,
-    "estimatedCostUsd": 0.245974,
-    "lastCallHour": "2026-12-14T21"
+    "callsThisMonth": 119,
+    "inputTokens": 111923,
+    "outputTokens": 27225,
+    "estimatedCostUsd": 0.248048,
+    "lastCallHour": "2026-12-15T08"
   }
 }
