@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-15T13:05:33.443415+00:00",
-  "text": "Marathon Petroleum fell 1% today, extending a 7.4% decline over two weeks, as crude oil prices have drifted lower while the company operates refineries at high utilization. US crude is trading at $84.21 per barrel, down from levels that would have supported stronger refining margins earlier in the month. Refineries are running at 97.7% capacity with gasoline and diesel inventories elevated, meaning there's less pricing power and less room for profit on each barrel processed.\n\nBroader headwinds are weighing on energy stocks: interest rate expectations from the Bank of England and potential US windfall taxes on oil company profits both suggest tighter financial conditions and regulatory pressure on the sector. The geopolitical uncertainty around Iran\u2014with talk of escalated US military action\u2014creates volatility in crude prices that refiners like Marathon must navigate, but hasn't yet spiked oil prices high enough to offset the margin compression from sluggish demand signals.",
+  "fetchedAt": "2026-12-15T14:08:40.147635+00:00",
+  "text": "Marathon Petroleum fell 1% today and is down 7.4% over two weeks as crude oil prices have weakened significantly. US oil dropped to $84 a barrel while the global benchmark sits at $101\u2014a large gap that typically pressures US refiner margins, since refiners buy crude at global prices but sell products into a market affected by US-focused demand. The stock's decline tracks this deterioration in the refining spread, the difference between what a refiner pays for crude and what it earns from selling gasoline and diesel.\n\nBroader energy market uncertainty is also weighing on the sector. Talk of an oil windfall tax and escalating geopolitical rhetoric around Iran\u2014which could disrupt global oil supplies\u2014create conflicting pressures: potential supply shocks that lift crude prices, but also regulatory risk that eats into refiner profits. With refineries already running at 97.7% capacity, there's limited upside from production volume, so the stock is exposed mainly to margin compression from the crude price environment.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 120,
-    "inputTokens": 112854,
-    "outputTokens": 27433,
-    "estimatedCostUsd": 0.250019,
-    "lastCallHour": "2026-12-15T13"
+    "callsThisMonth": 121,
+    "inputTokens": 113785,
+    "outputTokens": 27654,
+    "estimatedCostUsd": 0.252055,
+    "lastCallHour": "2026-12-15T14"
   }
 }
