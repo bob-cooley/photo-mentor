@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-15T14:08:40.147635+00:00",
-  "text": "Marathon Petroleum fell 1% today and is down 7.4% over two weeks as crude oil prices have weakened significantly. US oil dropped to $84 a barrel while the global benchmark sits at $101\u2014a large gap that typically pressures US refiner margins, since refiners buy crude at global prices but sell products into a market affected by US-focused demand. The stock's decline tracks this deterioration in the refining spread, the difference between what a refiner pays for crude and what it earns from selling gasoline and diesel.\n\nBroader energy market uncertainty is also weighing on the sector. Talk of an oil windfall tax and escalating geopolitical rhetoric around Iran\u2014which could disrupt global oil supplies\u2014create conflicting pressures: potential supply shocks that lift crude prices, but also regulatory risk that eats into refiner profits. With refineries already running at 97.7% capacity, there's limited upside from production volume, so the stock is exposed mainly to margin compression from the crude price environment.",
+  "fetchedAt": "2026-12-15T15:02:34.093864+00:00",
+  "text": "Marathon Petroleum fell 9.4% over two weeks, with today's modest bounce doing little to reverse that slide. The sharpest drops came on December 11th, when the stock fell nearly $11 in a single day\u2014timing that lines up with Bank of England signals of back-to-back interest rate hikes. Rising interest rates typically weigh on refiner valuations since they increase borrowing costs and can slow economic activity that drives fuel demand. Today's small uptick suggests some stabilization, but it hasn't reversed the damage from that rate-driven selloff.\n\nThe refining sector is also dealing with competing pressures that muddy the picture. U.S. crude is relatively cheap at $84 per barrel while global oil trades at $101\u2014a gap that normally favors American refiners like Marathon\u2014yet refineries are already running at 97.7% capacity with high gasoline and diesel stockpiles. At the same time, talk of a potential windfall tax on oil companies and escalating Iran tensions (which could disrupt global oil supplies) create uncertainty about where energy markets head from here.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 121,
-    "inputTokens": 113785,
-    "outputTokens": 27654,
-    "estimatedCostUsd": 0.252055,
-    "lastCallHour": "2026-12-15T14"
+    "callsThisMonth": 122,
+    "inputTokens": 114715,
+    "outputTokens": 27893,
+    "estimatedCostUsd": 0.25418,
+    "lastCallHour": "2026-12-15T15"
   }
 }
