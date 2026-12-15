@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-15T15:02:34.093864+00:00",
-  "text": "Marathon Petroleum fell 9.4% over two weeks, with today's modest bounce doing little to reverse that slide. The sharpest drops came on December 11th, when the stock fell nearly $11 in a single day\u2014timing that lines up with Bank of England signals of back-to-back interest rate hikes. Rising interest rates typically weigh on refiner valuations since they increase borrowing costs and can slow economic activity that drives fuel demand. Today's small uptick suggests some stabilization, but it hasn't reversed the damage from that rate-driven selloff.\n\nThe refining sector is also dealing with competing pressures that muddy the picture. U.S. crude is relatively cheap at $84 per barrel while global oil trades at $101\u2014a gap that normally favors American refiners like Marathon\u2014yet refineries are already running at 97.7% capacity with high gasoline and diesel stockpiles. At the same time, talk of a potential windfall tax on oil companies and escalating Iran tensions (which could disrupt global oil supplies) create uncertainty about where energy markets head from here.",
+  "fetchedAt": "2026-12-15T16:03:24.529011+00:00",
+  "text": "Marathon Petroleum fell 2.8% today, extending a two-week decline of nearly 12%. The drop comes as crude oil prices have retreated sharply\u2014US oil sits at $84 a barrel, down from levels in the $90s just days ago\u2014which directly shrinks refiner margins (the profit spread between what they pay for crude and what they earn from selling gas and diesel). Refineries are running at 97.7% capacity, so there's little room to boost volumes to offset tighter margins, and storage levels across gasoline, diesel, and crude are all elevated, adding further pressure on prices producers can charge.\n\nThe broader headwinds also include political risk: lawmakers are debating a windfall tax on oil companies, and escalating rhetoric around military action in Iran\u2014a major oil-producing region\u2014creates uncertainty over whether crude supplies will tighten or face disruption. These factors together have weighed on the entire energy sector over the past two weeks, not just Marathon.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 122,
-    "inputTokens": 114715,
-    "outputTokens": 27893,
-    "estimatedCostUsd": 0.25418,
-    "lastCallHour": "2026-12-15T15"
+    "callsThisMonth": 123,
+    "inputTokens": 115644,
+    "outputTokens": 28107,
+    "estimatedCostUsd": 0.256179,
+    "lastCallHour": "2026-12-15T16"
   }
 }
