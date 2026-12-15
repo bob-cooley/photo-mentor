@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-15T16:03:24.529011+00:00",
-  "text": "Marathon Petroleum fell 2.8% today, extending a two-week decline of nearly 12%. The drop comes as crude oil prices have retreated sharply\u2014US oil sits at $84 a barrel, down from levels in the $90s just days ago\u2014which directly shrinks refiner margins (the profit spread between what they pay for crude and what they earn from selling gas and diesel). Refineries are running at 97.7% capacity, so there's little room to boost volumes to offset tighter margins, and storage levels across gasoline, diesel, and crude are all elevated, adding further pressure on prices producers can charge.\n\nThe broader headwinds also include political risk: lawmakers are debating a windfall tax on oil companies, and escalating rhetoric around military action in Iran\u2014a major oil-producing region\u2014creates uncertainty over whether crude supplies will tighten or face disruption. These factors together have weighed on the entire energy sector over the past two weeks, not just Marathon.",
+  "fetchedAt": "2026-12-15T17:04:04.600055+00:00",
+  "text": "Marathon Petroleum dropped 3.3% today, extending a sharp two-week decline of 12.4%. The move tracks a broader retreat in energy stocks tied to weakness in crude oil prices\u2014US oil fell to $84.21 per barrel today while global crude sits at $101.36, a gap that typically squeezes refiner margins. Refineries are running at 97.7% capacity with gasoline and diesel inventories elevated, meaning refiners are producing at full tilt into a market with ample supply, which pressures the profit they can extract from each barrel processed.\n\nThe timing of this decline also coincides with rising interest rate expectations in the UK (and by extension, broader monetary tightening concerns), which typically weigh on cyclical stocks like refiners. Meanwhile, geopolitical risk in the Middle East\u2014Iran attacking tankers\u2014hasn't been enough to sustainably lift oil prices, leaving refiners caught between high operating rates and compressed spreads.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 123,
-    "inputTokens": 115644,
-    "outputTokens": 28107,
-    "estimatedCostUsd": 0.256179,
-    "lastCallHour": "2026-12-15T16"
+    "callsThisMonth": 124,
+    "inputTokens": 116563,
+    "outputTokens": 28316,
+    "estimatedCostUsd": 0.258143,
+    "lastCallHour": "2026-12-15T17"
   }
 }
