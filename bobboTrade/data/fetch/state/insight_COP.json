@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-15T19:02:09.809948+00:00",
-  "text": "ConocoPhillips fell 1.5% today to $123.42, extending a sharp two-week decline of nearly 12%. The core driver is the collapse in oil prices: US crude has fallen to $84.21 per barrel, down sharply from the $136+ levels just a week ago. This plunge was triggered by a broader tech-led sell-off on December 11th that spooked global markets and sent oil into multi-month lows \u2014 oil companies' earnings and stock prices move directly with the price they can sell crude for, so when crude drops this fast, so do their stocks.\n\nThe severity of the decline also reflects mounting political pressure on oil profits. A proposed windfall tax on \"Iran war profits\" is being debated in the Senate, with Exxon publicly warning that excessive taxation could push fuel costs higher \u2014 this regulatory uncertainty adds to investors' unease about the sector's near-term earnings power. While gas prices at the pump have eased recently, Middle East supply risks remain elevated due to Iranian attacks on tankers, which keeps the longer-term oil market fragile underneath these short-term losses.",
+  "fetchedAt": "2026-12-15T20:02:08.688468+00:00",
+  "text": "ConocoPhillips fell 1.4% today to close at $123.50, extending a sharp two-week slide of nearly 12%. The decline follows a broader oil sector selloff that accelerated on December 11th when a tech-driven market downturn sent crude prices plummeting to multi-month lows. US oil is currently trading at $84.21 per barrel\u2014down significantly from where it started this period\u2014which directly pressures the earnings outlook for oil companies regardless of their operational efficiency.\n\nThe stock's weakness also reflects emerging headwinds specific to the industry: a proposed windfall tax on oil company profits is gaining traction in Congress, with Exxon publicly warning senators that such taxes would ultimately raise fuel costs for consumers. For an integrated energy company like ConocoPhillips, the combination of lower oil prices and the threat of windfall taxation creates a pincer effect on profitability and investor confidence.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 126,
-    "inputTokens": 109589,
-    "outputTokens": 27834,
-    "estimatedCostUsd": 0.248759,
-    "lastCallHour": "2026-12-15T19"
+    "callsThisMonth": 127,
+    "inputTokens": 110408,
+    "outputTokens": 28038,
+    "estimatedCostUsd": 0.250598,
+    "lastCallHour": "2026-12-15T20"
   }
 }

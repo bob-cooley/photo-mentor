@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-15T19:02:58.676949+00:00",
-  "text": "Marathon Petroleum fell 2.5% today, extending a 11.7% slide over two weeks. The timing aligns with broader market pressure on refiners: US crude oil prices have dropped sharply (the US-global price gap has widened to $17 per barrel), and gasoline prices have eased to their lowest since early March, which typically squeezes refiner margins. Meanwhile, refineries are running at 97.7% capacity with high product inventories (gasoline storage at 223 million barrels, diesel at 113 million), leaving limited room to pass higher crude costs to customers.\n\nThere's also an underlying headwind from policy risk: Exxon warned senators on December 15th that a proposed oil windfall tax would raise fuel costs, signaling that industry pressure from Congress is mounting. Combined with the Bank of England's shift toward more aggressive rate hikes (which can slow economic growth and demand for fuels), energy stocks are facing both near-term margin compression and longer-term uncertainty.",
+  "fetchedAt": "2026-12-15T20:02:40.218381+00:00",
+  "text": "MPC fell 2.2% today, closing a two-week slide of 11.4%. The oil refining sector has been under pressure as crude prices diverged: US oil sits at $84/barrel while global oil trades at $101/barrel, widening the discount for domestic refiners. Meanwhile, gasoline prices have dipped to their lowest since early March, which typically squeezes refiner margins\u2014the profit refiners make by turning crude into fuel. That margin compression, combined with rising interest-rate expectations from Bank of England signals, has weighed on energy stocks broadly.\n\nRefineries are running near capacity at 97.7%, so the decline isn't about underutilization; it's about the economics of what they're refining. The wide gap between US and global oil prices means refiners can't benefit from an oil price rebound the way they normally would, and cheaper gasoline at the pump signals softer demand or sufficient supply\u2014neither good for refiner profitability.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 126,
-    "inputTokens": 118401,
-    "outputTokens": 28737,
-    "estimatedCostUsd": 0.262086,
-    "lastCallHour": "2026-12-15T19"
+    "callsThisMonth": 127,
+    "inputTokens": 119320,
+    "outputTokens": 28952,
+    "estimatedCostUsd": 0.26408,
+    "lastCallHour": "2026-12-15T20"
   }
 }
