@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-15T08:15:53.698342+00:00",
-  "text": "ConocoPhillips fell 2.4% today, extending a steep two-week decline of 9.5% that accelerated sharply on December 11th when oil prices plunged during a broader tech-driven stock market sell-off. The timing matters: US oil dropped below $85 per barrel while crude fell to multi-month lows, and energy stocks\u2014especially integrated oil companies like COP that profit from crude price levels\u2014tend to fall in tandem with the commodity itself.\n\nThe backdrop suggests the losses reflect genuine demand concerns rather than company-specific trouble. A tech sector rout and tighter monetary policy from the Fed typically weaken the economic outlook and reduce expectations for fuel consumption. While geopolitical risk around Iran (mentioned in today's news) could theoretically support oil prices, it has not offset the broader market nervousness; the gap between US crude (now $84) and global prices ($101) reflects supply constraints, but the downward pressure on both has dominated COP's stock price.",
+  "fetchedAt": "2026-12-15T13:03:30.921378+00:00",
+  "text": "ConocoPhillips fell 2.4% today as oil prices weakened sharply\u2014US crude dropped to $84.21 per barrel, nearly $7 below world prices, signaling weak domestic demand even as global crude holds above $101. The stock has cratered 9.5% in just two weeks, with the sharpest drops coming on December 11th when a tech sell-off and hawkish Federal Reserve comments sent oil to multi-month lows, rattling investor confidence across energy stocks.\n\nThe divergence between US and world oil prices matters here: when American oil trades at a steep discount, it typically reflects oversupply or sluggish refining demand at home, which directly pressures margins and earnings for a major oil producer like ConocoPhillips. The uncertainty around a potential windfall tax on oil companies\u2014now under Senate scrutiny in the wake of the Iran conflict\u2014adds another layer of pressure, as investors worry about future earnings being clawed back by policymakers.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 119,
-    "inputTokens": 103808,
-    "outputTokens": 26351,
-    "estimatedCostUsd": 0.235563,
-    "lastCallHour": "2026-12-15T08"
+    "callsThisMonth": 120,
+    "inputTokens": 104639,
+    "outputTokens": 26570,
+    "estimatedCostUsd": 0.237489,
+    "lastCallHour": "2026-12-15T13"
   }
 }
