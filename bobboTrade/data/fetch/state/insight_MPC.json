@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-15T18:02:55.441224+00:00",
-  "text": "Marathon Petroleum's stock fell 2.6% today, extending a two-week decline of nearly 12%. The drop tracks with falling gasoline prices\u2014which hit their lowest level since early March\u2014even though US crude oil is holding steady around $84 a barrel. For a refiner, lower product prices directly compress margins, since the profit depends on the gap between what they pay for crude and what they sell refined fuel for. Refineries are running at 97.7% capacity, so there's little room to cut production and stabilize that spread.\n\nThe broader headwind is tightening financial conditions: the Bank of England signaled it's unlikely to pause rate hikes, which ripples through global markets and tends to weaken demand for fuels. Meanwhile, geopolitical risk in the Middle East\u2014Iran's ongoing tanker attacks\u2014hasn't been enough to push crude prices up, suggesting markets see adequate supply despite the tension.",
+  "fetchedAt": "2026-12-15T19:02:58.676949+00:00",
+  "text": "Marathon Petroleum fell 2.5% today, extending a 11.7% slide over two weeks. The timing aligns with broader market pressure on refiners: US crude oil prices have dropped sharply (the US-global price gap has widened to $17 per barrel), and gasoline prices have eased to their lowest since early March, which typically squeezes refiner margins. Meanwhile, refineries are running at 97.7% capacity with high product inventories (gasoline storage at 223 million barrels, diesel at 113 million), leaving limited room to pass higher crude costs to customers.\n\nThere's also an underlying headwind from policy risk: Exxon warned senators on December 15th that a proposed oil windfall tax would raise fuel costs, signaling that industry pressure from Congress is mounting. Combined with the Bank of England's shift toward more aggressive rate hikes (which can slow economic growth and demand for fuels), energy stocks are facing both near-term margin compression and longer-term uncertainty.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 125,
-    "inputTokens": 117482,
-    "outputTokens": 28516,
-    "estimatedCostUsd": 0.260062,
-    "lastCallHour": "2026-12-15T18"
+    "callsThisMonth": 126,
+    "inputTokens": 118401,
+    "outputTokens": 28737,
+    "estimatedCostUsd": 0.262086,
+    "lastCallHour": "2026-12-15T19"
   }
 }
