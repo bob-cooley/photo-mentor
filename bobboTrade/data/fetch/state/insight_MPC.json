@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-15T20:02:40.218381+00:00",
-  "text": "MPC fell 2.2% today, closing a two-week slide of 11.4%. The oil refining sector has been under pressure as crude prices diverged: US oil sits at $84/barrel while global oil trades at $101/barrel, widening the discount for domestic refiners. Meanwhile, gasoline prices have dipped to their lowest since early March, which typically squeezes refiner margins\u2014the profit refiners make by turning crude into fuel. That margin compression, combined with rising interest-rate expectations from Bank of England signals, has weighed on energy stocks broadly.\n\nRefineries are running near capacity at 97.7%, so the decline isn't about underutilization; it's about the economics of what they're refining. The wide gap between US and global oil prices means refiners can't benefit from an oil price rebound the way they normally would, and cheaper gasoline at the pump signals softer demand or sufficient supply\u2014neither good for refiner profitability.",
+  "fetchedAt": "2026-12-15T21:03:44.681237+00:00",
+  "text": "Marathon Petroleum has fallen 2.6% today, extending a sharp 11.7% drop over two weeks. The immediate catalyst appears to be rising interest rate expectations in the UK, which typically weighs on energy stocks by increasing borrowing costs and signaling broader economic slowdown. Meanwhile, U.S. crude oil prices sit at $84/barrel\u2014well below the global benchmark of $101\u2014which narrows the profit margins refineries earn by processing cheaper crude into finished fuels; combined with high gasoline and diesel inventories, this squeeze on refinery economics is pressuring the stock.\n\nThe broader concern for refiners right now is the gap between U.S. and global oil prices. That $17 spread reflects ample domestic supply despite Middle East tensions, leaving refiners with limited pricing power even as they run at near-capacity (97.7%). Political risk\u2014including talk of windfall taxes on oil profits and Middle East geopolitical fragility\u2014adds uncertainty to the investment case without yet delivering the sustained high prices that would offset margin compression.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 127,
-    "inputTokens": 119320,
-    "outputTokens": 28952,
-    "estimatedCostUsd": 0.26408,
-    "lastCallHour": "2026-12-15T20"
+    "callsThisMonth": 128,
+    "inputTokens": 120239,
+    "outputTokens": 29176,
+    "estimatedCostUsd": 0.266119,
+    "lastCallHour": "2026-12-15T21"
   }
 }

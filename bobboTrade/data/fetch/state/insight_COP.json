@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-15T20:02:08.688468+00:00",
-  "text": "ConocoPhillips fell 1.4% today to close at $123.50, extending a sharp two-week slide of nearly 12%. The decline follows a broader oil sector selloff that accelerated on December 11th when a tech-driven market downturn sent crude prices plummeting to multi-month lows. US oil is currently trading at $84.21 per barrel\u2014down significantly from where it started this period\u2014which directly pressures the earnings outlook for oil companies regardless of their operational efficiency.\n\nThe stock's weakness also reflects emerging headwinds specific to the industry: a proposed windfall tax on oil company profits is gaining traction in Congress, with Exxon publicly warning senators that such taxes would ultimately raise fuel costs for consumers. For an integrated energy company like ConocoPhillips, the combination of lower oil prices and the threat of windfall taxation creates a pincer effect on profitability and investor confidence.",
+  "fetchedAt": "2026-12-15T21:02:20.005773+00:00",
+  "text": "ConocoPhillips fell 1.8% today, continuing a sharp two-week decline that has wiped out nearly 12% of the stock's value since early December. The immediate trigger is the broader oil market weakness: US crude has dropped to $84 a barrel, pulled down by a tech-driven global sell-off and recession concerns that have investors fleeing risk assets. The bigger problem is the structural squeeze on refining margins \u2014 crude prices have fallen much faster than gas prices at the pump, which remain stubbornly elevated, meaning refiners' ability to profit from turning oil into fuel is narrowing.\n\nThe sell-off also reflects political risk hanging over the sector. Talk of a windfall tax on oil companies' profits (confirmed by Exxon's recent Senate testimony warning of fuel cost increases) adds uncertainty to future earnings, and the sharp move in just four trading days suggests investors are repricing the stock downward on multiple fronts at once \u2014 weak energy demand, tighter margins, and now potential tax headwinds.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 127,
-    "inputTokens": 110408,
-    "outputTokens": 28038,
-    "estimatedCostUsd": 0.250598,
-    "lastCallHour": "2026-12-15T20"
+    "callsThisMonth": 128,
+    "inputTokens": 111227,
+    "outputTokens": 28261,
+    "estimatedCostUsd": 0.252532,
+    "lastCallHour": "2026-12-15T21"
   }
 }
