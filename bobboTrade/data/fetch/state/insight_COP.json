@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-15T17:02:14.572447+00:00",
-  "text": "ConocoPhillips fell 0.8% today to $124.26, extending a sharp two-week decline of 11%. The main driver is the broader oil price collapse: US crude has dropped to $84.21 per barrel, down from the $136+ range two weeks ago, following a tech-driven sell-off that spooked global markets on December 11th. Oil refiners and producers move closely with the price of crude, so when oil tanks, their stock prices follow.\n\nThe divergence between US oil ($84) and world oil ($101) suggests some of the decline is specific pressure on American supply or demand, though geopolitical risk\u2014Iran's ongoing attacks on tankers in the Middle East\u2014hasn't been enough to stabilize prices. The separate discussion about windfall taxes on oil companies may also weigh on investor sentiment around the sector's near-term earnings outlook.",
+  "fetchedAt": "2026-12-15T18:02:09.179537+00:00",
+  "text": "COP fell 1% today to $124.03, continuing a sharp two-week decline of 11%. The main driver is the broader oil price crash: US crude has fallen to $84 per barrel, down significantly from levels that supported the stock just days ago. This collapse began around December 11 when a tech sell-off and hawkish Federal Reserve stance spooked global investors, sending oil plunging to multi-month lows. As an oil producer, ConocoPhillips's earnings power directly tracks crude prices\u2014lower oil means lower revenue and profits, regardless of what the company itself does.\n\nThe slide has accelerated this past week partly due to political uncertainty. Senate inquiries into an oil windfall tax have raised investor concerns about potential profit limits on energy companies, adding regulatory risk on top of the commodity price decline. Meanwhile, while gas prices at the pump have eased to their lowest since March, the geopolitical fragility in the Middle East\u2014with Iran attacking tankers\u2014keeps the oil market volatile and limits any upside support for the stock.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 124,
-    "inputTokens": 107950,
-    "outputTokens": 27359,
-    "estimatedCostUsd": 0.244745,
-    "lastCallHour": "2026-12-15T17"
+    "callsThisMonth": 125,
+    "inputTokens": 108770,
+    "outputTokens": 27588,
+    "estimatedCostUsd": 0.24671,
+    "lastCallHour": "2026-12-15T18"
   }
 }

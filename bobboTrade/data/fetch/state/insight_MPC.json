@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-15T17:04:04.600055+00:00",
-  "text": "Marathon Petroleum dropped 3.3% today, extending a sharp two-week decline of 12.4%. The move tracks a broader retreat in energy stocks tied to weakness in crude oil prices\u2014US oil fell to $84.21 per barrel today while global crude sits at $101.36, a gap that typically squeezes refiner margins. Refineries are running at 97.7% capacity with gasoline and diesel inventories elevated, meaning refiners are producing at full tilt into a market with ample supply, which pressures the profit they can extract from each barrel processed.\n\nThe timing of this decline also coincides with rising interest rate expectations in the UK (and by extension, broader monetary tightening concerns), which typically weigh on cyclical stocks like refiners. Meanwhile, geopolitical risk in the Middle East\u2014Iran attacking tankers\u2014hasn't been enough to sustainably lift oil prices, leaving refiners caught between high operating rates and compressed spreads.",
+  "fetchedAt": "2026-12-15T18:02:55.441224+00:00",
+  "text": "Marathon Petroleum's stock fell 2.6% today, extending a two-week decline of nearly 12%. The drop tracks with falling gasoline prices\u2014which hit their lowest level since early March\u2014even though US crude oil is holding steady around $84 a barrel. For a refiner, lower product prices directly compress margins, since the profit depends on the gap between what they pay for crude and what they sell refined fuel for. Refineries are running at 97.7% capacity, so there's little room to cut production and stabilize that spread.\n\nThe broader headwind is tightening financial conditions: the Bank of England signaled it's unlikely to pause rate hikes, which ripples through global markets and tends to weaken demand for fuels. Meanwhile, geopolitical risk in the Middle East\u2014Iran's ongoing tanker attacks\u2014hasn't been enough to push crude prices up, suggesting markets see adequate supply despite the tension.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 124,
-    "inputTokens": 116563,
-    "outputTokens": 28316,
-    "estimatedCostUsd": 0.258143,
-    "lastCallHour": "2026-12-15T17"
+    "callsThisMonth": 125,
+    "inputTokens": 117482,
+    "outputTokens": 28516,
+    "estimatedCostUsd": 0.260062,
+    "lastCallHour": "2026-12-15T18"
   }
 }
