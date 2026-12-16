@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-16T15:02:54.749162+00:00",
-  "text": "Marathon Petroleum has fallen nearly 1% today and 12% over two weeks, driven by a sharp decline in U.S. crude oil prices\u2014down to $84 per barrel from higher levels just weeks ago. This matters because refiners like Marathon profit from the difference between what they pay for crude and what they can sell refined products for; a faster drop in oil prices than in gasoline and diesel prices can squeeze those margins. Despite refineries running at nearly 98% capacity, gasoline and diesel stockpiles remain relatively high, which suggests demand isn't strong enough to absorb the supply at premium prices.\n\nThe broader context is tension between geopolitical risk and actual fuel demand. While Middle East instability and threats of expanded U.S. military action against Iran keep global oil prices elevated (at $101 per barrel), domestic U.S. crude is trading at a steep discount\u2014a sign that American refiners aren't facing a supply crunch despite the headlines. Meanwhile, political pressure around windfall taxes on oil profits adds regulatory uncertainty that could weigh on refiner stocks, even if such taxes haven't materialized yet.",
+  "fetchedAt": "2026-12-16T16:02:46.123272+00:00",
+  "text": "Marathon Petroleum stock fell 0.39% today and has dropped 11% over two weeks, tracking a broader pullback in refining stocks as crude oil prices have weakened significantly. US oil is trading at $84/barrel versus $101 globally, and while refineries are running near full capacity at 97.7%, the gap between domestic and international crude prices weighs on refining margins\u2014the profit refiners make by turning crude into fuel.\n\nThe recent geopolitical uncertainty around Iran has also created headwinds for the sector, despite occasional headlines suggesting potential escalation. Even as fuel prices have eased to their lowest since March, refiners face structural pressure: windfall tax proposals in Congress and volatile Middle East tensions create an uncertain outlook that's pushing cautious investors out of energy stocks.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 132,
-    "inputTokens": 123914,
-    "outputTokens": 30060,
-    "estimatedCostUsd": 0.274214,
-    "lastCallHour": "2026-12-16T15"
+    "callsThisMonth": 133,
+    "inputTokens": 124826,
+    "outputTokens": 30230,
+    "estimatedCostUsd": 0.275976,
+    "lastCallHour": "2026-12-16T16"
   }
 }

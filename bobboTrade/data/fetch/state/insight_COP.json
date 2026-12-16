@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-16T15:02:17.279130+00:00",
-  "text": "ConocoPhillips fell 0.2% today to close at $122.78, extending a sharp 12.7% decline over the past week. The main driver is the broader oil market weakness: US crude has dropped to $84.21 per barrel, down from the $136+ levels that were fueling gains just days ago. That December 11 tech sell-off and hawkish Federal Reserve stance spooked investors out of energy stocks, and oil prices have kept falling since\u2014taking energy company valuations with them, regardless of what any single operator does.\n\nThe divergence between US and global oil prices (US at $84, world at $101) reflects fragmented supply concerns rather than a broad demand recovery, so the headwind isn't easing soon. Middle East tensions continue to disrupt shipping, and while that *could* support prices, it hasn't\u2014the tech-driven sell-off and rising interest rate expectations have outweighed geopolitical risk premiums for now.",
+  "fetchedAt": "2026-12-16T16:02:11.288861+00:00",
+  "text": "ConocoPhillips stock has fallen 12.74% over two weeks, with today's modest decline continuing a sharp downtrend that accelerated after December 11th. The core driver is a broad collapse in oil prices: US crude has dropped to $84 per barrel, down from levels above $100 just weeks ago, triggered by a tech sell-off and concerns about Federal Reserve policy keeping investors out of risk assets. Since oil refiners and producers like ConocoPhillips earn directly from the price of oil they sell, this plunge in crude prices flows straight through to lower revenues and margins.\n\nThe disconnect between US oil ($84) and world oil prices ($101) also matters\u2014that gap typically signals weak domestic demand or supply glut concerns in America, further pressuring a US-based producer. While gas prices have fallen at the pump and Iran's tanker attacks create some geopolitical risk premium in global prices, neither development is enough to offset the fundamental hit from collapsing crude prices and the broader market rotation away from energy and cyclical stocks.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 132,
-    "inputTokens": 114511,
-    "outputTokens": 29053,
-    "estimatedCostUsd": 0.259776,
-    "lastCallHour": "2026-12-16T15"
+    "callsThisMonth": 133,
+    "inputTokens": 115332,
+    "outputTokens": 29281,
+    "estimatedCostUsd": 0.261737,
+    "lastCallHour": "2026-12-16T16"
   }
 }
