@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-16T14:02:52.678235+00:00",
-  "text": "Marathon Petroleum stock has fallen 2.6% today and 11.7% over two weeks as crude oil prices have weakened significantly. US oil has dropped to $84 a barrel, and while global oil sits higher at $101, the gap suggests demand concerns are outweighing supply tightness. For a refiner like Marathon, lower crude prices typically squeeze margins because they can't pass cost savings to customers as quickly as feedstock prices fall\u2014meaning less profit per barrel processed, even though refineries are running at a healthy 97.7% capacity.\n\nThe broader headwind is financial tightening: the Bank of England signaled it's preparing to raise rates again, which typically pressures energy stocks alongside broader equity weakness. While gasoline and diesel inventories remain manageable and Middle East supply risks persist, the combination of falling crude prices and rising interest rate expectations appears to be the dominant force pushing refiners lower right now.",
+  "fetchedAt": "2026-12-16T15:02:54.749162+00:00",
+  "text": "Marathon Petroleum has fallen nearly 1% today and 12% over two weeks, driven by a sharp decline in U.S. crude oil prices\u2014down to $84 per barrel from higher levels just weeks ago. This matters because refiners like Marathon profit from the difference between what they pay for crude and what they can sell refined products for; a faster drop in oil prices than in gasoline and diesel prices can squeeze those margins. Despite refineries running at nearly 98% capacity, gasoline and diesel stockpiles remain relatively high, which suggests demand isn't strong enough to absorb the supply at premium prices.\n\nThe broader context is tension between geopolitical risk and actual fuel demand. While Middle East instability and threats of expanded U.S. military action against Iran keep global oil prices elevated (at $101 per barrel), domestic U.S. crude is trading at a steep discount\u2014a sign that American refiners aren't facing a supply crunch despite the headlines. Meanwhile, political pressure around windfall taxes on oil profits adds regulatory uncertainty that could weigh on refiner stocks, even if such taxes haven't materialized yet.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 131,
-    "inputTokens": 123002,
-    "outputTokens": 29820,
-    "estimatedCostUsd": 0.272102,
-    "lastCallHour": "2026-12-16T14"
+    "callsThisMonth": 132,
+    "inputTokens": 123914,
+    "outputTokens": 30060,
+    "estimatedCostUsd": 0.274214,
+    "lastCallHour": "2026-12-16T15"
   }
 }
