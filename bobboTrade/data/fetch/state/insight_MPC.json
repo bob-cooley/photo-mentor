@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-16T17:02:46.648269+00:00",
-  "text": "Marathon Petroleum stock inched up 0.74% today, recouping a small fraction of the steep 10.8% loss over the past two weeks. The recovery came as U.S. oil refineries ran at 97.7% capacity\u2014near maximum utilization\u2014suggesting strong demand for processing, though this hasn't been enough to offset the broader headwinds: gasoline and diesel inventories remain elevated, and U.S. crude prices have fallen to $84 per barrel, reducing refining margins on the fuel the company sells.\n\nThe stock's two-week collapse reflects a widening gap between U.S. and world oil prices (U.S. at $84 versus $101 globally), which typically narrows a refiner's profit when they process cheaper domestic crude into fuel for export or domestic sale. That gap, combined with ample fuel storage and political noise around a proposed windfall tax on oil companies, has created a wall of downward pressure that today's modest bounce barely dents.",
+  "fetchedAt": "2026-12-16T18:05:04.820759+00:00",
+  "text": "Marathon Petroleum shares edged up 0.55% today after falling nearly 11% over the past two weeks, as oil refining conditions remain mixed. US crude sits at $84.21 per barrel while global crude is notably higher at $101.36\u2014a gap that typically pressures refiner margins\u2014and US refineries are running at 97.7% capacity, leaving little room to boost throughput. Gasoline and diesel inventories are elevated, which limits pricing power at the pump even as overall fuel supplies tighten due to Middle East tanker disruptions from Iran's attacks.\n\nThe stock's recent slide appears tied to the geopolitical risk and margin squeeze facing refiners: rising tensions with Iran threaten supply routes, yet US gas prices have already fallen to March lows despite that fragility, suggesting demand weakness or oversupply domestically. Added pressure comes from Senate proposals for windfall taxes on oil companies, which refiners like Exxon have warned would ultimately raise fuel costs for consumers.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 134,
-    "inputTokens": 125738,
-    "outputTokens": 30448,
-    "estimatedCostUsd": 0.277978,
-    "lastCallHour": "2026-12-16T17"
+    "callsThisMonth": 135,
+    "inputTokens": 126650,
+    "outputTokens": 30665,
+    "estimatedCostUsd": 0.279975,
+    "lastCallHour": "2026-12-16T18"
   }
 }
