@@ -5,23 +5,15 @@
  * the app shell, the JS/CSS bundle, AND the static JSON data files
  * underneath it — not just an HTML landing page.
  *
- * Replaces the earlier HTTP Basic Auth, which couldn't support a custom
- * login page: browser-native auth dialogs can't be restyled (no
- * show/hide-password toggle possible), and nothing renders behind them
- * since the server returns 401 before any page content is sent.
+ * Replaces the earlier HTTP Basic Auth, whose browser-native dialog can't
+ * be restyled and renders nothing behind it.
  *
  * The login page is a Cloudflare Turnstile check plus an Enter button.
  * Its secret key arrives in turnstile-config.php, written at deploy time
- * from the TURNSTILE_SECRET_KEY repository secret (never in git). While
- * that file is absent the older password form is served instead, so a
- * missing secret can't lock anyone out.
- *
- * To change the fallback password: generate a new bcrypt hash with
- *   htpasswd -nbBC 12 <username> <new-password>
- * and paste the hash portion (after the colon) into PASSWORD_HASH below.
+ * from the TURNSTILE_SECRET_KEY repository secret (never in git). Without
+ * that file nobody can sign in.
  */
 
-const PASSWORD_HASH = '$2y$12$xBXXPizlFlfnzlmdqq9QLu1bsOkil0tmuDDCYJnJHqCd3/.80przG';
 const SESSION_COOKIE_DAYS = 90;
 const APP_ROOT = __DIR__;
 const BASE_PATH = '/bobboTrade/';
@@ -51,22 +43,16 @@ session_start();
 $turnstileSecret = load_turnstile_secret();
 $loginError = null;
 
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    if ($turnstileSecret !== null && isset($_POST['enter'])) {
-        if (verify_turnstile((string) ($_POST['cf-turnstile-response'] ?? ''), $turnstileSecret)) {
-            sign_in();
-        }
-        $loginError = 'The check did not finish. Wait for it, then press Enter.';
-    } elseif ($turnstileSecret === null && isset($_POST['password'])) {
-        if (password_verify($_POST['password'], PASSWORD_HASH)) {
-            sign_in();
-        }
-        $loginError = 'Incorrect password. Try again.';
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['enter'])) {
+    if ($turnstileSecret !== null
+        && verify_turnstile((string) ($_POST['cf-turnstile-response'] ?? ''), $turnstileSecret)) {
+        sign_in();
     }
+    $loginError = 'The check did not finish. Wait for it, then press Enter.';
 }
 
 if (empty($_SESSION['bobbotrade_authed'])) {
-    render_login_page($loginError, $turnstileSecret !== null);
+    render_login_page($loginError);
     exit;
 }
 
@@ -112,7 +98,7 @@ function verify_turnstile(string $token, string $secret): bool
     return is_array($result) && ($result['success'] ?? false) === true;
 }
 
-function render_login_page(?string $error, bool $useTurnstile): void
+function render_login_page(?string $error): void
 {
     http_response_code($error !== null ? 401 : 200);
     header('Content-Type: text/html; charset=utf-8');
@@ -129,7 +115,7 @@ function render_login_page(?string $error, bool $useTurnstile): void
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="bobboTrade">
-<?php if ($useTurnstile): ?><script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script><?php endif; ?>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 <style>
   :root {
     --up: #34c759;
@@ -180,46 +166,6 @@ function render_login_page(?string $error, bool $useTurnstile): void
     font-size: 14px;
     margin: 0 0 24px;
   }
-  .password-field {
-    position: relative;
-    margin-bottom: 16px;
-  }
-  .password-field input {
-    width: 100%;
-    background: #14171b;
-    border: 1px solid rgba(255, 255, 255, 0.14);
-    border-radius: 12px;
-    color: #f2f3f5;
-    font-size: 17px;
-    padding: 14px 44px 14px 16px;
-  }
-  .password-field input:focus {
-    outline: 2px solid var(--up);
-    outline-offset: 1px;
-  }
-  .password-field input::placeholder {
-    color: #6b6f76;
-  }
-  .password-field button {
-    position: absolute;
-    right: 6px;
-    top: 50%;
-    transform: translateY(-50%);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: none;
-    border: none;
-    color: #a8acb1;
-    padding: 8px;
-    cursor: pointer;
-    line-height: 1;
-    opacity: 0.6;
-  }
-  .password-field button[aria-pressed="true"] {
-    color: var(--up);
-    opacity: 1;
-  }
   .login-card button[type="submit"] {
     width: 100%;
     background: var(--up);
@@ -257,39 +203,13 @@ function render_login_page(?string $error, bool $useTurnstile): void
       <p class="tagline">Private dashboard</p>
       <?php if ($error !== null): ?><p class="error" role="alert"><?= htmlspecialchars($error) ?></p><?php endif; ?>
       <form method="post">
-        <?php if ($useTurnstile): ?>
         <div class="cf-turnstile" data-sitekey="<?= htmlspecialchars(TURNSTILE_SITE_KEY) ?>" data-theme="dark"></div>
         <input type="hidden" name="enter" value="1">
-        <?php else: ?>
-        <div class="password-field">
-          <input type="password" name="password" id="password" placeholder="Password" autocomplete="current-password" autocapitalize="off" autocorrect="off" spellcheck="false" autofocus required>
-          <button type="button" id="toggle-password" aria-label="Show password" aria-pressed="false">
-            <svg id="eye-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
-            <svg id="eye-off-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><path d="M17.94 17.94A10.94 10.94 0 0 1 12 20c-7 0-11-8-11-8a18.5 18.5 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
-          </button>
-        </div>
-        <?php endif; ?>
         <button type="submit">Enter</button>
       </form>
     </div>
   </div>
   <script>
-    (function () {
-      var input = document.getElementById('password');
-      if (!input) return; // Turnstile mode has no password field
-      var toggle = document.getElementById('toggle-password');
-      var eyeIcon = document.getElementById('eye-icon');
-      var eyeOffIcon = document.getElementById('eye-off-icon');
-      toggle.addEventListener('click', function () {
-        var currentlyShowing = input.type === 'text';
-        input.type = currentlyShowing ? 'password' : 'text';
-        toggle.setAttribute('aria-label', currentlyShowing ? 'Show password' : 'Hide password');
-        toggle.setAttribute('aria-pressed', String(!currentlyShowing));
-        eyeIcon.style.display = currentlyShowing ? '' : 'none';
-        eyeOffIcon.style.display = currentlyShowing ? 'none' : '';
-      });
-    })();
-
     (function () {
       var canvas = document.getElementById('chart');
       var ctx = canvas.getContext('2d');

@@ -225,13 +225,10 @@ Turnstile setup: the site key is `TURNSTILE_SITE_KEY` in `gate.php` (the
 widget is shared with netactiv.com, so `bobcooleyphoto.com` has to be in
 its hostname list). The secret key is the `TURNSTILE_SECRET_KEY`
 repository secret; the deploy job writes it to `turnstile-config.php`
-in the build output. While that file is absent, `gate.php` serves the
-older password form (`PASSWORD_HASH`, changed with `htpasswd -nbBC 12
-<user> <new-password>`), so a missing secret can't lock anyone out.
-(`ai_insight.py` used to log into the site to read back its
-own prior usage and needed a matching secret kept in sync with this
-password — that approach was abandoned, see "AI insight" above, so
-there's no longer a second place to update.)
+in the build output. Without that file nobody can sign in, so the deploy
+job fails if the secret is missing. (`ai_insight.py` used to log into the
+site to read back its own prior usage, which needed a second copy of the
+old password. That approach was abandoned, see "AI insight" above.)
 
 ## Portfolio persistence
 
