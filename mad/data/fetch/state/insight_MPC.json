@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-11T05:32:20.662849+00:00",
-  "text": "Marathon Petroleum stock fell 2.1% today, extending a sharp decline from earlier in the week. The drop tracks a broader slide in oil prices driven by news that the U.S. House is advancing a resolution to halt the Iran conflict, which raised hopes for de-escalation and took pressure off energy markets. When geopolitical risk recedes, crude prices typically fall\u2014and refiners like Marathon feel that squeeze because lower oil costs can compress their margins if they're not fully hedged.\n\nThe sell-off fits a larger pattern this week: the stock is down roughly 4.4% from its early December peak, while U.S. crude has fallen from the mid-80s range. Refineries are running at high capacity (97.7%), and gasoline and diesel inventories are substantial, meaning there's less scarcity to support prices and margins. The disconnect between U.S. oil (now $84/barrel) and world oil ($101/barrel) also suggests weakening domestic demand relative to global supply.",
+  "fetchedAt": "2026-12-16T20:47:05.039197+00:00",
+  "text": "Marathon Petroleum bounced back slightly today after falling steeply over the past week, though it remains down more than 10% since early December. The stock's recent decline likely reflects falling gasoline prices\u2014which hit their lowest since early March\u2014that squeeze refiner margins, even as refineries continue running at high capacity (96.9%). A refiner's profit depends on the gap between what it pays for crude oil and what it sells fuel for, so cheaper gasoline at the pump means tighter profits despite steady demand.\n\nThe broader uncertainty hanging over the sector is political: lawmakers are debating a windfall tax on oil companies, and ongoing military tensions in the Middle East (Iran attacking tankers) keep crude prices volatile and unpredictable. These pressures explain why the stock has drifted lower over two weeks, though today's small gain suggests some stabilization.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 5,
-    "inputTokens": 4502,
-    "outputTokens": 1030,
-    "estimatedCostUsd": 0.009652,
-    "lastCallHour": "2026-12-11T05"
+    "callsThisMonth": 6,
+    "inputTokens": 5413,
+    "outputTokens": 1215,
+    "estimatedCostUsd": 0.011488,
+    "lastCallHour": "2026-12-16T20"
   }
 }

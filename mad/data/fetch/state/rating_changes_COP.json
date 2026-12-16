@@ -1,7 +1,7 @@
 {
   "payload": {
     "ticker": "COP",
-    "fetchedAt": "2026-12-11T05:31:54.654839+00:00",
+    "fetchedAt": "2026-12-16T20:46:07.759763+00:00",
     "source": "finance.yahoo.com",
     "windowDays": 60,
     "status": "ok",
@@ -55,16 +55,6 @@
         "targetAction": "Raises",
         "targetFrom": 161.0,
         "targetTo": 175.0
-      },
-      {
-        "date": "2026-10-15",
-        "firm": "Morgan Stanley",
-        "kind": "maintained",
-        "fromGrade": "Overweight",
-        "toGrade": "Overweight",
-        "targetAction": "Raises",
-        "targetFrom": 151.0,
-        "targetTo": 159.0
       }
     ]
   }
