@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-16T04:10:12.928388+00:00",
-  "text": "Marathon Petroleum's stock fell 2.6% today, extending a week-plus slide that has now cost it 11.7% since early December. The immediate pressure comes from a widening disconnect between U.S. and global oil prices\u2014crude is trading at $84 per barrel domestically but $101 globally\u2014a gap that squeezes refinery margins. Combined with gasoline prices falling to their lowest since early March (per today's news), refiners face tighter spreads between what they pay for crude and what they can sell refined products for, even as refineries run at a robust 97.7% capacity.\n\nThe broader headwind is mounting uncertainty around energy policy and interest rates. News of potential back-to-back rate hikes from the Bank of England signals tightening monetary conditions globally, which typically weakens energy stocks and economic demand. Add in talk of a windfall tax on oil companies\u2014aired today by one major competitor\u2014and you have a sector-wide climate of regulatory and macro concern that has weighed on the stock all week.",
+  "fetchedAt": "2026-12-16T13:07:10.358946+00:00",
+  "text": "Marathon Petroleum fell 2.6% today, extending a decline that's now hit 11.7% over two weeks. The immediate pressure likely stems from gasoline prices hitting their lowest point since early March\u2014lower fuel prices reduce refinery margins, which is the core profit driver for companies like this one. While refineries are running near capacity at 97.7%, that high utilization doesn't help if the fuel they produce is selling for less. The backdrop also includes rising interest rate expectations in Britain (which can dampen global economic growth and fuel demand) and political uncertainty around a potential windfall tax on oil companies.\n\nThe broader challenge is a widening gap between US and world oil prices (US crude at $84 versus $101 globally), which typically narrows refinery profit opportunities. Middle East supply concerns have kept global prices elevated, but that hasn't prevented domestic gasoline inventories from staying ample at 223 million barrels, suggesting weak demand or ample supply domestically despite the geopolitical risk.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 129,
-    "inputTokens": 121160,
-    "outputTokens": 29404,
-    "estimatedCostUsd": 0.26818,
-    "lastCallHour": "2026-12-16T04"
+    "callsThisMonth": 130,
+    "inputTokens": 122081,
+    "outputTokens": 29621,
+    "estimatedCostUsd": 0.270186,
+    "lastCallHour": "2026-12-16T13"
   }
 }
