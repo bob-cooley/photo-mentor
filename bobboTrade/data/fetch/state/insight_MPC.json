@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-16T18:05:04.820759+00:00",
-  "text": "Marathon Petroleum shares edged up 0.55% today after falling nearly 11% over the past two weeks, as oil refining conditions remain mixed. US crude sits at $84.21 per barrel while global crude is notably higher at $101.36\u2014a gap that typically pressures refiner margins\u2014and US refineries are running at 97.7% capacity, leaving little room to boost throughput. Gasoline and diesel inventories are elevated, which limits pricing power at the pump even as overall fuel supplies tighten due to Middle East tanker disruptions from Iran's attacks.\n\nThe stock's recent slide appears tied to the geopolitical risk and margin squeeze facing refiners: rising tensions with Iran threaten supply routes, yet US gas prices have already fallen to March lows despite that fragility, suggesting demand weakness or oversupply domestically. Added pressure comes from Senate proposals for windfall taxes on oil companies, which refiners like Exxon have warned would ultimately raise fuel costs for consumers.",
+  "fetchedAt": "2026-12-16T19:03:01.056834+00:00",
+  "text": "Marathon Petroleum stock recovered slightly today after a steep two-week decline, gaining 1.4% to close at $339.98. The rebound came as refineries operated at 97.7% capacity\u2014near maximum utilization\u2014while gasoline and diesel inventories remained relatively modest, supporting margins for refiners like Marathon. However, the broader context remains pressured: crude oil prices are sharply diverged, with U.S. oil at $84.21 per barrel but global oil trading at $101.36, reflecting Middle East supply concerns from Iranian tanker attacks that keep shipping risks elevated and constrain refined product demand.\n\nThe two-week selloff reflects deeper headwinds for the refining sector. Lawmakers are actively debating windfall taxes on oil companies (which could squeeze margins if enacted), while geopolitical escalation\u2014with Trump signaling potential U.S. military action against Iran\u2014creates uncertainty about future Middle East supply disruptions and global energy prices. These structural risks appear to outweigh the near-term support from tight refinery utilization.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 135,
-    "inputTokens": 126650,
-    "outputTokens": 30665,
-    "estimatedCostUsd": 0.279975,
-    "lastCallHour": "2026-12-16T18"
+    "callsThisMonth": 136,
+    "inputTokens": 127561,
+    "outputTokens": 30894,
+    "estimatedCostUsd": 0.282031,
+    "lastCallHour": "2026-12-16T19"
   }
 }

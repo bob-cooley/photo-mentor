@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-16T18:02:31.835970+00:00",
-  "text": "ConocoPhillips stock has fallen 12.6% over two weeks, with today's modest decline continuing a sharp selloff that accelerated on December 11th when oil prices plunged during a broader tech-driven market downturn. The stock has tracked crude oil's weakness closely \u2014 US oil dropped from around $100+ per barrel earlier in December to $84 today, and energy stocks typically decline when oil prices fall since lower crude means lower revenues and profits for producers.\n\nThe divergence between US oil ($84) and global oil ($101) suggests supply concerns remain, particularly with the Middle East tanker situation and Iran tensions cited in recent reports, but it hasn't been enough to support prices. The proposed windfall tax on oil companies, flagged by Exxon to senators, adds another headwind for the sector \u2014 uncertainty about potential new taxes can depress stock valuations even before any legislation materializes.",
+  "fetchedAt": "2026-12-16T19:02:26.852553+00:00",
+  "text": "ConocoPhillips fell 0.45% today to close at $123.60, extending a steep two-week decline of 12% that began around December 9th. The timing aligns closely with the December 11th tech sell-off that drove oil prices down to multi-month lows\u2014crude is now trading at $84.21 per barrel in the US, well below where it started the period. Oil refining and production companies like this one move sharply with oil prices, so the broader market retreat that spooked investors away from growth stocks also hit energy hard.\n\nThe stock's recent weakness also reflects a backdrop of regulatory uncertainty: senators are investigating whether oil companies made windfall profits during Middle East tensions, and at least one major competitor has publicly warned that a proposed windfall tax could raise fuel costs for consumers. While gas prices have eased since early March, Middle East supply risks from Iranian tanker attacks keep the upside on crude capped, leaving refiners stuck between lower prices and the threat of new profit taxes.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 135,
-    "inputTokens": 116982,
-    "outputTokens": 29655,
-    "estimatedCostUsd": 0.265257,
-    "lastCallHour": "2026-12-16T18"
+    "callsThisMonth": 136,
+    "inputTokens": 117811,
+    "outputTokens": 29877,
+    "estimatedCostUsd": 0.267196,
+    "lastCallHour": "2026-12-16T19"
   }
 }
