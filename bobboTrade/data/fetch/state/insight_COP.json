@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-16T20:03:59.007646+00:00",
-  "text": "ConocoPhillips fell 0.35% today to $123.47, continuing a sharp two-week decline of over 12% that tracks closely with oil prices sliding from the mid-$130s range down to the low-$80s per barrel. The core driver is the broader tech-driven selloff that began on December 11th, which sent crude oil to multi-month lows as investors reassessed growth expectations and the Federal Reserve's stance on interest rates\u2014both of which dampen demand for energy.\n\nThe company also faces a secondary headwind from political risk: lawmakers are considering a windfall tax on oil profits, which major producers like Exxon have warned would ultimately get passed on to consumers through higher fuel costs. While gas prices have recently eased, Middle East supply concerns persist given ongoing Iranian attacks on tankers, creating offsetting support that has kept the decline from accelerating further in recent days.",
+  "fetchedAt": "2026-12-16T21:03:50.911943+00:00",
+  "text": "ConocoPhillips fell 0.38% today to close at $123.51, continuing a sharp two-week decline of 12.2%. The stock has been hammered since December 9th, losing roughly $12.60 per share. The core driver is the collapse in oil prices: US crude has fallen to $77.73 a barrel, down significantly from levels that were supporting the stock earlier in the month. This matters because oil refiners and producers earn more when crude prices are higher, so the drop directly shrinks their profit potential.\n\nThe broader context amplifying the sell-off is growing political risk. A potential federal windfall tax on oil company profits \u2014 which the Senate has been inquiring about \u2014 has spooked investors, with oil companies warning it would raise fuel costs and compress margins. Combined with the tech-driven market sell-off on December 11th that pulled oil prices down to multi-month lows, the stock has faced relentless pressure over the past week.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 137,
-    "inputTokens": 118640,
-    "outputTokens": 30075,
-    "estimatedCostUsd": 0.269015,
-    "lastCallHour": "2026-12-16T20"
+    "callsThisMonth": 138,
+    "inputTokens": 119469,
+    "outputTokens": 30290,
+    "estimatedCostUsd": 0.270919,
+    "lastCallHour": "2026-12-16T21"
   }
 }

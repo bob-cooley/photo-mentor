@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-16T20:06:05.910789+00:00",
-  "text": "Marathon Petroleum stock rose 1.16% today and has recovered slightly from a steep two-week decline of 10.44%. The rebound came as U.S. oil prices steadied around $77.73 per barrel and refineries ran at 96.9% capacity\u2014near maximum utilization\u2014which supports margins for refiners like MPC. However, the broader weakness over the past two weeks reflects genuine headwinds: gasoline inventories at 226.3 million barrels remain elevated even as prices have fallen, and ongoing geopolitical tensions in the Middle East (Iranian tanker attacks) create uncertainty around future crude supply and pricing.\n\nThe stock's sharp decline from $365.90 just a week ago also reflects investor concern about the political environment. Senate pressure for an oil windfall tax (which Exxon has warned would raise fuel costs and company expenses) adds to uncertainty about refiner profitability going forward, even as near-term operational conditions\u2014high refinery utilization and stable crude prices\u2014remain solid.",
+  "fetchedAt": "2026-12-16T21:05:28.782702+00:00",
+  "text": "Marathon Petroleum bounced back today after a sharp two-week decline, gaining 1.5% to close at $340.31. The stock has fallen 10% since early December, tracking a broader pullback in oil and fuel prices\u2014crude has drifted down from the $80s, and gasoline inventories have risen to 226 million barrels, suggesting weaker demand or ample supply. The recovery today came as refineries continue running near full capacity (96.9%), but the bounce appears modest relative to the losses.\n\nThe underlying tension for refiners remains unresolved: fuel prices are falling, which typically squeezes refinery margins, while Middle East supply risks from Iran's tanker attacks persist and political debate over potential windfall taxes on oil companies adds uncertainty about future profitability. The stock's recovery today may reflect a temporary stabilization, but the downward pressure from lower commodity prices and tighter margins hasn't lifted.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 137,
-    "inputTokens": 128472,
-    "outputTokens": 31117,
-    "estimatedCostUsd": 0.284057,
-    "lastCallHour": "2026-12-16T20"
+    "callsThisMonth": 138,
+    "inputTokens": 129383,
+    "outputTokens": 31320,
+    "estimatedCostUsd": 0.285983,
+    "lastCallHour": "2026-12-16T21"
   }
 }
