@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-15T21:03:44.681237+00:00",
-  "text": "Marathon Petroleum has fallen 2.6% today, extending a sharp 11.7% drop over two weeks. The immediate catalyst appears to be rising interest rate expectations in the UK, which typically weighs on energy stocks by increasing borrowing costs and signaling broader economic slowdown. Meanwhile, U.S. crude oil prices sit at $84/barrel\u2014well below the global benchmark of $101\u2014which narrows the profit margins refineries earn by processing cheaper crude into finished fuels; combined with high gasoline and diesel inventories, this squeeze on refinery economics is pressuring the stock.\n\nThe broader concern for refiners right now is the gap between U.S. and global oil prices. That $17 spread reflects ample domestic supply despite Middle East tensions, leaving refiners with limited pricing power even as they run at near-capacity (97.7%). Political risk\u2014including talk of windfall taxes on oil profits and Middle East geopolitical fragility\u2014adds uncertainty to the investment case without yet delivering the sustained high prices that would offset margin compression.",
+  "fetchedAt": "2026-12-16T04:10:12.928388+00:00",
+  "text": "Marathon Petroleum's stock fell 2.6% today, extending a week-plus slide that has now cost it 11.7% since early December. The immediate pressure comes from a widening disconnect between U.S. and global oil prices\u2014crude is trading at $84 per barrel domestically but $101 globally\u2014a gap that squeezes refinery margins. Combined with gasoline prices falling to their lowest since early March (per today's news), refiners face tighter spreads between what they pay for crude and what they can sell refined products for, even as refineries run at a robust 97.7% capacity.\n\nThe broader headwind is mounting uncertainty around energy policy and interest rates. News of potential back-to-back rate hikes from the Bank of England signals tightening monetary conditions globally, which typically weakens energy stocks and economic demand. Add in talk of a windfall tax on oil companies\u2014aired today by one major competitor\u2014and you have a sector-wide climate of regulatory and macro concern that has weighed on the stock all week.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 128,
-    "inputTokens": 120239,
-    "outputTokens": 29176,
-    "estimatedCostUsd": 0.266119,
-    "lastCallHour": "2026-12-15T21"
+    "callsThisMonth": 129,
+    "inputTokens": 121160,
+    "outputTokens": 29404,
+    "estimatedCostUsd": 0.26818,
+    "lastCallHour": "2026-12-16T04"
   }
 }

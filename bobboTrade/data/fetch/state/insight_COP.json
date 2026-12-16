@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-15T21:02:20.005773+00:00",
-  "text": "ConocoPhillips fell 1.8% today, continuing a sharp two-week decline that has wiped out nearly 12% of the stock's value since early December. The immediate trigger is the broader oil market weakness: US crude has dropped to $84 a barrel, pulled down by a tech-driven global sell-off and recession concerns that have investors fleeing risk assets. The bigger problem is the structural squeeze on refining margins \u2014 crude prices have fallen much faster than gas prices at the pump, which remain stubbornly elevated, meaning refiners' ability to profit from turning oil into fuel is narrowing.\n\nThe sell-off also reflects political risk hanging over the sector. Talk of a windfall tax on oil companies' profits (confirmed by Exxon's recent Senate testimony warning of fuel cost increases) adds uncertainty to future earnings, and the sharp move in just four trading days suggests investors are repricing the stock downward on multiple fronts at once \u2014 weak energy demand, tighter margins, and now potential tax headwinds.",
+  "fetchedAt": "2026-12-16T04:08:01.956000+00:00",
+  "text": "ConocoPhillips dropped 1.78% today, extending a steeper two-week slide of 12%, as crude oil prices have fallen sharply. US oil is trading at $84.21 per barrel\u2014a significant drop from earlier this month\u2014driven by a tech-sector selloff that's spooked global investors and reduced demand expectations. The oil price decline directly pressures refining and exploration companies like this one, since lower crude prices shrink profit margins on the oil they produce and sell.\n\nThe weakness also reflects broader uncertainty around energy policy: senators are examining whether oil companies made excess profits during geopolitical tensions, and there's talk of potential windfall taxes that could further compress industry returns. While gas prices have eased at the pump, the fragile Middle East supply situation (Iran continues attacking tankers) hasn't been enough to anchor oil prices higher in a risk-off market environment.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 128,
-    "inputTokens": 111227,
-    "outputTokens": 28261,
-    "estimatedCostUsd": 0.252532,
-    "lastCallHour": "2026-12-15T21"
+    "callsThisMonth": 129,
+    "inputTokens": 112048,
+    "outputTokens": 28454,
+    "estimatedCostUsd": 0.254318,
+    "lastCallHour": "2026-12-16T04"
   }
 }
