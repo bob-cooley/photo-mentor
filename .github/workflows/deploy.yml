@@ -290,6 +290,19 @@ jobs:
         working-directory: bobboTrade
         run: npm run build
 
+      # gate.php switches from the password form to the Turnstile check
+      # when this file exists. Written after the build, straight into
+      # dist/, so it never sits in git or in the data cache.
+      - name: Write Turnstile config from secret
+        env:
+          TURNSTILE_SECRET_KEY: ${{ secrets.TURNSTILE_SECRET_KEY }}
+        run: |
+          if [ -n "$TURNSTILE_SECRET_KEY" ]; then
+            php -r 'file_put_contents("bobboTrade/dist/turnstile-config.php", "<?php\nreturn " . var_export(["secret" => trim(getenv("TURNSTILE_SECRET_KEY"))], true) . ";\n");'
+          else
+            echo "TURNSTILE_SECRET_KEY not set; the password form stays in place."
+          fi
+
       - name: Deploy bobboTrade to bobcooleyphoto.com/bobboTrade/
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:

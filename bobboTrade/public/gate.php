@@ -10,7 +10,13 @@
  * show/hide-password toggle possible), and nothing renders behind them
  * since the server returns 401 before any page content is sent.
  *
- * To change the login password: generate a new bcrypt hash with
+ * The login page is a Cloudflare Turnstile check plus an Enter button.
+ * Its secret key arrives in turnstile-config.php, written at deploy time
+ * from the TURNSTILE_SECRET_KEY repository secret (never in git). While
+ * that file is absent the older password form is served instead, so a
+ * missing secret can't lock anyone out.
+ *
+ * To change the fallback password: generate a new bcrypt hash with
  *   htpasswd -nbBC 12 <username> <new-password>
  * and paste the hash portion (after the colon) into PASSWORD_HASH below.
  */
@@ -19,6 +25,10 @@ const PASSWORD_HASH = '$2y$12$xBXXPizlFlfnzlmdqq9QLu1bsOkil0tmuDDCYJnJHqCd3/.80p
 const SESSION_COOKIE_DAYS = 90;
 const APP_ROOT = __DIR__;
 const BASE_PATH = '/bobboTrade/';
+// Public by design (it appears in the page source). This is the same
+// Turnstile widget netactiv.com uses, so its secret key is shared too.
+const TURNSTILE_SITE_KEY = '0x4AAAAAAGHrs-OO26xxrIF2';
+const TURNSTILE_CONFIG_FILE = APP_ROOT . '/turnstile-config.php';
 // Runtime-only file, never in git — a portfolio share count is real
 // financial data and this repo is public. Written/read only through
 // handle_portfolio_api() below, which is itself behind the session
@@ -38,20 +48,25 @@ session_set_cookie_params([
 ]);
 session_start();
 
-$loginError = false;
+$turnstileSecret = load_turnstile_secret();
+$loginError = null;
 
-if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['password'])) {
-    if (password_verify($_POST['password'], PASSWORD_HASH)) {
-        $_SESSION['bobbotrade_authed'] = true;
-        session_regenerate_id(true);
-        header('Location: ' . BASE_PATH);
-        exit;
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    if ($turnstileSecret !== null && isset($_POST['enter'])) {
+        if (verify_turnstile((string) ($_POST['cf-turnstile-response'] ?? ''), $turnstileSecret)) {
+            sign_in();
+        }
+        $loginError = 'The check did not finish. Wait for it, then press Enter.';
+    } elseif ($turnstileSecret === null && isset($_POST['password'])) {
+        if (password_verify($_POST['password'], PASSWORD_HASH)) {
+            sign_in();
+        }
+        $loginError = 'Incorrect password. Try again.';
     }
-    $loginError = true;
 }
 
 if (empty($_SESSION['bobbotrade_authed'])) {
-    render_login_page($loginError);
+    render_login_page($loginError, $turnstileSecret !== null);
     exit;
 }
 
@@ -62,9 +77,44 @@ if (parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH) === BASE_PATH . 'api/portfo
 
 serve_static_file();
 
-function render_login_page(bool $error): void
+function sign_in(): void
 {
-    http_response_code($error ? 401 : 200);
+    $_SESSION['bobbotrade_authed'] = true;
+    session_regenerate_id(true);
+    header('Location: ' . BASE_PATH);
+    exit;
+}
+
+function load_turnstile_secret(): ?string
+{
+    if (!is_file(TURNSTILE_CONFIG_FILE)) {
+        return null;
+    }
+    $config = require TURNSTILE_CONFIG_FILE;
+    $secret = is_array($config) ? ($config['secret'] ?? '') : '';
+    return is_string($secret) && $secret !== '' ? $secret : null;
+}
+
+function verify_turnstile(string $token, string $secret): bool
+{
+    if ($token === '') {
+        return false;
+    }
+    $ch = curl_init('https://challenges.cloudflare.com/turnstile/v0/siteverify');
+    curl_setopt_array($ch, [
+        CURLOPT_POST => true,
+        CURLOPT_POSTFIELDS => http_build_query(['secret' => $secret, 'response' => $token]),
+        CURLOPT_RETURNTRANSFER => true,
+        CURLOPT_TIMEOUT => 10,
+    ]);
+    $response = curl_exec($ch);
+    $result = is_string($response) ? json_decode($response, true) : null;
+    return is_array($result) && ($result['success'] ?? false) === true;
+}
+
+function render_login_page(?string $error, bool $useTurnstile): void
+{
+    http_response_code($error !== null ? 401 : 200);
     header('Content-Type: text/html; charset=utf-8');
     header('Cache-Control: no-store');
     ?>
@@ -79,6 +129,7 @@ function render_login_page(bool $error): void
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="bobboTrade">
+<?php if ($useTurnstile): ?><script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script><?php endif; ?>
 <style>
   :root {
     --up: #34c759;
@@ -185,6 +236,17 @@ function render_login_page(bool $error): void
     font-size: 14px;
     margin: -8px 0 16px;
   }
+  .cf-turnstile {
+    display: flex;
+    justify-content: center;
+    min-height: 65px;
+    margin-bottom: 16px;
+  }
+  /* The Turnstile box is 300px wide at minimum, so give it room on phones. */
+  @media (max-width: 400px) {
+    .login-wrap { padding: 12px; }
+    .login-card { padding: 28px 10px; }
+  }
 </style>
 </head>
 <body>
@@ -193,8 +255,12 @@ function render_login_page(bool $error): void
     <div class="login-card">
       <h1>bobboTrade</h1>
       <p class="tagline">Private dashboard</p>
-      <?php if ($error): ?><p class="error">Incorrect password. Try again.</p><?php endif; ?>
+      <?php if ($error !== null): ?><p class="error" role="alert"><?= htmlspecialchars($error) ?></p><?php endif; ?>
       <form method="post">
+        <?php if ($useTurnstile): ?>
+        <div class="cf-turnstile" data-sitekey="<?= htmlspecialchars(TURNSTILE_SITE_KEY) ?>" data-theme="dark"></div>
+        <input type="hidden" name="enter" value="1">
+        <?php else: ?>
         <div class="password-field">
           <input type="password" name="password" id="password" placeholder="Password" autocomplete="current-password" autocapitalize="off" autocorrect="off" spellcheck="false" autofocus required>
           <button type="button" id="toggle-password" aria-label="Show password" aria-pressed="false">
@@ -202,6 +268,7 @@ function render_login_page(bool $error): void
             <svg id="eye-off-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none"><path d="M17.94 17.94A10.94 10.94 0 0 1 12 20c-7 0-11-8-11-8a18.5 18.5 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
           </button>
         </div>
+        <?php endif; ?>
         <button type="submit">Enter</button>
       </form>
     </div>
@@ -209,6 +276,7 @@ function render_login_page(bool $error): void
   <script>
     (function () {
       var input = document.getElementById('password');
+      if (!input) return; // Turnstile mode has no password field
       var toggle = document.getElementById('toggle-password');
       var eyeIcon = document.getElementById('eye-icon');
       var eyeOffIcon = document.getElementById('eye-off-icon');
@@ -471,7 +539,8 @@ function serve_static_file(): void
 
     $path = realpath(APP_ROOT . '/' . $relative);
     $appRootReal = realpath(APP_ROOT);
-    if ($path === false || strpos($path, $appRootReal) !== 0 || !is_file($path) || basename($path) === 'gate.php') {
+    // PHP files are never sent as static text: turnstile-config.php holds a secret.
+    if ($path === false || strpos($path, $appRootReal) !== 0 || !is_file($path) || preg_match('/\.php$/i', $path)) {
         $path = APP_ROOT . '/index.html';
     }
 

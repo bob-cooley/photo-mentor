@@ -208,8 +208,10 @@ front controller that every request under `/bobboTrade/` is routed
 through (see the `RewriteRule` in `public/.htaccess`) — it gates the app
 shell, the JS/CSS bundle, and the static JSON data underneath it, not
 just an HTML landing page. Unauthenticated requests get a custom login
-page (password field with a show/hide toggle, an animated background
-chart); a correct password sets a 90-day session cookie. It also serves
+page (a Cloudflare Turnstile check and an Enter button over an animated
+background chart); passing it sets a 90-day session cookie. Turnstile
+screens out bots, not people: anyone with the address can get in and can
+read or change the share counts. It also serves
 a small JSON API (`GET`/`POST /bobboTrade/api/portfolio`, see
 `handle_portfolio_api()` in `gate.php`) for the portfolio share count —
 see "Portfolio persistence" below.
@@ -217,10 +219,16 @@ see "Portfolio persistence" below.
 This replaced an earlier HTTP Basic Auth version specifically because
 Basic Auth's browser-native dialog can't be restyled and has no page
 content behind it (the server returns 401 before sending anything) —
-neither the show/hide toggle nor a background animation is possible
-with it. To change the login password: `htpasswd -nbBC 12 <user>
-<new-password>` and paste the resulting hash into `PASSWORD_HASH` in
-`gate.php`. (`ai_insight.py` used to log into the site to read back its
+a custom widget nor a background animation is possible with it.
+
+Turnstile setup: the site key is `TURNSTILE_SITE_KEY` in `gate.php` (the
+widget is shared with netactiv.com, so `bobcooleyphoto.com` has to be in
+its hostname list). The secret key is the `TURNSTILE_SECRET_KEY`
+repository secret; the deploy job writes it to `turnstile-config.php`
+in the build output. While that file is absent, `gate.php` serves the
+older password form (`PASSWORD_HASH`, changed with `htpasswd -nbBC 12
+<user> <new-password>`), so a missing secret can't lock anyone out.
+(`ai_insight.py` used to log into the site to read back its
 own prior usage and needed a matching secret kept in sync with this
 password — that approach was abandoned, see "AI insight" above, so
 there's no longer a second place to update.)
