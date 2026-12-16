@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-16T19:02:26.852553+00:00",
-  "text": "ConocoPhillips fell 0.45% today to close at $123.60, extending a steep two-week decline of 12% that began around December 9th. The timing aligns closely with the December 11th tech sell-off that drove oil prices down to multi-month lows\u2014crude is now trading at $84.21 per barrel in the US, well below where it started the period. Oil refining and production companies like this one move sharply with oil prices, so the broader market retreat that spooked investors away from growth stocks also hit energy hard.\n\nThe stock's recent weakness also reflects a backdrop of regulatory uncertainty: senators are investigating whether oil companies made windfall profits during Middle East tensions, and at least one major competitor has publicly warned that a proposed windfall tax could raise fuel costs for consumers. While gas prices have eased since early March, Middle East supply risks from Iranian tanker attacks keep the upside on crude capped, leaving refiners stuck between lower prices and the threat of new profit taxes.",
+  "fetchedAt": "2026-12-16T20:03:59.007646+00:00",
+  "text": "ConocoPhillips fell 0.35% today to $123.47, continuing a sharp two-week decline of over 12% that tracks closely with oil prices sliding from the mid-$130s range down to the low-$80s per barrel. The core driver is the broader tech-driven selloff that began on December 11th, which sent crude oil to multi-month lows as investors reassessed growth expectations and the Federal Reserve's stance on interest rates\u2014both of which dampen demand for energy.\n\nThe company also faces a secondary headwind from political risk: lawmakers are considering a windfall tax on oil profits, which major producers like Exxon have warned would ultimately get passed on to consumers through higher fuel costs. While gas prices have recently eased, Middle East supply concerns persist given ongoing Iranian attacks on tankers, creating offsetting support that has kept the decline from accelerating further in recent days.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 136,
-    "inputTokens": 117811,
-    "outputTokens": 29877,
-    "estimatedCostUsd": 0.267196,
-    "lastCallHour": "2026-12-16T19"
+    "callsThisMonth": 137,
+    "inputTokens": 118640,
+    "outputTokens": 30075,
+    "estimatedCostUsd": 0.269015,
+    "lastCallHour": "2026-12-16T20"
   }
 }
