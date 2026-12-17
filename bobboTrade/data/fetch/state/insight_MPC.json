@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-17T03:04:57.468179+00:00",
-  "text": "Marathon Petroleum bounced back slightly today after a punishing 10% drop over the past two weeks, as refinery utilization hit 96.9%\u2014near maximum capacity\u2014and gasoline inventories remained relatively moderate at 226 million barrels. The recovery is modest, though, since crude oil prices have stayed weak (US oil at $77.73/barrel), which limits the profit margins refiners can earn on turning crude into fuel. Weak refining margins are the core reason for the two-week sell-off, and today's small gain suggests the market found a temporary floor rather than any meaningful turnaround.\n\nThe uncertainty around potential windfall taxes on oil companies\u2014flagged by Exxon to senators just two days ago\u2014adds another headwind for the sector. If Congress pursues significant new taxes on energy profits, refiners like Marathon would face lower after-tax returns even if crude and fuel prices stabilize.",
+  "fetchedAt": "2026-12-17T09:35:09.304493+00:00",
+  "text": "Marathon Petroleum bounced back modestly today after a punishing two-week slide, gaining 1.5% to close at $340.47. The stock had fallen 10% since early December as crude oil prices weakened (US oil dropped from the mid-$80s to $77.73 a barrel) and refinery margins compressed\u2014the gap between what refiners pay for crude and what they sell refined products for tightened as gasoline and diesel stockpiles built up. Today's small recovery came as the stock found some footing after overshooting downward, though the underlying pressures remain.\n\nThe refining environment stays challenging: US refineries are running at 96.9% capacity, which is operating near maximum, but that high utilization isn't translating into strong profits because inventories are ample (gasoline storage at 226 million barrels) and crude prices remain relatively soft. Middle East supply concerns mentioned in recent headlines haven't been enough to offset the domestic inventory buildup that weighs on the margins refiners like Marathon depend on.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 140,
-    "inputTokens": 131196,
-    "outputTokens": 31722,
-    "estimatedCostUsd": 0.289806,
-    "lastCallHour": "2026-12-17T03"
+    "callsThisMonth": 141,
+    "inputTokens": 132121,
+    "outputTokens": 31951,
+    "estimatedCostUsd": 0.291876,
+    "lastCallHour": "2026-12-17T09"
   }
 }
