@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-17T16:03:22.491048+00:00",
-  "text": "ConocoPhillips rose 2.3% today, bouncing back after a brutal four-day slide that wiped out 8% of the stock's value. The rebound comes as oil prices stabilized\u2014US crude climbed slightly to $77.73 per barrel after plunging to multi-month lows earlier this week when a broad tech sell-off spooked investors and the Federal Reserve's hawkish stance kept risk assets under pressure. Yesterday's sharp recovery (up 0.4%) and today's gain suggest traders are finding footing after the panic selling, even though crude remains depressed.\n\nThe bigger context: oil majors took collateral damage from last week's tech-driven market turmoil, but energy stocks are also navigating a political headwind. The Senate inquiry into oil companies' Iran war profits has raised the prospect of a windfall tax, with ExxonMobil warning such a move could raise fuel costs\u2014a threat that hangs over the whole sector. For now, the stabilization in oil prices and a modest recovery in risk appetite are lifting the stock off its lows, though the week's damage shows how vulnerable energy is to both macro shocks and policy risk.",
+  "fetchedAt": "2026-12-17T17:01:16.701208+00:00",
+  "text": "ConocoPhillips recovered 2.7% today, bouncing back after losing 7.8% over the past two weeks. The rebound tracks closely with oil prices surging 3% on December 17th following reports of Iranian attacks on tankers in the Persian Gulf and Strait of Hormuz\u2014when shipping routes face disruption risk, crude typically rises, and that lifts oil producers' near-term revenue prospects. The stock had been hammered earlier in the week by a broad tech sell-off and oil's slide to multi-month lows, which weighed on energy stocks across the board.\n\nThe broader context: oil majors have also faced pressure from political risk, with senators inquiring into windfall profits and the possibility of new taxes on oil companies. Today's geopolitical flare-up temporarily overshadowed that concern, but the stock remains down 7.8% over two weeks, reflecting lingering uncertainty about both demand (from the tech downturn) and policy (potential windfall taxation).",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 145,
-    "inputTokens": 125345,
-    "outputTokens": 31744,
-    "estimatedCostUsd": 0.284065,
-    "lastCallHour": "2026-12-17T16"
+    "callsThisMonth": 146,
+    "inputTokens": 126188,
+    "outputTokens": 31965,
+    "estimatedCostUsd": 0.286013,
+    "lastCallHour": "2026-12-17T17"
   }
 }
