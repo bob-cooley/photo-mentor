@@ -535,6 +535,38 @@
       ],
       "origin": "auto",
       "addedAt": "2026-12-08T11:38:55.714757+00:00"
+    },
+    {
+      "date": "2026-12-17",
+      "facility": "Ryazan oil refinery",
+      "attacker": "Ukraine",
+      "attackedNation": "Russia",
+      "attribution": "claimed",
+      "id": "2026-12-17-ryazan-oil-refinery-russia",
+      "sources": [
+        {
+          "name": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/17/8068187/"
+        }
+      ],
+      "origin": "auto",
+      "addedAt": "2026-12-17T13:05:34.387518+00:00"
+    },
+    {
+      "date": "2026-12-14",
+      "facility": "Lukoil-Permnefteorgsintez refinery",
+      "attacker": "Ukraine",
+      "attackedNation": "Russia",
+      "attribution": "claimed",
+      "id": "2026-12-14-lukoil-permnefteorgsintez-refinery-russia",
+      "sources": [
+        {
+          "name": "Ukrainska Pravda",
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/17/8068187/"
+        }
+      ],
+      "origin": "auto",
+      "addedAt": "2026-12-17T13:05:34.387573+00:00"
     }
   ],
   "processedUrls": {
@@ -645,17 +677,18 @@
     "https://meduza.io/en/news/2026/12/02/russia-s-gasoline-output-fell-by-a-quarter-in-november-as-ukrainian-drone-attacks-bring-back-fuel-shortages-reuters-reports": "2026-12-03T13:02:48.006052+00:00",
     "https://meduza.io/en/feature/2026/12/04/crimeans-tell-the-bbc-how-life-has-changed-since-ukraine-s-strikes-on-the-crimean-bridge": "2026-12-04T21:22:39.371834+00:00",
     "https://meduza.io/en/news/2026/12/07/ukrainian-drones-attack-oil-refinery-in-russia-s-tyumen": "2026-12-08T11:38:55.714497+00:00",
-    "https://www.france24.com/en/amid-economic-stagnation-moscow-focuses-on-a-war-of-attrition-and-europe-s-shift-to-the-right": "2026-12-10T13:03:27.515869+00:00"
+    "https://www.france24.com/en/amid-economic-stagnation-moscow-focuses-on-a-war-of-attrition-and-europe-s-shift-to-the-right": "2026-12-10T13:03:27.515869+00:00",
+    "https://www.pravda.com.ua/eng/news/2026/12/17/8068187/": "2026-12-17T13:05:34.387235+00:00"
   },
   "usage": {
     "month": "2026-12",
-    "calls": 7,
-    "inputTokens": 7603,
-    "outputTokens": 1157,
-    "estimatedCostUsd": 0.013388
+    "calls": 8,
+    "inputTokens": 8587,
+    "outputTokens": 1443,
+    "estimatedCostUsd": 0.015802
   },
   "backfillDone": true,
   "backfillComplete": false,
   "lastGdeltOk": true,
-  "lastRunAt": "2026-12-16T16:10:06.745386+00:00"
+  "lastRunAt": "2026-12-17T13:05:34.387594+00:00"
 }
