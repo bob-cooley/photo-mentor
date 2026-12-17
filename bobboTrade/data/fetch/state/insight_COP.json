@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-17T20:01:37.732112+00:00",
-  "text": "ConocoPhillips jumped 2.9% today as oil prices surged 4% following attacks on tankers in the Persian Gulf and Strait of Hormuz. When shipping routes face disruption threats, oil prices rise due to supply concerns, which directly boosts the earnings potential of oil producers like ConocoPhillips. The timing aligns with today's move\u2014the geopolitical incident drove both the broader oil market and the stock higher.\n\nThe stock's recovery comes after a brutal two-week decline of 7.5% that began with a tech-driven selloff and broader market weakness on December 11th, which also knocked oil prices to multi-month lows. Today's bounce reflects oil's rebound from that depressed level rather than a fundamental shift in the company's prospects.",
+  "fetchedAt": "2026-12-17T21:01:14.808421+00:00",
+  "text": "ConocoPhillips jumped 2.9% today as oil prices surged 4% following Iranian attacks on tankers in the Persian Gulf and Strait of Hormuz. This geopolitical flare-up created immediate supply concerns that lifted crude prices\u2014US oil rose to $77.73 per barrel\u2014which directly benefits an oil producer's near-term revenues and stock price.\n\nThe move reverses most of a brutal week-long sell-off that knocked the stock down 7.6% from December 10th. That earlier decline came on broader market weakness tied to tech sell-offs and Federal Reserve concerns, which had pressured oil prices to multi-month lows. Today's geopolitical premium shows how vulnerable energy stocks are to competing forces: macro risk aversion on one side, supply disruptions on the other.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 149,
-    "inputTokens": 128717,
-    "outputTokens": 32538,
-    "estimatedCostUsd": 0.291407,
-    "lastCallHour": "2026-12-17T20"
+    "callsThisMonth": 150,
+    "inputTokens": 129560,
+    "outputTokens": 32718,
+    "estimatedCostUsd": 0.29315,
+    "lastCallHour": "2026-12-17T21"
   }
 }
