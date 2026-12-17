@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-17T17:01:16.701208+00:00",
-  "text": "ConocoPhillips recovered 2.7% today, bouncing back after losing 7.8% over the past two weeks. The rebound tracks closely with oil prices surging 3% on December 17th following reports of Iranian attacks on tankers in the Persian Gulf and Strait of Hormuz\u2014when shipping routes face disruption risk, crude typically rises, and that lifts oil producers' near-term revenue prospects. The stock had been hammered earlier in the week by a broad tech sell-off and oil's slide to multi-month lows, which weighed on energy stocks across the board.\n\nThe broader context: oil majors have also faced pressure from political risk, with senators inquiring into windfall profits and the possibility of new taxes on oil companies. Today's geopolitical flare-up temporarily overshadowed that concern, but the stock remains down 7.8% over two weeks, reflecting lingering uncertainty about both demand (from the tech downturn) and policy (potential windfall taxation).",
+  "fetchedAt": "2026-12-17T18:01:24.117871+00:00",
+  "text": "ConocoPhillips jumped 2.87% today after oil prices surged 3% on news that Iran escalated attacks on tankers in the Persian Gulf and Strait of Hormuz. As an oil producer, the company benefits when crude prices rise\u2014and the geopolitical tension that triggered today's move pushed US oil from the low $70s earlier this week back above $77 per barrel. The stock had fallen sharply over the prior five days (down 7.6% from December 10th) amid a broader tech-led market sell-off that dragged oil to multi-month lows, so today's recovery reflects both the company and the energy sector bouncing back on safer geopolitical headlines.\n\nThe timing matters: the attack news came as the market was already digesting broader concerns about an oil windfall tax that could crimp profitability across the sector. Today's rebound doesn't erase that overhang, but it shows investors are willing to bid oil stocks higher when crude prices move decisively upward on supply-risk concerns rather than demand weakness.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 146,
-    "inputTokens": 126188,
-    "outputTokens": 31965,
-    "estimatedCostUsd": 0.286013,
-    "lastCallHour": "2026-12-17T17"
+    "callsThisMonth": 147,
+    "inputTokens": 127031,
+    "outputTokens": 32199,
+    "estimatedCostUsd": 0.288026,
+    "lastCallHour": "2026-12-17T18"
   }
 }
