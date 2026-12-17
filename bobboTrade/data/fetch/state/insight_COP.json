@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-17T15:01:47.556166+00:00",
-  "text": "ConocoPhillips rose 1.7% today, bouncing back after a brutal two-week slide of 8.6% that bottomed out on December 15th. The recovery appears tied to stabilizing oil prices\u2014US crude is holding around $77.73 a barrel after the tech-driven sell-off earlier this month sent energy stocks reeling. Yesterday's move higher suggests the worst of that panic selling may have passed, at least for now.\n\nThe stock remains under pressure from regulatory risk. Oil companies including ConocoPhillips are facing potential windfall profit taxes after a Senate inquiry into war-related gains, with Exxon already warning such levies would increase fuel costs for consumers. That regulatory overhang, combined with the broader volatility in energy markets, helps explain why the stock is still down sharply over two weeks despite today's modest recovery.",
+  "fetchedAt": "2026-12-17T16:03:22.491048+00:00",
+  "text": "ConocoPhillips rose 2.3% today, bouncing back after a brutal four-day slide that wiped out 8% of the stock's value. The rebound comes as oil prices stabilized\u2014US crude climbed slightly to $77.73 per barrel after plunging to multi-month lows earlier this week when a broad tech sell-off spooked investors and the Federal Reserve's hawkish stance kept risk assets under pressure. Yesterday's sharp recovery (up 0.4%) and today's gain suggest traders are finding footing after the panic selling, even though crude remains depressed.\n\nThe bigger context: oil majors took collateral damage from last week's tech-driven market turmoil, but energy stocks are also navigating a political headwind. The Senate inquiry into oil companies' Iran war profits has raised the prospect of a windfall tax, with ExxonMobil warning such a move could raise fuel costs\u2014a threat that hangs over the whole sector. For now, the stabilization in oil prices and a modest recovery in risk appetite are lifting the stock off its lows, though the week's damage shows how vulnerable energy is to both macro shocks and policy risk.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 144,
-    "inputTokens": 124503,
-    "outputTokens": 31484,
-    "estimatedCostUsd": 0.281923,
-    "lastCallHour": "2026-12-17T15"
+    "callsThisMonth": 145,
+    "inputTokens": 125345,
+    "outputTokens": 31744,
+    "estimatedCostUsd": 0.284065,
+    "lastCallHour": "2026-12-17T16"
   }
 }
