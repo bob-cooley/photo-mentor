@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-17T13:03:07.728438+00:00",
-  "text": "ConocoPhillips rose slightly today, but the stock remains deeply underwater over the past two weeks, down 12% since early December. The core culprit is the collapse in oil prices: crude has fallen from around $95\u2013100 per barrel in early December to $77.73 for US oil today\u2014a drop of roughly 20% in two weeks. When oil prices fall that sharply, energy companies' profits and stock valuations contract accordingly, and COP has been caught in that broad selloff alongside the rest of the sector.\n\nThe decline started with a tech-driven market downturn on December 11th, which triggered a rush out of commodities. Beyond that immediate catalyst, the stock now faces an added political headwind: the Senate inquiry into oil company war profits has prompted talk of a potential windfall tax on the industry. While Exxon's warning that such a tax would raise fuel costs may dampen enthusiasm for the idea, the mere presence of regulatory risk is weighing on investor sentiment across the oil majors.",
+  "fetchedAt": "2026-12-17T14:01:18.290774+00:00",
+  "text": "ConocoPhillips rose slightly today, but the stock remains deeply underwater over the past two weeks, down 12% since December 9th. The main culprit is the collapse in oil prices: US crude has fallen to $77.73 per barrel, a sharp drop from where it was two weeks ago, and the broader tech sell-off on December 11th accelerated that decline as investors fled risk assets. For an oil company, lower crude prices directly cut into the value of reserves and expected cash flow, which is why the stock has bled out steadily despite today's small bounce.\n\nThe backdrop here is a potential windfall tax on oil companies' profits, which Exxon warned could actually raise fuel costs if implemented. That regulatory uncertainty adds another layer of pressure on the whole sector right now, keeping investors cautious about energy stocks even as prices stabilize from their multi-month lows.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 142,
-    "inputTokens": 122818,
-    "outputTokens": 31099,
-    "estimatedCostUsd": 0.278313,
-    "lastCallHour": "2026-12-17T13"
+    "callsThisMonth": 143,
+    "inputTokens": 123661,
+    "outputTokens": 31294,
+    "estimatedCostUsd": 0.280131,
+    "lastCallHour": "2026-12-17T14"
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-17T13:04:36.846112+00:00",
-  "text": "Marathon Petroleum rose 1.5% today, recouping a small fraction of the steep 10% loss over the past two weeks. The stock has been hammered by falling crude oil prices\u2014US oil dropped from around $80+ to $77.73 per barrel\u2014which directly squeezes refinery margins. Refineries are running near full capacity at 96.9%, leaving little room to cut production if demand softens, and with gasoline and diesel inventories both elevated, the company faces pressure on what it can sell and at what price.\n\nThe broader refining sector remains under strain as Middle East supply risks ease and no major new demand catalysts appear. The news flow this week has focused on LNG projects abroad and policy debates over windfall taxes, neither of which helps Marathon's near-term outlook for domestic fuel margins.",
+  "fetchedAt": "2026-12-17T14:02:38.337474+00:00",
+  "text": "Marathon Petroleum ticked up 1.5% today, recovering modestly from a steep two-week slide of 10%. The company operates refineries that convert crude oil into gasoline and diesel, and the recent weakness reflects broad pressure on refining margins: US crude has softened to $77.73 per barrel, gasoline stocks are running high at 226 million barrels, and refineries are running near capacity at 97%, which typically squeezes profit per barrel when demand doesn't keep pace with supply.\n\nThe two-week selloff also coincides with reporting that gas prices have fallen to their lowest since early March\u2014a sign that fuel demand may be softening into the holidays, reducing the value of refined products Marathon sells. Middle East supply tensions have eased the acute fuel shortage concerns that supported prices earlier, taking some lift out of the refining sector's near-term outlook.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 142,
-    "inputTokens": 133046,
-    "outputTokens": 32131,
-    "estimatedCostUsd": 0.293701,
-    "lastCallHour": "2026-12-17T13"
+    "callsThisMonth": 143,
+    "inputTokens": 133971,
+    "outputTokens": 32322,
+    "estimatedCostUsd": 0.295581,
+    "lastCallHour": "2026-12-17T14"
   }
 }
