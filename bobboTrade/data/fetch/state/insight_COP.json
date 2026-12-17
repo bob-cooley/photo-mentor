@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-17T19:02:02.113947+00:00",
-  "text": "The stock bounced 2.4% today following a sharp 3% surge in oil prices, driven by Iranian attacks on tankers in the Persian Gulf and Strait of Hormuz. ConocoPhillips is an oil producer with significant operations in those regions, so the geopolitical risk premium that pushed crude higher directly supports its profitability and stock price.\n\nThe rally today reverses what had been a rough two weeks\u2014the stock dropped 8% from its December 10th high as a broader tech sell-off and hawkish Federal Reserve commentary spooked investors away from commodities. Today's geopolitical shock to oil supply gave energy stocks a reason to recover some of those losses, though the stock remains well below where it was just a week ago.",
+  "fetchedAt": "2026-12-17T20:01:37.732112+00:00",
+  "text": "ConocoPhillips jumped 2.9% today as oil prices surged 4% following attacks on tankers in the Persian Gulf and Strait of Hormuz. When shipping routes face disruption threats, oil prices rise due to supply concerns, which directly boosts the earnings potential of oil producers like ConocoPhillips. The timing aligns with today's move\u2014the geopolitical incident drove both the broader oil market and the stock higher.\n\nThe stock's recovery comes after a brutal two-week decline of 7.5% that began with a tech-driven selloff and broader market weakness on December 11th, which also knocked oil prices to multi-month lows. Today's bounce reflects oil's rebound from that depressed level rather than a fundamental shift in the company's prospects.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 148,
-    "inputTokens": 127874,
-    "outputTokens": 32364,
-    "estimatedCostUsd": 0.289694,
-    "lastCallHour": "2026-12-17T19"
+    "callsThisMonth": 149,
+    "inputTokens": 128717,
+    "outputTokens": 32538,
+    "estimatedCostUsd": 0.291407,
+    "lastCallHour": "2026-12-17T20"
   }
 }
