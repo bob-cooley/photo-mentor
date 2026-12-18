@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-18T18:38:21.034210+00:00",
-  "text": "Marathon Petroleum stock bounced back 2% today after three straight days of losses, as oil prices firmed on escalating geopolitical tensions. Iran's intensifying attacks on tankers in the Persian Gulf over the past 48 hours have renewed fears of supply disruptions, pushing Brent crude near $90 and underpinning refiner margins \u2014 the profit refiners make by turning crude into fuel. For a company like Marathon, which processes millions of barrels daily, higher crude prices combined with tight supply concerns typically support both input costs and the value of finished products.\n\nThe stock's rebound fits a week-long pattern where any signs of Middle East instability seem to lift the entire refining sector. With U.S. refineries running at nearly 97% capacity and crude inventories elevated, refiners benefit when geopolitical risk keeps global oil prices elevated \u2014 even though lower gasoline inventory levels suggest moderating demand heading into year-end.",
+  "fetchedAt": "2026-12-18T22:38:36.413733+00:00",
+  "text": "Marathon Petroleum rallied 1.9% today, climbing to $359.74 after a sharp recovery from earlier this week's lows. The bounce tracks a broader oil market surge driven by escalating Iranian tanker attacks in the Strait of Hormuz and Persian Gulf\u2014crude gained more than 5% this week as geopolitical risk priced in supply concerns. For a refiner like Marathon, higher crude prices typically improve margins if refined product prices rise faster, and tighter crude supply can tighten the spread between input and output costs in ways that favor processors holding inventory.\n\nThe rebound also follows two consecutive strong days (December 17-18), suggesting the market is pricing in real disruption risk to Middle East shipping and crude flows. With U.S. refineries running at 96.9% capacity and crude storage still healthy at 685.6 million barrels, the company sits in a position to benefit from any tightening in global supply\u2014though sustained geopolitical premiums on oil are inherently unpredictable, and the two-week decline of 4.4% shows the stock has been volatile through this escalation.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 154,
-    "inputTokens": 144199,
-    "outputTokens": 34459,
-    "estimatedCostUsd": 0.316494,
-    "lastCallHour": "2026-12-18T18"
+    "callsThisMonth": 155,
+    "inputTokens": 145129,
+    "outputTokens": 34707,
+    "estimatedCostUsd": 0.318664,
+    "lastCallHour": "2026-12-18T22"
   }
 }
