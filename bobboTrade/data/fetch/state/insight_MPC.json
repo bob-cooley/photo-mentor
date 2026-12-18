@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-18T06:12:15.713189+00:00",
-  "text": "Marathon Petroleum gained 3.7% today, recovering most of the losses from a punishing five-day stretch that saw the stock drop 6% from December 10th. The bounce aligns with oil prices surging 4% yesterday on news of Iranian attacks on tankers in the Persian Gulf\u2014a geopolitical shock that typically tightens crude supply and lifts refiner margins. With US oil now at $77.73 per barrel and refineries running at 96.9% capacity, the market is pricing in both tighter supply from the Middle East disruptions and strong refining demand.\n\nThe broader context is a seesaw for refiners this month: initial weakness from softer energy markets has been offset by Middle East tensions that support crude prices and boost refining profitability. Gasoline and diesel storage levels remain moderate, suggesting steady consumption despite the December slowdown.",
+  "fetchedAt": "2026-12-18T13:37:54.215088+00:00",
+  "text": "MPC jumped 3.7% today, recouping about half of the losses it suffered over the past week. The move tracks oil prices surging on escalating Iranian tanker attacks in the Persian Gulf and Strait of Hormuz\u2014at least five vessels targeted in the past day, with concerns spreading beyond the chokepoint itself. Brent crude near $90 and US oil at $77.73 mean higher feedstock costs for refiners, but also stronger margins on fuel sales if the company can convert crude into gasoline and diesel efficiently. With US refineries running at 96.9% capacity, MPC is positioned to benefit from the tighter supply backdrop that geopolitical risk creates.\n\nThe stock's recovery today reflects a classic refiner bounce when oil volatility spikes on supply fears\u2014higher crude prices typically support crack spreads (the profit margin between crude in and refined fuel out), especially when downstream inventories like gasoline (226 million barrels) and diesel (113 million barrels) remain moderate rather than bloated.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 152,
-    "inputTokens": 142329,
-    "outputTokens": 34030,
-    "estimatedCostUsd": 0.312479,
-    "lastCallHour": "2026-12-18T06"
+    "callsThisMonth": 153,
+    "inputTokens": 143265,
+    "outputTokens": 34255,
+    "estimatedCostUsd": 0.31454,
+    "lastCallHour": "2026-12-18T13"
   }
 }
