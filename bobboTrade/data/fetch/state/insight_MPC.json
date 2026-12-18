@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-18T13:37:54.215088+00:00",
-  "text": "MPC jumped 3.7% today, recouping about half of the losses it suffered over the past week. The move tracks oil prices surging on escalating Iranian tanker attacks in the Persian Gulf and Strait of Hormuz\u2014at least five vessels targeted in the past day, with concerns spreading beyond the chokepoint itself. Brent crude near $90 and US oil at $77.73 mean higher feedstock costs for refiners, but also stronger margins on fuel sales if the company can convert crude into gasoline and diesel efficiently. With US refineries running at 96.9% capacity, MPC is positioned to benefit from the tighter supply backdrop that geopolitical risk creates.\n\nThe stock's recovery today reflects a classic refiner bounce when oil volatility spikes on supply fears\u2014higher crude prices typically support crack spreads (the profit margin between crude in and refined fuel out), especially when downstream inventories like gasoline (226 million barrels) and diesel (113 million barrels) remain moderate rather than bloated.",
+  "fetchedAt": "2026-12-18T18:38:21.034210+00:00",
+  "text": "Marathon Petroleum stock bounced back 2% today after three straight days of losses, as oil prices firmed on escalating geopolitical tensions. Iran's intensifying attacks on tankers in the Persian Gulf over the past 48 hours have renewed fears of supply disruptions, pushing Brent crude near $90 and underpinning refiner margins \u2014 the profit refiners make by turning crude into fuel. For a company like Marathon, which processes millions of barrels daily, higher crude prices combined with tight supply concerns typically support both input costs and the value of finished products.\n\nThe stock's rebound fits a week-long pattern where any signs of Middle East instability seem to lift the entire refining sector. With U.S. refineries running at nearly 97% capacity and crude inventories elevated, refiners benefit when geopolitical risk keeps global oil prices elevated \u2014 even though lower gasoline inventory levels suggest moderating demand heading into year-end.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 153,
-    "inputTokens": 143265,
-    "outputTokens": 34255,
-    "estimatedCostUsd": 0.31454,
-    "lastCallHour": "2026-12-18T13"
+    "callsThisMonth": 154,
+    "inputTokens": 144199,
+    "outputTokens": 34459,
+    "estimatedCostUsd": 0.316494,
+    "lastCallHour": "2026-12-18T18"
   }
 }
