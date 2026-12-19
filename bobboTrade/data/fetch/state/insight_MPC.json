@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-18T22:38:36.413733+00:00",
-  "text": "Marathon Petroleum rallied 1.9% today, climbing to $359.74 after a sharp recovery from earlier this week's lows. The bounce tracks a broader oil market surge driven by escalating Iranian tanker attacks in the Strait of Hormuz and Persian Gulf\u2014crude gained more than 5% this week as geopolitical risk priced in supply concerns. For a refiner like Marathon, higher crude prices typically improve margins if refined product prices rise faster, and tighter crude supply can tighten the spread between input and output costs in ways that favor processors holding inventory.\n\nThe rebound also follows two consecutive strong days (December 17-18), suggesting the market is pricing in real disruption risk to Middle East shipping and crude flows. With U.S. refineries running at 96.9% capacity and crude storage still healthy at 685.6 million barrels, the company sits in a position to benefit from any tightening in global supply\u2014though sustained geopolitical premiums on oil are inherently unpredictable, and the two-week decline of 4.4% shows the stock has been volatile through this escalation.",
+  "fetchedAt": "2026-12-19T01:53:41.926110+00:00",
+  "text": "MPC gained 1.9% today as oil prices climbed over 5% this week, driven by escalating Iranian attacks on tankers in the Strait of Hormuz and the Persian Gulf. These geopolitical tensions have pushed crude up to $77.73 domestically and $83.33 globally, directly improving refining margins \u2014 the spread between what refiners pay for crude and what they earn selling gasoline and diesel. With U.S. refineries running at 96.9% capacity, MPC benefits from both higher product prices and steady demand for refined fuels.\n\nThe stock has recovered sharply over the past two trading days (up 5.4% from its Dec. 15 low), suggesting that market participants are pricing in the supply-side risk from Middle East disruptions. This follows a weak stretch earlier in the month when oil sagged; the recent rebound reflects how refiner stocks tend to move with crude prices and geopolitical risk premiums.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 155,
-    "inputTokens": 145129,
-    "outputTokens": 34707,
-    "estimatedCostUsd": 0.318664,
-    "lastCallHour": "2026-12-18T22"
+    "callsThisMonth": 156,
+    "inputTokens": 146057,
+    "outputTokens": 34919,
+    "estimatedCostUsd": 0.320652,
+    "lastCallHour": "2026-12-19T01"
   }
 }
