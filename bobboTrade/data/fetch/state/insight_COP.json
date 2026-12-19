@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-19T01:53:16.493426+00:00",
-  "text": "ConocoPhillips gained 2.16% today, bouncing back after a three-day selloff that had knocked it down 5.5% from two weeks ago. The recovery tracks a sharp rally in oil prices this week\u2014crude has jumped more than 5% as Iran escalated attacks on tankers in and around the Strait of Hormuz, a critical shipping chokepoint for global oil. With US oil now trading at $77.73 per barrel, the geopolitical risk premium has pushed energy stocks higher, and ConocoPhillips rebounded along with the sector.\n\nThe stock's recent weakness appears tied to uncertainty around a potential windfall tax on oil companies' profits; Exxon warned senators this week that an excessive tax would raise fuel costs for consumers. That concern has now been partly offset by tighter supply conditions from the Middle East tensions, which typically support higher oil prices and stronger margins for producers like ConocoPhillips.",
+  "fetchedAt": "2026-12-19T07:24:53.508522+00:00",
+  "text": "ConocoPhillips rose 2.16% today, bouncing back after three days of losses that had dragged the stock down 5.5% over two weeks. The recovery tracks a sharp move in oil prices this week\u2014crude gained over 5% as Iran's Revolutionary Guards Navy escalated tanker attacks and declared a \"new phase\" of control over the Strait of Hormuz, a critical chokepoint for global energy shipments. With US oil at $77.73 per barrel and world oil at $83.33, the geopolitical tension is pushing energy prices higher, which directly benefits oil producers like ConocoPhillips.\n\nThe stock's recent volatility reflects competing crosscurrents in the energy sector. While higher oil prices support the company, the broader industry is facing political headwinds\u2014senators are exploring windfall taxes on oil companies in response to high prices, which could cut into profits. Meanwhile, governments are also accelerating investment in small nuclear reactors as an alternative energy source, adding longer-term competitive pressure to traditional oil producers.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 156,
-    "inputTokens": 134709,
-    "outputTokens": 33857,
-    "estimatedCostUsd": 0.303994,
-    "lastCallHour": "2026-12-19T01"
+    "callsThisMonth": 157,
+    "inputTokens": 135562,
+    "outputTokens": 34087,
+    "estimatedCostUsd": 0.305997,
+    "lastCallHour": "2026-12-19T07"
   }
 }
