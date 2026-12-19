@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-19T07:24:53.508522+00:00",
-  "text": "ConocoPhillips rose 2.16% today, bouncing back after three days of losses that had dragged the stock down 5.5% over two weeks. The recovery tracks a sharp move in oil prices this week\u2014crude gained over 5% as Iran's Revolutionary Guards Navy escalated tanker attacks and declared a \"new phase\" of control over the Strait of Hormuz, a critical chokepoint for global energy shipments. With US oil at $77.73 per barrel and world oil at $83.33, the geopolitical tension is pushing energy prices higher, which directly benefits oil producers like ConocoPhillips.\n\nThe stock's recent volatility reflects competing crosscurrents in the energy sector. While higher oil prices support the company, the broader industry is facing political headwinds\u2014senators are exploring windfall taxes on oil companies in response to high prices, which could cut into profits. Meanwhile, governments are also accelerating investment in small nuclear reactors as an alternative energy source, adding longer-term competitive pressure to traditional oil producers.",
+  "fetchedAt": "2026-12-19T13:49:31.544303+00:00",
+  "text": "ConocoPhillips rose 2.16% today to $129.81, bouncing back after three days of losses. The rebound tracks oil prices climbing more than 5% this week\u2014crude is now trading around $77.73 domestically\u2014as geopolitical tension in the Middle East intensifies. Iran's Revolutionary Guards declared a \"new phase\" of control over the Strait of Hormuz this week, raising concerns about supply disruptions and pushing energy prices higher across the sector.\n\nThe stock's recovery is part of a broader swing: it fell 5.48% over two weeks as uncertainty weighed on the sector, but oil's renewed strength this week\u2014driven by real risks to one of the world's most critical shipping routes\u2014has lifted refiners and producers back up. Exxon's recent warning to senators about windfall taxes also highlights tighter policy scrutiny on big oil, though that's a longer-term headwind than today's move.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 157,
-    "inputTokens": 135562,
-    "outputTokens": 34087,
-    "estimatedCostUsd": 0.305997,
-    "lastCallHour": "2026-12-19T07"
+    "callsThisMonth": 158,
+    "inputTokens": 136415,
+    "outputTokens": 34296,
+    "estimatedCostUsd": 0.307895,
+    "lastCallHour": "2026-12-19T13"
   }
 }
