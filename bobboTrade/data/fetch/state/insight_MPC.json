@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-19T18:04:22.209347+00:00",
-  "text": "Marathon Petroleum gained nearly 2% today after crude oil prices climbed more than 5% this week, driven by escalating Iranian attacks on tankers in the Strait of Hormuz and broader Middle East tensions. With U.S. refineries running at nearly 97% capacity and oil storage relatively low, higher crude prices typically improve refinery margins\u2014the profit refiners make by turning raw oil into fuel. The stock had fallen sharply over the prior week, so today's move partly reflects a bounce-back as geopolitical risk pushed energy markets higher.\n\nThe refiner's recovery also comes as oil supply concerns from Middle East disruptions outweigh the longer-term headwind of nuclear power expansion, which could eventually reduce demand for refined fuels. For now, tight refining capacity and near-full utilization across U.S. plants mean Marathon is well-positioned to benefit from both the higher crude prices and the premium margins that often come with supply uncertainty.",
+  "fetchedAt": "2026-12-19T21:53:08.529622+00:00",
+  "text": "Marathon Petroleum stock rose 1.93% today, continuing a sharp rebound from its low point three days ago. Oil prices have climbed more than 5% this week amid escalating Iranian attacks on tankers in the Strait of Hormuz and Persian Gulf\u2014a strategically critical shipping lane. For a refiner like Marathon, higher crude oil prices feed into stronger margins when they can process that oil into fuel and sell it at prices that haven't fallen as much. Refineries are running near full capacity (96.9%), giving the company good opportunity to capitalize on the spread between input and output prices.\n\nThe stock's recovery from $335 to $360 over four days also reflects the broader market's relief that geopolitical disruption is pushing energy prices higher rather than triggering recession fears. With US crude at $77.73 per barrel and global supplies stable, the refining environment remains supportive for now.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 159,
-    "inputTokens": 148814,
-    "outputTokens": 35519,
-    "estimatedCostUsd": 0.326409,
-    "lastCallHour": "2026-12-19T18"
+    "callsThisMonth": 160,
+    "inputTokens": 149733,
+    "outputTokens": 35717,
+    "estimatedCostUsd": 0.328318,
+    "lastCallHour": "2026-12-19T21"
   }
 }
