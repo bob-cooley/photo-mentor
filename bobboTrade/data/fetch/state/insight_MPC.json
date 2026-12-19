@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-19T13:49:59.558294+00:00",
-  "text": "Marathon Petroleum rose 1.9% today, continuing a sharp rebound from earlier this week that coincides with oil prices climbing over 5% since mid-week. The driver is clear: Iranian military attacks on tankers in the Persian Gulf and Strait of Hormuz have escalated, creating supply-chain anxiety that pushes crude prices higher. When oil costs more, refineries like Marathon\u2014which process crude into gasoline and diesel\u2014benefit from wider profit margins on the fuel they sell, especially with U.S. refineries currently running at 96.9% capacity.\n\nThe broader context: oil has been volatile this past two weeks (Marathon down 4.4% from early December), but the geopolitical tension in the Middle East has reversed that trend over just a few days. With storage levels moderate\u2014685 million barrels of crude and 226 million barrels of gasoline\u2014there's room for refined products to move, so the refiner stands to capture value from both higher input costs and tighter supply psychology in the market.",
+  "fetchedAt": "2026-12-19T18:04:22.209347+00:00",
+  "text": "Marathon Petroleum gained nearly 2% today after crude oil prices climbed more than 5% this week, driven by escalating Iranian attacks on tankers in the Strait of Hormuz and broader Middle East tensions. With U.S. refineries running at nearly 97% capacity and oil storage relatively low, higher crude prices typically improve refinery margins\u2014the profit refiners make by turning raw oil into fuel. The stock had fallen sharply over the prior week, so today's move partly reflects a bounce-back as geopolitical risk pushed energy markets higher.\n\nThe refiner's recovery also comes as oil supply concerns from Middle East disruptions outweigh the longer-term headwind of nuclear power expansion, which could eventually reduce demand for refined fuels. For now, tight refining capacity and near-full utilization across U.S. plants mean Marathon is well-positioned to benefit from both the higher crude prices and the premium margins that often come with supply uncertainty.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 158,
-    "inputTokens": 147895,
-    "outputTokens": 35313,
-    "estimatedCostUsd": 0.32446,
-    "lastCallHour": "2026-12-19T13"
+    "callsThisMonth": 159,
+    "inputTokens": 148814,
+    "outputTokens": 35519,
+    "estimatedCostUsd": 0.326409,
+    "lastCallHour": "2026-12-19T18"
   }
 }
