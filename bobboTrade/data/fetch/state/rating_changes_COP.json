@@ -1,7 +1,7 @@
 {
   "payload": {
     "ticker": "COP",
-    "fetchedAt": "2026-12-19T21:52:19.975582+00:00",
+    "fetchedAt": "2026-12-20T05:52:48.506602+00:00",
     "source": "finance.yahoo.com",
     "windowDays": 60,
     "status": "ok",
@@ -45,16 +45,6 @@
         "targetAction": "Lowers",
         "targetFrom": 189.0,
         "targetTo": 185.0
-      },
-      {
-        "date": "2026-10-20",
-        "firm": "Susquehanna",
-        "kind": "maintained",
-        "fromGrade": "Positive",
-        "toGrade": "Positive",
-        "targetAction": "Raises",
-        "targetFrom": 161.0,
-        "targetTo": 175.0
       }
     ]
   }

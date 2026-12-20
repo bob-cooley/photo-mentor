@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-20T00:26:33.104277+00:00",
-  "text": "ConocoPhillips rose 2.16% today, bouncing back after three straight days of losses earlier this week. The rebound tracks with crude oil prices gaining more than 5% over the week, driven by escalating tensions in the Middle East\u2014Iran's Revolutionary Guards Navy declared a \"new phase\" of control over the Strait of Hormuz, a critical chokepoint for global oil shipments. With US crude at $77.73 per barrel, the geopolitical risk premium is supporting energy stocks again after a weak stretch.\n\nThe stock had fallen 5.5% over the past two weeks partly amid broader regulatory uncertainty: a Senate inquiry found oil companies warning that proposed windfall taxes could raise fuel costs, adding policy risk to the sector's outlook. But this week's military escalation has shifted focus back to supply concerns, which typically lifts crude-dependent producers like ConocoPhillips.",
+  "fetchedAt": "2026-12-20T05:53:02.000584+00:00",
+  "text": "ConocoPhillips jumped 2.2% today, recovering from three straight days of losses that had dragged the stock down 5.5% over two weeks. The bounce follows a sharp 5% gain in oil prices this week driven by escalating tensions in the Middle East\u2014Iran's Revolutionary Guards Navy declared a \"new phase\" of control over the Strait of Hormuz, a critical shipping chokepoint that moves roughly one-third of global seaborne oil. With crude up to $77.73 per barrel domestically, higher energy prices flow directly to the bottom line of major oil producers like ConocoPhillips.\n\nThe stock's recovery also reflects some relief from earlier concerns. Early last week, news of a proposed oil windfall tax\u2014lawmakers questioning whether companies profited excessively from geopolitical conflicts\u2014had pressured energy stocks including this one. As those headlines faded and geopolitical risk in the Middle East remained elevated, investors repositioned back into the sector on the expectation of sustained higher oil prices.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 161,
-    "inputTokens": 138974,
-    "outputTokens": 34871,
-    "estimatedCostUsd": 0.313329,
-    "lastCallHour": "2026-12-20T00"
+    "callsThisMonth": 162,
+    "inputTokens": 139827,
+    "outputTokens": 35095,
+    "estimatedCostUsd": 0.315302,
+    "lastCallHour": "2026-12-20T05"
   }
 }

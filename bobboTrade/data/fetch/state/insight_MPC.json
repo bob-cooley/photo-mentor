@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-20T00:27:00.644388+00:00",
-  "text": "Marathon Petroleum stock jumped 1.93% today to close at $359.81, bouncing back after a rough two weeks of losses. The rebound follows a sharp 5% weekly gain in crude oil prices driven by Iranian military escalation in the Strait of Hormuz \u2014 attacks on tankers over the past few days have raised geopolitical risk and tightened supply concerns. With U.S. refineries running at nearly 97% capacity and crude prices up despite relatively high oil storage levels, the stronger margins on fuel production are supporting the stock's recovery.\n\nThe move also sits within a broader week-long rally: oil has climbed steadily as Middle East tensions persist, lifting the entire energy sector. For a refiner like Marathon, higher crude prices and strong refinery utilization are a net positive when demand holds and fuel cracks remain healthy \u2014 though the two-week downtrend shows this stock had fallen sharply before today's rebound, suggesting it had priced in earlier concerns about economic or seasonal demand weakness.",
+  "fetchedAt": "2026-12-20T05:53:28.585500+00:00",
+  "text": "Marathon Petroleum rose 1.9% today to close at $359.81, extending a strong recovery from lows earlier this week. The bounce follows oil prices gaining more than 5% this week amid escalating Iranian tanker attacks in the Persian Gulf and Strait of Hormuz, with the Iran's Revolutionary Guards Navy declaring a \"new phase\" of control over the strategically vital waterway. Crude oil is now trading at $77.73 domestically and $83.33 globally, and U.S. refineries are running at 96.9% capacity\u2014near maximum utilization\u2014which improves refining margins when input costs stabilize and demand remains steady.\n\nThis week's recovery also reflects tighter global energy supply concerns. Beyond the immediate geopolitical risk in the Middle East, major oil companies are investing heavily overseas (ExxonMobil committing $14.5 billion to Papua New Guinea LNG), which typically tightens crude availability and supports prices for domestic refiners who depend on steady oil feeds and healthy spreads between crude costs and refined product sales.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 161,
-    "inputTokens": 150652,
-    "outputTokens": 35937,
-    "estimatedCostUsd": 0.330337,
-    "lastCallHour": "2026-12-20T00"
+    "callsThisMonth": 162,
+    "inputTokens": 151571,
+    "outputTokens": 36171,
+    "estimatedCostUsd": 0.332426,
+    "lastCallHour": "2026-12-20T05"
   }
 }
