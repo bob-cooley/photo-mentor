@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-20T15:01:53.115862+00:00",
-  "text": "Marathon Petroleum gained nearly 2% today as oil prices and refining conditions strengthened. Crude climbed to $77.73 per barrel domestically, helped by escalating attacks on tankers in the Middle East\u2014Iran's Revolutionary Guards declared a \"new phase\" of control over the Strait of Hormuz, and reports show Houthi strikes hitting Saudi infrastructure as well. Refineries are running at 96.9% capacity, near maximum utilization, which means strong demand for crude and good margins for a refiner like Marathon to process it into fuel.\n\nThe stock's recovery over the past few days fits a pattern: after slipping to $335 on December 15th amid broader uncertainty, it has rebounded as geopolitical risk to Middle East oil supply\u2014a traditional support for oil prices\u2014has intensified. Higher crude prices typically lift refiner profitability when refineries operate near full capacity, as they did here.",
+  "fetchedAt": "2026-12-20T16:02:05.888746+00:00",
+  "text": "Marathon Petroleum stock rose 1.93% today to close at $359.81, bouncing back after a rough week that saw it drop 4.36% from December 11. The rebound tracks closely with oil prices climbing this week \u2014 crude gained more than 5% as Iran's Revolutionary Guards escalated attacks on tankers in the Persian Gulf and Strait of Hormuz, with fresh strikes reported as recently as December 20 on Saudi infrastructure. Higher oil prices and geopolitical tension that disrupts supply typically improve refiner margins (the spread between what refiners pay for crude and what they earn selling gasoline and diesel), and with US refineries already running at 96.9% capacity, tight supply conditions support pricing power.\n\nThe broader trend here is that energy markets are on edge. Beyond the immediate Iranian attacks, there's uncertainty about future energy supply and demand \u2014 governments are investing heavily in small nuclear reactors while traditional oil infrastructure faces military risk. For a large refiner like this one, those competing forces create both risk and opportunity: disruption pushes crude prices up in the near term, but long-term energy transitions pose structural questions.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 166,
-    "inputTokens": 155253,
-    "outputTokens": 37002,
-    "estimatedCostUsd": 0.340263,
-    "lastCallHour": "2026-12-20T15"
+    "callsThisMonth": 167,
+    "inputTokens": 156175,
+    "outputTokens": 37247,
+    "estimatedCostUsd": 0.34241,
+    "lastCallHour": "2026-12-20T16"
   }
 }
