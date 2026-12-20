@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-20T13:01:51.527204+00:00",
-  "text": "Marathon Petroleum rose 1.9% today after crude oil gained more than 5% this week\u2014a move driven by Iranian escalation in the Persian Gulf and Strait of Hormuz, where attacks on tankers have spread beyond traditional chokepoints. As a major U.S. refiner, MPC benefits when oil prices rise because refiners profit from the difference between crude costs and refined product prices; tighter supply from geopolitical risk pushes that spread wider. The stock has recovered sharply over the past three trading days, climbing $13.50 from its Dec. 15 low as the security situation worsened and oil moved higher.\n\nThe refining environment remains supportive: U.S. refineries are running at 96.9% capacity, gasoline and diesel inventories are moderate, and domestic crude is trading at a discount to global prices\u2014all conditions that allow refiners to operate profitably. This week's oil rally has helped erase most of the 4.4% loss MPC suffered over the prior two weeks.",
+  "fetchedAt": "2026-12-20T14:02:04.496188+00:00",
+  "text": "MPC rose 1.93% today after bouncing sharply off a four-day slide that had knocked the stock down 4.4%. The recovery tracks a broader oil market rally: crude climbed more than 5% this week amid Iranian military escalation in the Middle East, with attacks on tankers in the Persian Gulf and Strait of Hormuz spreading beyond traditional chokepoints. This geopolitical tension typically supports refiner margins and stock prices, since it lifts oil prices while refining capacity remains tight\u2014US refineries are running at 96.9% utilization.\n\nThe timing also matters: MPC had fallen hard from December 11 through 16 as oil prices pulled back, but the Iranian escalation story accelerated through Wednesday and Thursday, lifting crude yesterday and today. For a large refiner, higher crude prices paired with high utilization rates and strong demand signals (gasoline and diesel storage levels remain moderate) create conditions that can widen profits, explaining why the stock found footing after its recent weakness.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 164,
-    "inputTokens": 153409,
-    "outputTokens": 36578,
-    "estimatedCostUsd": 0.336299,
-    "lastCallHour": "2026-12-20T13"
+    "callsThisMonth": 165,
+    "inputTokens": 154331,
+    "outputTokens": 36799,
+    "estimatedCostUsd": 0.338326,
+    "lastCallHour": "2026-12-20T14"
   }
 }
