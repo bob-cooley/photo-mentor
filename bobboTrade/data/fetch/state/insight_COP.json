@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-20T05:53:02.000584+00:00",
-  "text": "ConocoPhillips jumped 2.2% today, recovering from three straight days of losses that had dragged the stock down 5.5% over two weeks. The bounce follows a sharp 5% gain in oil prices this week driven by escalating tensions in the Middle East\u2014Iran's Revolutionary Guards Navy declared a \"new phase\" of control over the Strait of Hormuz, a critical shipping chokepoint that moves roughly one-third of global seaborne oil. With crude up to $77.73 per barrel domestically, higher energy prices flow directly to the bottom line of major oil producers like ConocoPhillips.\n\nThe stock's recovery also reflects some relief from earlier concerns. Early last week, news of a proposed oil windfall tax\u2014lawmakers questioning whether companies profited excessively from geopolitical conflicts\u2014had pressured energy stocks including this one. As those headlines faded and geopolitical risk in the Middle East remained elevated, investors repositioned back into the sector on the expectation of sustained higher oil prices.",
+  "fetchedAt": "2026-12-20T11:35:33.203613+00:00",
+  "text": "ConocoPhillips rose 2.16% today to $129.81, bouncing back after three straight days of losses. The rebound came as crude oil prices gained more than 5% this week\u2014climbing to $77.73 per barrel domestically and $83.33 globally\u2014driven by escalating tensions in the Middle East, where Iran's Revolutionary Guards Navy declared a \"new phase\" of control over the Strait of Hormuz, a critical chokepoint for global oil shipments. Higher oil prices directly boost the earnings potential for oil producers like ConocoPhillips.\n\nThe stock had fallen 5.5% over two weeks amid broader uncertainty, but today's move reflects relief that geopolitical supply disruptions are supporting the commodity price. This comes as major competitors like ExxonMobil are aggressively investing in new production\u2014including a $14.5 billion commitment in Papua New Guinea\u2014suggesting the sector sees sustained demand and pricing power ahead.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 162,
-    "inputTokens": 139827,
-    "outputTokens": 35095,
-    "estimatedCostUsd": 0.315302,
-    "lastCallHour": "2026-12-20T05"
+    "callsThisMonth": 163,
+    "inputTokens": 140680,
+    "outputTokens": 35308,
+    "estimatedCostUsd": 0.31722,
+    "lastCallHour": "2026-12-20T11"
   }
 }
