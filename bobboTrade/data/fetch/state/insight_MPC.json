@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-20T14:02:04.496188+00:00",
-  "text": "MPC rose 1.93% today after bouncing sharply off a four-day slide that had knocked the stock down 4.4%. The recovery tracks a broader oil market rally: crude climbed more than 5% this week amid Iranian military escalation in the Middle East, with attacks on tankers in the Persian Gulf and Strait of Hormuz spreading beyond traditional chokepoints. This geopolitical tension typically supports refiner margins and stock prices, since it lifts oil prices while refining capacity remains tight\u2014US refineries are running at 96.9% utilization.\n\nThe timing also matters: MPC had fallen hard from December 11 through 16 as oil prices pulled back, but the Iranian escalation story accelerated through Wednesday and Thursday, lifting crude yesterday and today. For a large refiner, higher crude prices paired with high utilization rates and strong demand signals (gasoline and diesel storage levels remain moderate) create conditions that can widen profits, explaining why the stock found footing after its recent weakness.",
+  "fetchedAt": "2026-12-20T15:01:53.115862+00:00",
+  "text": "Marathon Petroleum gained nearly 2% today as oil prices and refining conditions strengthened. Crude climbed to $77.73 per barrel domestically, helped by escalating attacks on tankers in the Middle East\u2014Iran's Revolutionary Guards declared a \"new phase\" of control over the Strait of Hormuz, and reports show Houthi strikes hitting Saudi infrastructure as well. Refineries are running at 96.9% capacity, near maximum utilization, which means strong demand for crude and good margins for a refiner like Marathon to process it into fuel.\n\nThe stock's recovery over the past few days fits a pattern: after slipping to $335 on December 15th amid broader uncertainty, it has rebounded as geopolitical risk to Middle East oil supply\u2014a traditional support for oil prices\u2014has intensified. Higher crude prices typically lift refiner profitability when refineries operate near full capacity, as they did here.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 165,
-    "inputTokens": 154331,
-    "outputTokens": 36799,
-    "estimatedCostUsd": 0.338326,
-    "lastCallHour": "2026-12-20T14"
+    "callsThisMonth": 166,
+    "inputTokens": 155253,
+    "outputTokens": 37002,
+    "estimatedCostUsd": 0.340263,
+    "lastCallHour": "2026-12-20T15"
   }
 }
