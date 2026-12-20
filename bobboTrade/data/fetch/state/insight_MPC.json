@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-20T18:01:53.540109+00:00",
-  "text": "Marathon Petroleum stock jumped 1.93% today, continuing a sharp recovery from lows hit mid-week. The move reflects a broader rally in oil and refining stocks driven by escalating attacks on Middle East shipping by Iran-backed forces\u2014tanker strikes in the Strait of Hormuz and a drone strike on Saudi energy infrastructure this week have pushed crude oil prices up more than 5% over the past few days, to $77.73 per barrel domestically. Tighter crude supplies tend to improve refiner margins (the spread between what they pay for oil and what they earn selling refined products), and U.S. refineries running at 96.9% capacity are well-positioned to benefit.\n\nThe two-week decline of 4.36% masks the sharp intraweek volatility\u2014the stock fell from $347 to $335 in three days, then recovered $24 in two days as geopolitical risk premiums built into oil prices. This suggests the market is repricing the company's earnings potential around the assumption that Middle East tensions will keep crude elevated in the near term.",
+  "fetchedAt": "2026-12-20T19:01:59.854980+00:00",
+  "text": "Marathon Petroleum stock climbed 1.93% today to close at $359.81, extending a sharp recovery from last week's lows. The bounce follows a week of gains driven by rising oil prices\u2014crude gained over 5% this week as Iranian attacks on tankers in the Persian Gulf and Strait of Hormuz escalated, with the latest strike hitting a Saudi gas facility in Jeddah. Higher oil prices typically lift refiner margins, since the crude these companies buy becomes more valuable once processed into fuel. Marathon's recovery also coincides with U.S. refineries running at nearly 97% capacity, which supports strong operational demand.\n\nThe bigger picture: geopolitical risk in the Middle East has become a consistent prop for oil prices this week, and that benefits U.S. refiners like Marathon even as it creates supply uncertainty globally. However, the stock remains down 4.36% over the past two weeks, suggesting traders are weighing near-term margin gains against longer-term headwinds like the shift toward alternative energy sources.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 169,
-    "inputTokens": 158019,
-    "outputTokens": 37683,
-    "estimatedCostUsd": 0.346434,
-    "lastCallHour": "2026-12-20T18"
+    "callsThisMonth": 170,
+    "inputTokens": 158941,
+    "outputTokens": 37908,
+    "estimatedCostUsd": 0.348481,
+    "lastCallHour": "2026-12-20T19"
   }
 }
