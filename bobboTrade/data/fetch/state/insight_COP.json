@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-20T16:01:37.702543+00:00",
-  "text": "ConocoPhillips rose 2.16% today, recouping much of a sharp five-day slide that had knocked the stock down 5.48% from mid-December. The recovery tracks a broader oil rally this week: crude prices have climbed over 5% as Iranian naval activity has escalated beyond the Strait of Hormuz, raising concerns about supply disruptions in one of the world's most critical shipping chokepoints. US crude is trading at $77.73 per barrel, and the geopolitical risk premium appears to have reversed the earlier selling pressure.\n\nThe earlier decline coincided with political pressure on oil companies: on December 15th, senators were reviewing replies to inquiries into \"war profits,\" with major producers like Exxon warning that windfall taxes could raise fuel costs. That regulatory overhang seems to have eased from investor focus this week as supply-side risk has moved to center stage.",
+  "fetchedAt": "2026-12-20T17:01:29.406586+00:00",
+  "text": "ConocoPhillips rose 2.16% today, bouncing back after a rough week that saw the stock down 5.5% since December 11. The rebound tracks closely with oil prices strengthening this week\u2014crude climbed more than 5% after Iran's Revolutionary Guards declared a \"new phase\" of control over the Strait of Hormuz and attacks by Iranian-backed Houthis struck energy infrastructure in Saudi Arabia. These geopolitical tensions reduce the supply of oil reaching global markets, pushing prices higher and benefiting major oil producers like ConocoPhillips.\n\nThe stock's recovery also comes as debate over a proposed windfall tax on oil companies creates uncertainty\u2014when Exxon warned senators that excessive taxation would raise fuel costs, it underscored how policy risk has been weighing on the sector. With oil prices now climbing on Middle East tension rather than falling further, that fear has eased for now.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 167,
-    "inputTokens": 144071,
-    "outputTokens": 36103,
-    "estimatedCostUsd": 0.324586,
-    "lastCallHour": "2026-12-20T16"
+    "callsThisMonth": 168,
+    "inputTokens": 144917,
+    "outputTokens": 36305,
+    "estimatedCostUsd": 0.326442,
+    "lastCallHour": "2026-12-20T17"
   }
 }

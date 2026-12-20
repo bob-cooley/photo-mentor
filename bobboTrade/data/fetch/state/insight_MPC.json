@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-20T16:02:05.888746+00:00",
-  "text": "Marathon Petroleum stock rose 1.93% today to close at $359.81, bouncing back after a rough week that saw it drop 4.36% from December 11. The rebound tracks closely with oil prices climbing this week \u2014 crude gained more than 5% as Iran's Revolutionary Guards escalated attacks on tankers in the Persian Gulf and Strait of Hormuz, with fresh strikes reported as recently as December 20 on Saudi infrastructure. Higher oil prices and geopolitical tension that disrupts supply typically improve refiner margins (the spread between what refiners pay for crude and what they earn selling gasoline and diesel), and with US refineries already running at 96.9% capacity, tight supply conditions support pricing power.\n\nThe broader trend here is that energy markets are on edge. Beyond the immediate Iranian attacks, there's uncertainty about future energy supply and demand \u2014 governments are investing heavily in small nuclear reactors while traditional oil infrastructure faces military risk. For a large refiner like this one, those competing forces create both risk and opportunity: disruption pushes crude prices up in the near term, but long-term energy transitions pose structural questions.",
+  "fetchedAt": "2026-12-20T17:01:57.798273+00:00",
+  "text": "Marathon Petroleum gained 1.93% today as oil prices strengthened on escalating geopolitical tension in the Middle East. Iran-backed attacks on tankers and Saudi infrastructure over the past few days have pushed crude up more than 5% this week, with US oil now at $77.73 per barrel. For a refiner, higher oil prices are a mixed signal \u2014 crude costs more to buy \u2014 but the company benefits when refining margins widen, which often happens during supply disruptions. Refineries are currently running at 96.9% capacity, leaving little room to ramp up, so tighter supply tends to favor existing producers.\n\nThe stock's recovery over the past four trading days (up $24 from $335 on the 15th to $360 today) mirrors the oil rally itself, suggesting the market is pricing in sustained demand and tighter crude availability as the Middle East situation remains volatile.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 167,
-    "inputTokens": 156175,
-    "outputTokens": 37247,
-    "estimatedCostUsd": 0.34241,
-    "lastCallHour": "2026-12-20T16"
+    "callsThisMonth": 168,
+    "inputTokens": 157097,
+    "outputTokens": 37445,
+    "estimatedCostUsd": 0.344322,
+    "lastCallHour": "2026-12-20T17"
   }
 }
