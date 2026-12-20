@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-20T20:05:23.053115+00:00",
-  "text": "Marathon Petroleum stock rose 1.9% today to close at $359.81, bouncing back after a rough two weeks. The bounce likely reflects oil prices climbing this week\u2014crude gained over 5% as Iranian attacks on tankers in the Persian Gulf escalated, with fresh strikes reported today on a Saudi gas facility. Refineries are running near full capacity at 96.9%, which means higher oil prices typically translate to better margins for processors like Marathon.\n\nThe broader move fits a pattern: oil has spiked on geopolitical risk (Iranian naval operations, drone strikes on regional infrastructure), and that supply uncertainty tends to favor U.S. refiners who can lock in margins when crude gets volatile. After falling 4.4% over the past two weeks, today's gain suggests the market is pricing in both the near-term refining upside and relief that disruptions haven't yet cascaded into wider supply shocks.",
+  "fetchedAt": "2026-12-20T21:01:38.915967+00:00",
+  "text": "Marathon Petroleum gained nearly 2% today as oil prices rallied on escalating geopolitical tensions in the Middle East. Over the past week, Iranian-backed attacks on tankers and infrastructure in the Persian Gulf and Red Sea have pushed crude prices higher\u2014US oil is now around $77.73 per barrel\u2014and refineries are running at nearly 97% capacity. For a refiner like Marathon, higher oil prices combined with strong refinery utilization typically improve margins, especially when gasoline and diesel inventories remain relatively modest (226 million and 113 million barrels respectively).\n\nThe timing fits a broader week-long recovery: after dropping 4.4% over two weeks, the stock has bounced strongly since mid-week as oil volatility spiked on the tanker attacks. This kind of geopolitical risk premium\u2014where supply concerns push crude higher\u2014tends to benefit refiners that can pass costs through to fuel customers, though the relationship depends heavily on how the crack spread (the difference between what crude costs and what refined fuels sell for) evolves as the situation develops.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 171,
-    "inputTokens": 159863,
-    "outputTokens": 38107,
-    "estimatedCostUsd": 0.350398,
-    "lastCallHour": "2026-12-20T20"
+    "callsThisMonth": 172,
+    "inputTokens": 160785,
+    "outputTokens": 38340,
+    "estimatedCostUsd": 0.352485,
+    "lastCallHour": "2026-12-20T21"
   }
 }
