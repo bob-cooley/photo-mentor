@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-19T21:53:08.529622+00:00",
-  "text": "Marathon Petroleum stock rose 1.93% today, continuing a sharp rebound from its low point three days ago. Oil prices have climbed more than 5% this week amid escalating Iranian attacks on tankers in the Strait of Hormuz and Persian Gulf\u2014a strategically critical shipping lane. For a refiner like Marathon, higher crude oil prices feed into stronger margins when they can process that oil into fuel and sell it at prices that haven't fallen as much. Refineries are running near full capacity (96.9%), giving the company good opportunity to capitalize on the spread between input and output prices.\n\nThe stock's recovery from $335 to $360 over four days also reflects the broader market's relief that geopolitical disruption is pushing energy prices higher rather than triggering recession fears. With US crude at $77.73 per barrel and global supplies stable, the refining environment remains supportive for now.",
+  "fetchedAt": "2026-12-20T00:27:00.644388+00:00",
+  "text": "Marathon Petroleum stock jumped 1.93% today to close at $359.81, bouncing back after a rough two weeks of losses. The rebound follows a sharp 5% weekly gain in crude oil prices driven by Iranian military escalation in the Strait of Hormuz \u2014 attacks on tankers over the past few days have raised geopolitical risk and tightened supply concerns. With U.S. refineries running at nearly 97% capacity and crude prices up despite relatively high oil storage levels, the stronger margins on fuel production are supporting the stock's recovery.\n\nThe move also sits within a broader week-long rally: oil has climbed steadily as Middle East tensions persist, lifting the entire energy sector. For a refiner like Marathon, higher crude prices and strong refinery utilization are a net positive when demand holds and fuel cracks remain healthy \u2014 though the two-week downtrend shows this stock had fallen sharply before today's rebound, suggesting it had priced in earlier concerns about economic or seasonal demand weakness.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 160,
-    "inputTokens": 149733,
-    "outputTokens": 35717,
-    "estimatedCostUsd": 0.328318,
-    "lastCallHour": "2026-12-19T21"
+    "callsThisMonth": 161,
+    "inputTokens": 150652,
+    "outputTokens": 35937,
+    "estimatedCostUsd": 0.330337,
+    "lastCallHour": "2026-12-20T00"
   }
 }
