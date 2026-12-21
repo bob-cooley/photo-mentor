@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-21T14:01:27.620958+00:00",
-  "text": "ConocoPhillips rose 2.2% today, bouncing back from a three-day slide that had knocked the stock down nearly 5% from last week's highs. The rebound tracks closely with oil prices strengthening over the past few days\u2014US crude moved from $73\u201374 a barrel mid-last week to $77.73 today\u2014suggesting investors are regaining appetite for energy stocks after a period of weakness.\n\nThe underlying driver appears to be escalating geopolitical risk in the Middle East. Over the weekend, Iran-backed Houthis struck a major Saudi gas facility, and U.S. officials confirmed the Iran conflict remains unresolved with no near-term settlement in sight. These tensions typically support oil prices by raising concerns about supply disruption through key shipping lanes, which has lifted the broader sector and helped ConocoPhillips recover ground.",
+  "fetchedAt": "2026-12-21T15:01:52.137531+00:00",
+  "text": "ConocoPhillips rose 1.23% today, following a sharp four-day rally that began on December 17th. The stock has recovered most of its losses from earlier in the week as oil prices have stabilized and geopolitical tensions in the Middle East continue to support energy prices \u2014 the U.S. benchmark crude is now trading at $77.73 per barrel, up from lows near $123 just a few days ago. Recent reports confirming that the Iran conflict remains unresolved and attacks on Saudi Arabian energy infrastructure are ongoing reinforce concerns about regional supply disruption, which props up oil values and benefits large producers like ConocoPhillips.\n\nThe broader context is mixed for the energy sector. While Middle East tensions provide near-term support, there's longer-term headwind from the windfall tax proposal being debated in the Senate \u2014 which oil companies have warned would raise consumer fuel costs \u2014 and from accelerating government investment in small nuclear reactors as an alternative energy source. The stock's two-week decline of 3.3% reflects this tension between near-term oil-price support and structural questions about the sector's future.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 176,
-    "inputTokens": 151748,
-    "outputTokens": 37913,
-    "estimatedCostUsd": 0.341313,
-    "lastCallHour": "2026-12-21T14"
+    "callsThisMonth": 177,
+    "inputTokens": 152601,
+    "outputTokens": 38161,
+    "estimatedCostUsd": 0.343406,
+    "lastCallHour": "2026-12-21T15"
   }
 }
