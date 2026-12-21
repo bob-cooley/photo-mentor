@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-21T20:01:56.859320+00:00",
-  "text": "ConocoPhillips rose 2.17% today, extending a four-day rally that's pushed the stock up $7.33 since Monday. The move aligns with a sharp recovery in oil prices: US crude climbed to $77.73 per barrel and global oil hit $83.33, reflecting intensifying geopolitical risk in the Middle East. Over the past week, news of ongoing Iran-backed Houthi attacks on Saudi infrastructure and confirmation that US-Iran tensions remain unresolved have kept energy markets on edge, supporting prices for oil companies like ConocoPhillips.\n\nThe timing matters: after dropping 2.5% in two weeks through mid-December, the stock has reversed as Middle East supply concerns have resurfaced. This is a classic pattern for oil majors\u2014geopolitical premium in crude prices typically flows directly to their valuations, particularly when production disruption risks are elevated rather than resolved.",
+  "fetchedAt": "2026-12-21T21:01:34.114896+00:00",
+  "text": "ConocoPhillips rose 1.96% today as oil prices climbed, with U.S. crude reaching $77.73 a barrel and global oil hitting $83.33\u2014a meaningful move up from recent lows. The stock has recovered sharply over the past four trading days (up nearly $7 from December 15), coinciding with broader energy sector strength and persistent geopolitical risk premiums in the market. The Iran-backed Houthi attack on Saudi infrastructure on December 20 and confirmation that U.S.-Iran tensions remain unresolved add supply-risk premiums to oil prices, which directly benefit oil producers like ConocoPhillips.\n\nThe timing matters: oil dipped mid-December but has bounced back as Middle East tensions remain live, and the solar-rebound narrative that dominated today's energy headlines doesn't directly compete with oil for investor capital in the near term. The proposed windfall tax on oil companies that surfaced earlier in the month has also faded from immediate political focus, removing a near-term headwind for the sector.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 182,
-    "inputTokens": 156880,
-    "outputTokens": 39201,
-    "estimatedCostUsd": 0.352885,
-    "lastCallHour": "2026-12-21T20"
+    "callsThisMonth": 183,
+    "inputTokens": 157740,
+    "outputTokens": 39435,
+    "estimatedCostUsd": 0.354915,
+    "lastCallHour": "2026-12-21T21"
   }
 }

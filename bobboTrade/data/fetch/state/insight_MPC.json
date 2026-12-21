@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-21T20:02:38.950330+00:00",
-  "text": "Marathon Petroleum bounced back today, gaining 0.85%, as oil prices and refinery conditions support the stock after a rough two weeks. US crude is holding at $77.73 a barrel while refineries are running at 96.9% capacity\u2014near full utilization\u2014which is favorable for a refiner's profit margins. The stock has recovered sharply from last week's lows (up 5.5% since December 14), suggesting investors are pricing in resilience in the face of ongoing geopolitical tensions.\n\nThe backdrop remains unsettled: Iran-backed attacks in the Middle East and ongoing conflict in the Strait of Hormuz are creating uncertainty around global oil supply, yet haven't triggered a crude price spike that would typically hurt refiners' margins. Refiners generally profit when they can buy oil cheaply and sell refined products at steady prices, so the current environment\u2014with stable oil prices and high utilization rates\u2014favors the sector.",
+  "fetchedAt": "2026-12-21T21:02:03.729060+00:00",
+  "text": "The stock rose 0.81% today to close at $362.73, extending a strong four-day rally that has recovered most of its losses from earlier in the week. This bounce reflects renewed strength in oil markets driven by geopolitical risk \u2014 attacks on Saudi energy infrastructure and ongoing Iranian disruptions around the Strait of Hormuz have pushed crude prices higher, and U.S. refineries are operating at 96.9%, near their practical maximum, which means they're capturing the full benefit of wider profit margins when oil prices climb.\n\nThe broader context matters here: the U.S.-Iran conflict remains unresolved with no near-term diplomatic path in sight, so the supply concerns that pushed oil up more than 5% earlier this week remain in place. For a refiner like this, geopolitical instability in the Middle East can be more supportive than a stable market because it widens the gap between crude prices and refined product values \u2014 especially when refineries are already running flat-out like they are now.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 182,
-    "inputTokens": 170061,
-    "outputTokens": 40431,
-    "estimatedCostUsd": 0.372216,
-    "lastCallHour": "2026-12-21T20"
+    "callsThisMonth": 183,
+    "inputTokens": 170981,
+    "outputTokens": 40649,
+    "estimatedCostUsd": 0.374226,
+    "lastCallHour": "2026-12-21T21"
   }
 }
