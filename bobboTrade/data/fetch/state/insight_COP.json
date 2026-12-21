@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-21T21:01:34.114896+00:00",
-  "text": "ConocoPhillips rose 1.96% today as oil prices climbed, with U.S. crude reaching $77.73 a barrel and global oil hitting $83.33\u2014a meaningful move up from recent lows. The stock has recovered sharply over the past four trading days (up nearly $7 from December 15), coinciding with broader energy sector strength and persistent geopolitical risk premiums in the market. The Iran-backed Houthi attack on Saudi infrastructure on December 20 and confirmation that U.S.-Iran tensions remain unresolved add supply-risk premiums to oil prices, which directly benefit oil producers like ConocoPhillips.\n\nThe timing matters: oil dipped mid-December but has bounced back as Middle East tensions remain live, and the solar-rebound narrative that dominated today's energy headlines doesn't directly compete with oil for investor capital in the near term. The proposed windfall tax on oil companies that surfaced earlier in the month has also faded from immediate political focus, removing a near-term headwind for the sector.",
+  "fetchedAt": "2026-12-21T23:26:44.631406+00:00",
+  "text": "ConocoPhillips rose nearly 2% today to close at $132.37, continuing a strong four-day rally that has recovered most of its losses from earlier in the week. The move follows escalating tensions in the Middle East, particularly Houthi attacks on Saudi energy infrastructure and confirmation that the U.S. is not close to resolving the Iran conflict \u2014 these geopolitical risks typically push oil prices higher and boost the outlook for major oil producers like ConocoPhillips.\n\nThe backdrop supports the rally: US crude is trading at $77.73 per barrel, and the global benchmark sits at $83.33, with the spread between them driven partly by regional supply concerns tied to the ongoing disruptions in the Strait of Hormuz and Red Sea shipping lanes. This kind of geopolitical risk premium in oil prices directly benefits a large integrated oil company's earnings potential.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 183,
-    "inputTokens": 157740,
-    "outputTokens": 39435,
-    "estimatedCostUsd": 0.354915,
-    "lastCallHour": "2026-12-21T21"
+    "callsThisMonth": 184,
+    "inputTokens": 158600,
+    "outputTokens": 39627,
+    "estimatedCostUsd": 0.356735,
+    "lastCallHour": "2026-12-21T23"
   }
 }

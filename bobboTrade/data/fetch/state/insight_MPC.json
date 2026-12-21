@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-21T21:02:03.729060+00:00",
-  "text": "The stock rose 0.81% today to close at $362.73, extending a strong four-day rally that has recovered most of its losses from earlier in the week. This bounce reflects renewed strength in oil markets driven by geopolitical risk \u2014 attacks on Saudi energy infrastructure and ongoing Iranian disruptions around the Strait of Hormuz have pushed crude prices higher, and U.S. refineries are operating at 96.9%, near their practical maximum, which means they're capturing the full benefit of wider profit margins when oil prices climb.\n\nThe broader context matters here: the U.S.-Iran conflict remains unresolved with no near-term diplomatic path in sight, so the supply concerns that pushed oil up more than 5% earlier this week remain in place. For a refiner like this, geopolitical instability in the Middle East can be more supportive than a stable market because it widens the gap between crude prices and refined product values \u2014 especially when refineries are already running flat-out like they are now.",
+  "fetchedAt": "2026-12-21T23:27:13.011158+00:00",
+  "text": "The stock rose 0.75% today to close at $362.50, continuing a recovery from its December 14 low after oil prices stabilized and refinery operations remained strong. US crude held steady around $77.73 per barrel, and refineries are running at 96.9% capacity\u2014near maximum\u2014which supports margins for a refiner like this one. The bounce follows this week's broader oil rally driven by ongoing Iran-related supply concerns in the Strait of Hormuz, which had pushed crude up more than 5% earlier in the week.\n\nThe rebound also reflects relief that geopolitical tensions, while unresolved, haven't yet disrupted actual oil flows in a way that would crater the market. With storage levels moderate (685.6 million barrels) and refineries running hot, the company remains positioned to benefit from any sustained oil price floor created by Middle East friction.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 183,
-    "inputTokens": 170981,
-    "outputTokens": 40649,
-    "estimatedCostUsd": 0.374226,
-    "lastCallHour": "2026-12-21T21"
+    "callsThisMonth": 184,
+    "inputTokens": 171901,
+    "outputTokens": 40844,
+    "estimatedCostUsd": 0.376121,
+    "lastCallHour": "2026-12-21T23"
   }
 }
