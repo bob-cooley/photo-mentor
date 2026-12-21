@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-20T21:01:38.915967+00:00",
-  "text": "Marathon Petroleum gained nearly 2% today as oil prices rallied on escalating geopolitical tensions in the Middle East. Over the past week, Iranian-backed attacks on tankers and infrastructure in the Persian Gulf and Red Sea have pushed crude prices higher\u2014US oil is now around $77.73 per barrel\u2014and refineries are running at nearly 97% capacity. For a refiner like Marathon, higher oil prices combined with strong refinery utilization typically improve margins, especially when gasoline and diesel inventories remain relatively modest (226 million and 113 million barrels respectively).\n\nThe timing fits a broader week-long recovery: after dropping 4.4% over two weeks, the stock has bounced strongly since mid-week as oil volatility spiked on the tanker attacks. This kind of geopolitical risk premium\u2014where supply concerns push crude higher\u2014tends to benefit refiners that can pass costs through to fuel customers, though the relationship depends heavily on how the crack spread (the difference between what crude costs and what refined fuels sell for) evolves as the situation develops.",
+  "fetchedAt": "2026-12-21T00:09:19.872860+00:00",
+  "text": "MPC gained 1.9% today, closing at $359.81 after bouncing back over the last four trading days from a low of $335 on December 15th. The recovery tracks closely with oil prices\u2014Brent crude moved above $83 per barrel this week as Iranian military forces escalated attacks on tanker traffic in the Middle East, including drone strikes on Saudi infrastructure as recently as December 20th. Those geopolitical tensions typically tighten global crude supplies and support refiner margins, while refineries running at 96.9% utilization (near capacity) means MPC can capture more of that value.\n\nThe stock's rebound also reflects how refiner margins compress when crude supplies feel uncertain; the flurry of tanker attacks and Iranian naval activity in the Strait of Hormuz creates genuine bottleneck risk, which lifts crude prices and makes existing refinery operations more profitable, at least in the near term. High inventory levels across gasoline and diesel suggest demand is still present domestically to absorb refined products.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 172,
-    "inputTokens": 160785,
-    "outputTokens": 38340,
-    "estimatedCostUsd": 0.352485,
-    "lastCallHour": "2026-12-20T21"
+    "callsThisMonth": 173,
+    "inputTokens": 161707,
+    "outputTokens": 38566,
+    "estimatedCostUsd": 0.354537,
+    "lastCallHour": "2026-12-21T00"
   }
 }
