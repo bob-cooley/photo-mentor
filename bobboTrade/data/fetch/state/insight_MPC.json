@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-21T16:02:02.508894+00:00",
-  "text": "MPC moved up 0.48% today to close at $361.54, continuing a recovery from last week's low that has now gained about 5% over the past three trading days. The rally tracks with a sharp rise in oil prices this week \u2014 crude gained more than 5% \u2014 driven by escalating attacks on shipping and energy infrastructure in the Middle East, particularly Iran-backed strikes on Saudi facilities and ongoing disruptions near the Strait of Hormuz. Refiners like Marathon benefit when crude prices rise because they buy oil at a lower cost relative to the refined products (gasoline, diesel) they sell; with U.S. refineries running at nearly 97% capacity and crude still substantially cheaper domestically ($77.73/barrel) than globally ($83.33/barrel), there's room for margin expansion.\n\nThe broader context is straightforward: geopolitical risk in the Middle East has pushed oil higher this week, and that tailwind is lifting refiners' prospects. The near-record refinery utilization rate also suggests demand remains solid, which helps support product prices.",
+  "fetchedAt": "2026-12-21T17:02:07.747799+00:00",
+  "text": "Marathon Petroleum rallied 1.43% today, capping a strong four-day stretch that's erased most of last week's losses. The bounce reflects a broader oil market lift driven by escalating geopolitical risk \u2014 Iran and Houthi attacks on shipping and Saudi infrastructure around the Strait of Hormuz have rattled supply expectations, pushing crude prices higher this week. Oil refiners like MPC benefit directly when crude rises, particularly when they can pass costs downstream, and refineries are running at 96.9% capacity, leaving little room to absorb margin pressure.\n\nThe move also reflects tightening supply dynamics: U.S. oil storage is relatively low at 685.6 million barrels, and gasoline stocks at 226.3 million barrels sit below average seasonal levels. With the conflict in the region showing no signs of resolution (as Secretary of State Rubio confirmed today), the market is pricing in sustained upside pressure on energy prices for the near term.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 178,
-    "inputTokens": 166361,
-    "outputTokens": 39588,
-    "estimatedCostUsd": 0.364301,
-    "lastCallHour": "2026-12-21T16"
+    "callsThisMonth": 179,
+    "inputTokens": 167291,
+    "outputTokens": 39802,
+    "estimatedCostUsd": 0.366301,
+    "lastCallHour": "2026-12-21T17"
   }
 }
