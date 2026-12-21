@@ -1,11 +1,51 @@
 {
   "payload": {
     "ticker": "MPC",
-    "fetchedAt": "2026-12-21T16:01:50.630906+00:00",
+    "fetchedAt": "2026-12-21T19:02:09.419850+00:00",
     "source": "finance.yahoo.com",
     "windowDays": 60,
     "status": "ok",
     "changes": [
+      {
+        "date": "2026-12-03",
+        "firm": "TD Cowen",
+        "kind": "maintained",
+        "fromGrade": "Buy",
+        "toGrade": "Buy",
+        "targetAction": "Lowers",
+        "targetFrom": 478.0,
+        "targetTo": 465.0
+      },
+      {
+        "date": "2026-12-02",
+        "firm": "Goldman Sachs",
+        "kind": "downgrade",
+        "fromGrade": "Buy",
+        "toGrade": "Neutral",
+        "targetAction": "Lowers",
+        "targetFrom": 510.0,
+        "targetTo": 415.0
+      },
+      {
+        "date": "2026-11-23",
+        "firm": "Citigroup",
+        "kind": "maintained",
+        "fromGrade": "Neutral",
+        "toGrade": "Neutral",
+        "targetAction": "Lowers",
+        "targetFrom": 518.0,
+        "targetTo": 415.0
+      },
+      {
+        "date": "2026-11-13",
+        "firm": "Mizuho",
+        "kind": "maintained",
+        "fromGrade": "Neutral",
+        "toGrade": "Neutral",
+        "targetAction": "Lowers",
+        "targetFrom": 457.0,
+        "targetTo": 440.0
+      },
       {
         "date": "2026-11-05",
         "firm": "Piper Sandler",

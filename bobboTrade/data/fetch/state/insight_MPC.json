@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-21T18:01:55.433132+00:00",
-  "text": "The stock rose 0.77% today, extending a sharp recovery from earlier in the week. The rebound aligns with oil prices holding steady above $77/barrel after gaining 5% this week on escalating Iranian tanker attacks near the Strait of Hormuz \u2014 a critical chokepoint for global oil shipments. For a refiner like this company, geopolitical tension that keeps crude prices elevated can widen profit margins, especially when refineries are running at 96.9% capacity, leaving little room to increase output but every incentive to process what they can at higher margins.\n\nThe broader context: while the geopolitical premium is supporting oil prices, the company still sits down 2% over two weeks, suggesting traders are weighing near-term refining upside against longer-term headwinds like the shift toward alternative energy. News of small modular nuclear reactor development and major LNG expansion by competitors points to a gradual erosion of the energy landscape that refiners historically dominated.",
+  "fetchedAt": "2026-12-21T19:02:21.304731+00:00",
+  "text": "MPC gained 1.16% today to close at $363.98, continuing a strong recovery over the past week that has erased most of its earlier December losses. The bounce reflects a broader rally in oil refining stocks tied to escalating tensions in the Middle East\u2014Iran-backed Houthis have struck Saudi energy infrastructure, and the U.S. remains locked in an unresolved conflict with Iran, with attacks spreading beyond the Strait of Hormuz. This geopolitical risk has pushed crude oil up more than 5% this week, boosting margins for refiners like MPC that profit from processing oil into gasoline and diesel.\n\nThe company is also operating in a favorable environment: U.S. refineries are running at 96.9% capacity with tight gasoline and diesel inventories (226 million and 113 million barrels respectively), which typically supports strong margins and prices at the pump\u2014the conditions that drive refiner profitability.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 180,
-    "inputTokens": 168222,
-    "outputTokens": 40016,
-    "estimatedCostUsd": 0.368302,
-    "lastCallHour": "2026-12-21T18"
+    "callsThisMonth": 181,
+    "inputTokens": 169141,
+    "outputTokens": 40224,
+    "estimatedCostUsd": 0.370261,
+    "lastCallHour": "2026-12-21T19"
   }
 }
