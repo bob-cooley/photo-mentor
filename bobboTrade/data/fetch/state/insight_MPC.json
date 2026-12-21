@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-21T17:02:07.747799+00:00",
-  "text": "Marathon Petroleum rallied 1.43% today, capping a strong four-day stretch that's erased most of last week's losses. The bounce reflects a broader oil market lift driven by escalating geopolitical risk \u2014 Iran and Houthi attacks on shipping and Saudi infrastructure around the Strait of Hormuz have rattled supply expectations, pushing crude prices higher this week. Oil refiners like MPC benefit directly when crude rises, particularly when they can pass costs downstream, and refineries are running at 96.9% capacity, leaving little room to absorb margin pressure.\n\nThe move also reflects tightening supply dynamics: U.S. oil storage is relatively low at 685.6 million barrels, and gasoline stocks at 226.3 million barrels sit below average seasonal levels. With the conflict in the region showing no signs of resolution (as Secretary of State Rubio confirmed today), the market is pricing in sustained upside pressure on energy prices for the near term.",
+  "fetchedAt": "2026-12-21T18:01:55.433132+00:00",
+  "text": "The stock rose 0.77% today, extending a sharp recovery from earlier in the week. The rebound aligns with oil prices holding steady above $77/barrel after gaining 5% this week on escalating Iranian tanker attacks near the Strait of Hormuz \u2014 a critical chokepoint for global oil shipments. For a refiner like this company, geopolitical tension that keeps crude prices elevated can widen profit margins, especially when refineries are running at 96.9% capacity, leaving little room to increase output but every incentive to process what they can at higher margins.\n\nThe broader context: while the geopolitical premium is supporting oil prices, the company still sits down 2% over two weeks, suggesting traders are weighing near-term refining upside against longer-term headwinds like the shift toward alternative energy. News of small modular nuclear reactor development and major LNG expansion by competitors points to a gradual erosion of the energy landscape that refiners historically dominated.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 179,
-    "inputTokens": 167291,
-    "outputTokens": 39802,
-    "estimatedCostUsd": 0.366301,
-    "lastCallHour": "2026-12-21T17"
+    "callsThisMonth": 180,
+    "inputTokens": 168222,
+    "outputTokens": 40016,
+    "estimatedCostUsd": 0.368302,
+    "lastCallHour": "2026-12-21T18"
   }
 }
