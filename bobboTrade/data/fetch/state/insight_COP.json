@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-21T15:01:52.137531+00:00",
-  "text": "ConocoPhillips rose 1.23% today, following a sharp four-day rally that began on December 17th. The stock has recovered most of its losses from earlier in the week as oil prices have stabilized and geopolitical tensions in the Middle East continue to support energy prices \u2014 the U.S. benchmark crude is now trading at $77.73 per barrel, up from lows near $123 just a few days ago. Recent reports confirming that the Iran conflict remains unresolved and attacks on Saudi Arabian energy infrastructure are ongoing reinforce concerns about regional supply disruption, which props up oil values and benefits large producers like ConocoPhillips.\n\nThe broader context is mixed for the energy sector. While Middle East tensions provide near-term support, there's longer-term headwind from the windfall tax proposal being debated in the Senate \u2014 which oil companies have warned would raise consumer fuel costs \u2014 and from accelerating government investment in small nuclear reactors as an alternative energy source. The stock's two-week decline of 3.3% reflects this tension between near-term oil-price support and structural questions about the sector's future.",
+  "fetchedAt": "2026-12-21T16:01:32.995232+00:00",
+  "text": "ConocoPhillips rose 1.5% today as oil prices climbed over the past week, with US crude gaining ground to $77.73 a barrel. The stock has bounced sharply since hitting a low on December 15th\u2014climbing roughly 7% in just four trading days\u2014following headlines that the Iran conflict remains unresolved and Houthi attacks on Saudi energy infrastructure continue. Those geopolitical tensions in the Middle East typically support crude prices, which in turn boost the profits of major oil producers like ConocoPhillips.\n\nThe company also faces headwinds from policy risk: lawmakers are actively considering windfall taxes on oil companies in response to high energy profits, and there's renewed competition from nuclear energy projects expanding globally. Still, the near-term tailwind from unresolved regional conflict and rising oil prices has outweighed those longer-term concerns for the moment.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 177,
-    "inputTokens": 152601,
-    "outputTokens": 38161,
-    "estimatedCostUsd": 0.343406,
-    "lastCallHour": "2026-12-21T15"
+    "callsThisMonth": 178,
+    "inputTokens": 153454,
+    "outputTokens": 38355,
+    "estimatedCostUsd": 0.345229,
+    "lastCallHour": "2026-12-21T16"
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-21T15:02:28.443428+00:00",
-  "text": "The stock edged up 0.55% today, continuing a recovery from last week's sharp losses. The bounce tracks a broader rally in oil prices this week\u2014crude has gained more than 5% as Iranian attacks on shipping in and around the Strait of Hormuz have escalated, with threats now spreading beyond the chokepoint itself. For a refiner like this one, higher oil prices are a double-edged sword: they raise input costs but also boost the value of refined products, and the current environment of tight global supply and geopolitical risk has supported margins.\n\nThe refining sector is also running at high utilization\u2014nearly 97%\u2014which amplifies the effect of price swings on profitability. Combined with relatively lean inventories of gasoline and diesel, this setup rewards refiners when crude volatility and supply concerns keep prices elevated.",
+  "fetchedAt": "2026-12-21T16:02:02.508894+00:00",
+  "text": "MPC moved up 0.48% today to close at $361.54, continuing a recovery from last week's low that has now gained about 5% over the past three trading days. The rally tracks with a sharp rise in oil prices this week \u2014 crude gained more than 5% \u2014 driven by escalating attacks on shipping and energy infrastructure in the Middle East, particularly Iran-backed strikes on Saudi facilities and ongoing disruptions near the Strait of Hormuz. Refiners like Marathon benefit when crude prices rise because they buy oil at a lower cost relative to the refined products (gasoline, diesel) they sell; with U.S. refineries running at nearly 97% capacity and crude still substantially cheaper domestically ($77.73/barrel) than globally ($83.33/barrel), there's room for margin expansion.\n\nThe broader context is straightforward: geopolitical risk in the Middle East has pushed oil higher this week, and that tailwind is lifting refiners' prospects. The near-record refinery utilization rate also suggests demand remains solid, which helps support product prices.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 177,
-    "inputTokens": 165431,
-    "outputTokens": 39356,
-    "estimatedCostUsd": 0.362211,
-    "lastCallHour": "2026-12-21T15"
+    "callsThisMonth": 178,
+    "inputTokens": 166361,
+    "outputTokens": 39588,
+    "estimatedCostUsd": 0.364301,
+    "lastCallHour": "2026-12-21T16"
   }
 }
