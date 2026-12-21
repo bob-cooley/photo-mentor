@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-21T00:08:57.760239+00:00",
-  "text": "ConocoPhillips rose 2.16% today as oil prices climbed on escalating geopolitical tensions in the Middle East. Over the past few days, Iranian-backed attacks on tankers and infrastructure in the Persian Gulf and Red Sea region have intensified \u2014 including a strike on a Saudi gas facility in Jeddah \u2014 pushing global oil prices up more than 5% this week. For an oil producer, higher crude prices directly translate to higher revenues and margins, which is why the stock bounced back today after a weak few days earlier in the week.\n\nThe rebound reverses some of the stock's two-week decline, but underscores how exposed energy companies remain to geopolitical shocks in key shipping lanes and production regions. These supply-side risks \u2014 tanker attacks, potential disruptions to Middle Eastern output \u2014 can override other headwinds and drive short-term price swings.",
+  "fetchedAt": "2026-12-21T06:49:53.549297+00:00",
+  "text": "ConocoPhillips rose 2.2% today, building on a sharp recovery over the past three days after hitting a low of $123.04 on December 15th. The bounce tracks closely with crude oil prices: US oil climbed back above $77 per barrel today after dipping to around $73 earlier in the week, and the geopolitical backdrop supporting oil remains intact\u2014Iran-backed Houthis attacked Saudi infrastructure on December 20th, and U.S. officials confirmed on December 21st that the Iran conflict is far from resolution. These supply-side risks keep a floor under oil prices and benefit major producers.\n\nThe stock also faces a headwind that's partly offset the recent gains: lawmakers are examining whether to impose a windfall tax on oil companies' profits, which Exxon has warned would eventually raise fuel costs for consumers. For an integrated producer like ConocoPhillips, this policy risk remains a cloud, though the energy market's current tightness from Middle East tensions appears to be winning out in the near term.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 173,
-    "inputTokens": 149189,
-    "outputTokens": 37280,
-    "estimatedCostUsd": 0.335589,
-    "lastCallHour": "2026-12-21T00"
+    "callsThisMonth": 174,
+    "inputTokens": 150042,
+    "outputTokens": 37510,
+    "estimatedCostUsd": 0.337592,
+    "lastCallHour": "2026-12-21T06"
   }
 }

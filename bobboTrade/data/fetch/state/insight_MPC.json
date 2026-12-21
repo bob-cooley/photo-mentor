@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-21T00:09:19.872860+00:00",
-  "text": "MPC gained 1.9% today, closing at $359.81 after bouncing back over the last four trading days from a low of $335 on December 15th. The recovery tracks closely with oil prices\u2014Brent crude moved above $83 per barrel this week as Iranian military forces escalated attacks on tanker traffic in the Middle East, including drone strikes on Saudi infrastructure as recently as December 20th. Those geopolitical tensions typically tighten global crude supplies and support refiner margins, while refineries running at 96.9% utilization (near capacity) means MPC can capture more of that value.\n\nThe stock's rebound also reflects how refiner margins compress when crude supplies feel uncertain; the flurry of tanker attacks and Iranian naval activity in the Strait of Hormuz creates genuine bottleneck risk, which lifts crude prices and makes existing refinery operations more profitable, at least in the near term. High inventory levels across gasoline and diesel suggest demand is still present domestically to absorb refined products.",
+  "fetchedAt": "2026-12-21T06:50:20.575871+00:00",
+  "text": "Marathon Petroleum rallied 1.9% today, continuing a sharp recovery from lows hit earlier this week. The bounce tracks a broader oil market rally driven by escalating geopolitical tensions \u2014 Iranian-backed attacks on shipping and energy infrastructure in the Red Sea and Arabian Peninsula have spooked markets over the past week, with crude prices up more than 5% this week alone. Oil is now trading near $78 per barrel domestically, and refineries are running at 96.9% utilization, meaning tight supply conditions support margins for processors like Marathon.\n\nThe stock's recovery from a 4% loss over two weeks reflects classic refiner behavior during oil supply uncertainty: tighter crude markets and higher utilization rates can boost refining profits (the difference between what refiners pay for crude and what they sell refined products for), which investors view as a positive for Marathon's earnings outlook. The fact that tensions remain unresolved, with U.S. officials signaling no near-term de-escalation, suggests this supply premium may persist.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 173,
-    "inputTokens": 161707,
-    "outputTokens": 38566,
-    "estimatedCostUsd": 0.354537,
-    "lastCallHour": "2026-12-21T00"
+    "callsThisMonth": 174,
+    "inputTokens": 162638,
+    "outputTokens": 38787,
+    "estimatedCostUsd": 0.356573,
+    "lastCallHour": "2026-12-21T06"
   }
 }
