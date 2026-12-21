@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-21T06:50:20.575871+00:00",
-  "text": "Marathon Petroleum rallied 1.9% today, continuing a sharp recovery from lows hit earlier this week. The bounce tracks a broader oil market rally driven by escalating geopolitical tensions \u2014 Iranian-backed attacks on shipping and energy infrastructure in the Red Sea and Arabian Peninsula have spooked markets over the past week, with crude prices up more than 5% this week alone. Oil is now trading near $78 per barrel domestically, and refineries are running at 96.9% utilization, meaning tight supply conditions support margins for processors like Marathon.\n\nThe stock's recovery from a 4% loss over two weeks reflects classic refiner behavior during oil supply uncertainty: tighter crude markets and higher utilization rates can boost refining profits (the difference between what refiners pay for crude and what they sell refined products for), which investors view as a positive for Marathon's earnings outlook. The fact that tensions remain unresolved, with U.S. officials signaling no near-term de-escalation, suggests this supply premium may persist.",
+  "fetchedAt": "2026-12-21T13:01:45.824402+00:00",
+  "text": "Marathon Petroleum gained 1.93% today, bouncing back sharply after a four-day decline. The stock's recovery closely tracks a broader oil rally driven by escalating geopolitical risk \u2014 Iranian-backed attacks on shipping and energy infrastructure in the Red Sea and Persian Gulf have widened this week, with the U.S. signaling no near-term resolution to the conflict. This uncertainty has lifted crude prices (US oil at $77.73/barrel, up more than 5% for the week), which directly benefits refiners like Marathon by improving margins on fuel production and sales.\n\nThe timing also matters: refineries are running at 96.9% capacity, meaning tight supply conditions amplify the benefit of higher crude prices. As long as geopolitical tensions keep energy markets on edge, refining operations remain well-positioned \u2014 though the stock's 4.36% loss over the past two weeks shows investors are still weighing the volatility and economic uncertainty these conflicts create.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 174,
-    "inputTokens": 162638,
-    "outputTokens": 38787,
-    "estimatedCostUsd": 0.356573,
-    "lastCallHour": "2026-12-21T06"
+    "callsThisMonth": 175,
+    "inputTokens": 163569,
+    "outputTokens": 38997,
+    "estimatedCostUsd": 0.358554,
+    "lastCallHour": "2026-12-21T13"
   }
 }
