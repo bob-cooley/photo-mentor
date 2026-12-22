@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-22T20:01:55.337021+00:00",
-  "text": "ConocoPhillips stock jumped 2.3% today to $135.41, continuing a sharp four-day rally that has lifted it nearly 10% since December 15th. The timing aligns directly with escalating geopolitical tension in the Middle East: the Houthis struck a Saudi gas facility on December 20th, and as of December 22nd, U.S. officials confirmed there's no near-term resolution to the Iran conflict with attacks ongoing in the Strait of Hormuz. When oil infrastructure faces disruption risk in a critical shipping region, oil prices typically rise and energy producers benefit\u2014and indeed, U.S. crude has climbed to $77.73 per barrel while global crude sits at $83.33, supporting higher revenues for producers like ConocoPhillips.\n\nThis move fits a broader pattern where energy stocks have outperformed over the past week as geopolitical risk has become the dominant market driver, overshadowing other energy-transition news (like solar momentum or nuclear reactor development) that might otherwise pressure traditional oil companies.",
+  "fetchedAt": "2026-12-22T21:02:03.519495+00:00",
+  "text": "ConocoPhillips rose 2.2% today as oil prices strengthened, with U.S. crude climbing to $77.73 per barrel. The stock has gained nearly 10% over the past week, and the timing aligns with escalating geopolitical tension in the Middle East\u2014Iran-backed Houthis attacked Saudi infrastructure this week, and U.S. officials confirmed no resolution is near in the Iran conflict. These developments typically push oil prices higher by raising concerns about supply disruptions in a critical shipping region.\n\nThe broader energy backdrop also matters: while some market attention is shifting toward solar and renewables, oil demand remains steady and geopolitical risk premiums are building into crude prices. A company like ConocoPhillips benefits directly when crude prices rise, since higher oil translates to stronger margins on production.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 194,
-    "inputTokens": 167129,
-    "outputTokens": 41810,
-    "estimatedCostUsd": 0.376179,
-    "lastCallHour": "2026-12-22T20"
+    "callsThisMonth": 195,
+    "inputTokens": 167981,
+    "outputTokens": 41991,
+    "estimatedCostUsd": 0.377936,
+    "lastCallHour": "2026-12-22T21"
   }
 }
