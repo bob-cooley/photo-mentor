@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
-import { createChart, ColorType, type IChartApi, type ISeriesApi, type UTCTimestamp } from "lightweight-charts";
+import { createChart, ColorType, type IChartApi, type ISeriesApi, type Time, type UTCTimestamp } from "lightweight-charts";
+import { formatChartDate, formatEasternTime } from "../lib/chartTime";
 import type { IntradayData, MarketData } from "../types";
 
 type Timeframe = "1D" | "1W" | "1M" | "3M" | "6M" | "1Y" | "5Y";
@@ -40,6 +41,9 @@ export default function ChartColumn({
   const chartRef = useRef<IChartApi | null>(null);
   const seriesRef = useRef<ISeriesApi<"Area"> | null>(null);
   const [timeframe, setTimeframe] = useState<Timeframe>("1D");
+  // Read by the hover label formatter, which is set once at chart creation.
+  const timeframeRef = useRef(timeframe);
+  timeframeRef.current = timeframe;
 
   useEffect(() => {
     if (!containerRef.current) return;
@@ -61,6 +65,10 @@ export default function ChartColumn({
       rightPriceScale: { borderVisible: false },
       timeScale: { borderVisible: false },
       crosshair: { mode: 0 },
+      localization: {
+        timeFormatter: (time: Time) =>
+          timeframeRef.current === "1D" && typeof time === "number" ? formatEasternTime(time) : formatChartDate(time),
+      },
       autoSize: true,
     });
 
@@ -121,6 +129,19 @@ export default function ChartColumn({
       lineColor: color,
       topColor: isUp ? "rgba(52,199,89,0.32)" : "rgba(255,110,100,0.32)",
       bottomColor: isUp ? "rgba(52,199,89,0.01)" : "rgba(255,110,100,0.01)",
+    });
+
+    // 1D labels the axis with times of day. Returning null keeps the
+    // library's own date labels on every other range. The newest bar sits
+    // on the right edge, where its label gets cut in half, so it is blank.
+    const lastTime = points[points.length - 1].time;
+    chartRef.current?.applyOptions({
+      timeScale: {
+        tickMarkFormatter: (time: Time) => {
+          if (timeframe !== "1D" || typeof time !== "number") return null;
+          return time === lastTime ? "" : formatEasternTime(time);
+        },
+      },
     });
 
     seriesRef.current.setData(points);
