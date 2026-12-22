@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-22T17:01:38.603757+00:00",
-  "text": "ConocoPhillips jumped 2.86% today to $136.15, extending a sharp four-day rally that's added nearly $13 to the stock since December 18th. The move tracks closely with escalating geopolitical tension in the Middle East: Iran-backed Houthis attacked Saudi energy infrastructure on December 20th, the U.S. and Iran remain far from resolving their conflict (per Secretary Rubio on December 21st), and the Senate failed to pass a defense bill that would have limited Trump's authority for further strikes on Iran. These developments create real risk to global oil supply, particularly through the Strait of Hormuz, a critical shipping chokepoint that ConocoPhillips and other oil producers depend on.\n\nOil prices have risen alongside the geopolitical risk\u2014Brent crude (world price) now sits at $83.33 a barrel, up from levels earlier in the month. For an integrated oil producer like ConocoPhillips, higher crude prices and tighter global supply expectations translate directly to stronger margins and cash generation, which is why the stock has outpaced the broader two-week decline of -0.44%.",
+  "fetchedAt": "2026-12-22T18:02:05.051933+00:00",
+  "text": "ConocoPhillips rose 2.6% today to $135.81, continuing a sharp four-day rally that's added over $12 to the stock since December 18th. The catalyst is geopolitical tension in the Middle East: Iran-backed Houthis attacked Saudi energy infrastructure on December 20th, and U.S. officials confirmed this week that the Iran conflict remains unresolved with no near-term diplomatic path. When supply routes and energy facilities face attack risk in one of the world's most critical oil regions, oil prices and energy stocks typically rise \u2014 and crude is trading around $77\u201383 per barrel depending on where it's sourced.\n\nThis rally fits a broader pattern where energy stocks move on real or perceived threats to oil supply. The Houthi strike on a Saudi gas facility and the ongoing U.S.\u2013Iran tensions create uncertainty about regional production and shipping, which typically lifts prices for major oil producers and refiners even before any actual supply disruption occurs.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 191,
-    "inputTokens": 164572,
-    "outputTokens": 41150,
-    "estimatedCostUsd": 0.370322,
-    "lastCallHour": "2026-12-22T17"
+    "callsThisMonth": 192,
+    "inputTokens": 165425,
+    "outputTokens": 41367,
+    "estimatedCostUsd": 0.37226,
+    "lastCallHour": "2026-12-22T18"
   }
 }

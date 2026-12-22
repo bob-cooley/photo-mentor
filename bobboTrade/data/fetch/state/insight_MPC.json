@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-22T17:02:10.604164+00:00",
-  "text": "Marathon Petroleum has climbed 8.2% over two weeks and gained another modest 0.2% today, riding a broader rally in oil refiners as geopolitical tensions support crude prices. US oil sits at $77.73 per barrel while refineries are running at 96.9% capacity\u2014near maximum utilization\u2014and ongoing attacks in the Middle East (Houthis striking Saudi infrastructure, unresolved Iran conflict) have kept global crude elevated at $83.33 per barrel. When refiners run hot and crude prices stay firm, it props up margins on fuel production.\n\nThe steady climb mirrors a tightening physical energy backdrop: gasoline and diesel inventories remain modest at 226 and 113 million barrels respectively, so there's little cushion if geopolitical disruption worsens. The company is well-positioned in an environment where refinery capacity is scarce and crude supply feels fragile\u2014quite different from a world flooded with cheap oil.",
+  "fetchedAt": "2026-12-22T18:02:38.004539+00:00",
+  "text": "Marathon Petroleum gained 0.43% today to close at $364.08, extending a steady climb over the past week as refinery utilization remains elevated at 96.9% and oil prices hold firm. The modest move fits a pattern of strength in the refining sector: US crude is holding around $78 per barrel, refinery capacity is running near full throttle, and storage levels for both crude and refined products (gasoline and diesel) remain relatively tight, which supports margins for companies that turn crude into fuel.\n\nThe underlying tailwind here is geopolitical risk in the Middle East keeping global oil prices elevated\u2014Iran tensions, Houthi attacks on shipping lanes and infrastructure in the Red Sea region, and uncertainty over U.S. policy have held Brent crude (world price) at $83 per barrel, well above the U.S. benchmark. For a refiner, sustained higher oil prices and full-capacity operations typically support profitability, though the company's stock move today is too small to suggest any single news event drove it; this appears to be part of the sector's gradual repricing as shipping and supply concerns persist.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 191,
-    "inputTokens": 178296,
-    "outputTokens": 42256,
-    "estimatedCostUsd": 0.389576,
-    "lastCallHour": "2026-12-22T17"
+    "callsThisMonth": 192,
+    "inputTokens": 179209,
+    "outputTokens": 42502,
+    "estimatedCostUsd": 0.391719,
+    "lastCallHour": "2026-12-22T18"
   }
 }
