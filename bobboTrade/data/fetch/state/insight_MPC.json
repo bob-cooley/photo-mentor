@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-22T18:02:38.004539+00:00",
-  "text": "Marathon Petroleum gained 0.43% today to close at $364.08, extending a steady climb over the past week as refinery utilization remains elevated at 96.9% and oil prices hold firm. The modest move fits a pattern of strength in the refining sector: US crude is holding around $78 per barrel, refinery capacity is running near full throttle, and storage levels for both crude and refined products (gasoline and diesel) remain relatively tight, which supports margins for companies that turn crude into fuel.\n\nThe underlying tailwind here is geopolitical risk in the Middle East keeping global oil prices elevated\u2014Iran tensions, Houthi attacks on shipping lanes and infrastructure in the Red Sea region, and uncertainty over U.S. policy have held Brent crude (world price) at $83 per barrel, well above the U.S. benchmark. For a refiner, sustained higher oil prices and full-capacity operations typically support profitability, though the company's stock move today is too small to suggest any single news event drove it; this appears to be part of the sector's gradual repricing as shipping and supply concerns persist.",
+  "fetchedAt": "2026-12-22T19:02:09.606608+00:00",
+  "text": "Marathon Petroleum has climbed 8.8% over two weeks and ticked up another 0.65% today, riding a broader rally in oil refining stocks fueled by geopolitical tension in the Middle East. With Iran-backed Houthis attacking Saudi energy infrastructure and U.S.-Iran tensions unresolved, oil prices have held firm (U.S. crude at $77.73/barrel), and U.S. refineries are running at 96.9% capacity\u2014near maximum\u2014which typically means strong demand and margins for a refiner like Marathon.\n\nThe near-maximum utilization rate combined with solid oil prices creates the right backdrop for refining profits, as refiners earn money on the spread between crude costs and product sales. The two-week uptrend suggests traders are betting this geopolitical premium and steady refinery operating environment will persist.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 192,
-    "inputTokens": 179209,
-    "outputTokens": 42502,
-    "estimatedCostUsd": 0.391719,
-    "lastCallHour": "2026-12-22T18"
+    "callsThisMonth": 193,
+    "inputTokens": 180122,
+    "outputTokens": 42690,
+    "estimatedCostUsd": 0.393572,
+    "lastCallHour": "2026-12-22T19"
   }
 }
