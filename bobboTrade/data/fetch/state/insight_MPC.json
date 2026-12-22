@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-22T14:02:02.097506+00:00",
-  "text": "The stock gained 0.75% today, continuing a recovery from earlier this week's losses\u2014it hit a low of $335 on December 15th but has climbed nearly $27 since then. The timing aligns with escalating tensions in the Middle East: Iranian-backed Houthis struck a Saudi gas facility on December 20th, and U.S. officials confirmed the conflict is nowhere near resolution. These geopolitical risks typically tighten oil supply expectations and can push energy prices higher, which benefits refiners like this company since they profit from processing crude into products.\n\nRefinery utilization is running hot at 96.9%, which helps capture margin. U.S. crude is currently $77.73 per barrel, still modest by historical standards but steady enough to support operational economics when refineries are running this full.",
+  "fetchedAt": "2026-12-22T15:02:16.063463+00:00",
+  "text": "Marathon Petroleum's stock moved up just barely today\u2014a fraction of a percent\u2014after a sharp rally over the past week that's pushed it up $27 from mid-December. The stock's strength is riding on the tailwind of surging crude prices: US oil has climbed to $77.73 a barrel while global crude sits at $83.33, and refineries are running near full capacity at 96.9 percent. For a refiner, this environment is favorable\u2014higher oil prices and high utilization mean better margins on the fuel they produce and sell.\n\nThe backdrop adds urgency: ongoing attacks by Iran-backed Houthis on shipping and infrastructure in the Middle East, most recently striking a Saudi gas facility this week, create ongoing supply fears that keep crude prices elevated. These geopolitical tensions have supported the energy complex without yet disrupting actual oil flows significantly\u2014reflected in the moderate storage levels across crude, gasoline, and diesel\u2014giving refiners a steady, profitable operating environment.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 188,
-    "inputTokens": 175557,
-    "outputTokens": 41625,
-    "estimatedCostUsd": 0.383682,
-    "lastCallHour": "2026-12-22T14"
+    "callsThisMonth": 189,
+    "inputTokens": 176470,
+    "outputTokens": 41839,
+    "estimatedCostUsd": 0.385665,
+    "lastCallHour": "2026-12-22T15"
   }
 }
