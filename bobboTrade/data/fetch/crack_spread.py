@@ -33,7 +33,7 @@ from datetime import datetime, timedelta
 
 import requests
 
-from common import get, get_required_env, utc_now_iso, write_json
+from common import EIA_HEADERS, get, get_required_env, utc_now_iso, write_json
 
 EIA_BASE = "https://api.eia.gov/v2"
 GALLONS_PER_BARREL = 42
@@ -54,6 +54,7 @@ def _fetch_rows(api_key: str, series: tuple[str, str, str], length: int) -> list
     try:
         resp = get(
             f"{EIA_BASE}/{route}",
+            headers=EIA_HEADERS,
             params={
                 "api_key": api_key,
                 "frequency": frequency,
@@ -65,9 +66,9 @@ def _fetch_rows(api_key: str, series: tuple[str, str, str], length: int) -> list
             },
         )
     except requests.exceptions.HTTPError as exc:
-        # EIA returns 403 with a JSON {"error": {"code": ...}} body for an
-        # invalid/expired key (API_KEY_INVALID) — surface that instead of
-        # the bare "403 Forbidden", since it's the usual cause here.
+        # A 403 has two causes that only the body tells apart: JSON with
+        # API_KEY_INVALID (bad key) or an HTML "Access Denied" page (EIA's
+        # firewall refused the request headers, see EIA_HEADERS).
         body = exc.response.text[:300] if exc.response is not None else ""
         raise RuntimeError(f"EIA request for {series_id} failed: {exc} — {body}") from exc
 

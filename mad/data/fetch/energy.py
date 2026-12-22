@@ -9,7 +9,7 @@ from __future__ import annotations
 
 import sys
 
-from common import get, get_required_env, load_stock_config, utc_now_iso, write_json
+from common import EIA_HEADERS, get, get_required_env, load_stock_config, utc_now_iso, write_json
 
 EIA_BASE = "https://api.eia.gov/v2"
 
@@ -47,6 +47,7 @@ def fetch_series(api_key: str, series_id: str) -> tuple[float | None, str | None
     route, series, frequency = EIA_ROUTES[series_id]
     resp = get(
         f"{EIA_BASE}/{route}",
+        headers=EIA_HEADERS,
         params={
             "api_key": api_key,
             "frequency": frequency,

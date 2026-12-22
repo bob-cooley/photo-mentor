@@ -29,18 +29,21 @@ DEFAULT_TIMEOUT = 20
 MAX_ATTEMPTS = 3
 RETRY_BACKOFF_SECONDS = 2
 
-# EIA's Akamai front 403s the default "python-requests/x.x" UA (and a
-# plain custom one) specifically from GitHub Actions' runner IP ranges —
-# confirmed by comparing identical requests from a residential IP (200)
-# against three straight CI runs (403 every time). A browser-shaped
-# header set clears it. SEC EDGAR still gets its own compliant UA via a
-# per-call override in news.py, which takes precedence over this default.
+# Browser-shaped defaults for sources that reject script user agents.
+# Two sources override them per call: SEC EDGAR (news.py) and EIA (EIA_HEADERS).
 DEFAULT_HEADERS = {
     "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36",
     "Accept": "application/json, text/plain, */*",
     "Accept-Language": "en-US,en;q=0.9",
 }
+
+# EIA's Akamai front answers 403 "Access Denied" to the Chrome user agent
+# above. Tested 2026-12-22 (UTC) from GitHub Actions: Chrome 0 of 9, this
+# one 9 of 9. Its rules have changed before (it used to block plain user
+# agents and allow Chrome), so an "Access Denied" page points here, while a
+# bad key returns JSON with API_KEY_INVALID.
+EIA_HEADERS = {"User-Agent": "bobboTrade-data-fetch/1.0", "Accept": "application/json"}
 
 
 def utc_now_iso() -> str:

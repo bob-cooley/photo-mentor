@@ -10,6 +10,8 @@ from unittest import mock
 import requests
 
 import common
+import crack_spread
+import energy
 import market
 
 
@@ -54,6 +56,25 @@ class RetryTests(unittest.TestCase):
             with self.assertRaises(requests.exceptions.HTTPError):
                 common.get("https://example.test/x")
         self.assertEqual(req.call_count, 1)
+
+
+class EiaHeaderTests(unittest.TestCase):
+    """EIA refuses the default Chrome user agent, so its calls must override it."""
+
+    def _sent_user_agent(self, call) -> str:
+        with mock.patch("common.requests.request", return_value=_resp(200)) as req:
+            call()
+        return req.call_args.kwargs["headers"]["User-Agent"]
+
+    def test_energy_sends_eia_user_agent(self):
+        ua = self._sent_user_agent(lambda: energy.fetch_series("k", next(iter(energy.EIA_ROUTES))))
+        self.assertEqual(ua, common.EIA_HEADERS["User-Agent"])
+        self.assertNotIn("Mozilla", ua)
+
+    def test_crack_spread_sends_eia_user_agent(self):
+        ua = self._sent_user_agent(lambda: crack_spread._fetch_rows("k", crack_spread.BRENT, 1))
+        self.assertEqual(ua, common.EIA_HEADERS["User-Agent"])
+        self.assertNotIn("Mozilla", ua)
 
 
 class SpacingTests(unittest.TestCase):
