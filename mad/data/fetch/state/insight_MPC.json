@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-22T04:50:21.922072+00:00",
-  "text": "The stock rose modestly today, continuing a recovery that started Friday after a sharp three-day selloff earlier in the week. The bounce appears tied to stabilization in refining conditions: refineries are running at 96.9% capacity, gasoline and diesel inventories remain manageable, and oil prices have held relatively steady around $77\u2013$83 per barrel. After dropping $20 in four trading days through mid-week, the stock has now climbed $27 from that low, suggesting some relief that supply disruptions or demand destruction fears may not be materializing.\n\nGeopolitical risk\u2014specifically the escalating Iran conflict and threats to shipping through the Strait of Hormuz\u2014remains a factor underpinning crude prices and refinery margins. The continued attacks by Houthis in the Red Sea and lack of diplomatic progress, as reported over the past few days, keep energy markets on edge, but current refinery utilization and inventory levels suggest the market is pricing this risk without panic. The stock's modest gain reflects traders' current acceptance of this heightened uncertainty rather than a resolution of it.",
+  "fetchedAt": "2026-12-22T05:13:04.565285+00:00",
+  "text": "Marathon Petroleum gained 0.75% today as oil refineries ran at their highest utilization rates (96.9%) in the recent period, supporting margins for refining operations. The stock also recovered some ground after a sharp 4.6% drop from December 14 to 15, with crude prices stabilizing around $77\u201378 per barrel domestically, which provides enough cushion for profitable refining even if geopolitical risks keep prices elevated.\n\nOngoing tensions in the Strait of Hormuz and continued U.S.\u2013Iran conflict add a floor to oil prices\u2014supply disruption fears keep crude from falling sharply\u2014while high refinery utilization and steady storage levels suggest demand remains solid. This balance between geopolitical risk (which supports prices) and operational strength (high capacity utilization) has helped the stock rebound over the last four trading days after its early-week weakness.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 7,
-    "inputTokens": 6327,
-    "outputTokens": 1452,
-    "estimatedCostUsd": 0.013587,
-    "lastCallHour": "2026-12-22T04"
+    "callsThisMonth": 8,
+    "inputTokens": 7241,
+    "outputTokens": 1646,
+    "estimatedCostUsd": 0.015471,
+    "lastCallHour": "2026-12-22T05"
   }
 }
