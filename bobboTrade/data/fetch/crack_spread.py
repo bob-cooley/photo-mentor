@@ -18,7 +18,11 @@ Series-ID notes (verified against EIA's v2 API):
     Gulf Coast 3-2-1 gasoline proxy — the earlier EER_EPMRR_*_RGC_* id
     returned zero rows.
   - EER_EPD2DXL0_PF4_RGC_DPG — Gulf Coast ultra-low-sulfur No. 2 diesel.
-  - RBRTE — Europe Brent spot (daily; same series energy.py uses).
+  - RBRTE: Europe Brent spot, read as the *weekly* series here (energy.py
+    uses the daily one). EIA's weekly prices are averages of that week's
+    daily prices, so all three legs must be weekly and from the same week.
+    Mixing in a single day's Brent overstated the spread by about $10 in
+    December 2026, when Brent was falling fast.
 
 The crack spread is a market-wide number — the same for every ticker on
 the dashboard — so the EIA fetch runs once per pipeline run (memoized
@@ -29,7 +33,6 @@ intact without N redundant API round-trips.
 from __future__ import annotations
 
 import sys
-from datetime import datetime, timedelta
 
 import requests
 
@@ -41,7 +44,7 @@ GALLONS_PER_BARREL = 42
 # EIA v2 spot-price series: (route, facets[series][], frequency).
 GASOLINE_GC = ("petroleum/pri/spt/data", "EER_EPMRU_PF4_RGC_DPG", "weekly")  # conventional regular, Gulf Coast, $/gal
 DIESEL_GC = ("petroleum/pri/spt/data", "EER_EPD2DXL0_PF4_RGC_DPG", "weekly")  # ULSD, Gulf Coast, $/gal
-BRENT = ("petroleum/pri/spt/data", "RBRTE", "daily")  # Brent, $/bbl
+BRENT = ("petroleum/pri/spt/data", "RBRTE", "weekly")  # Brent, $/bbl
 
 # Week-over-week change smaller than this (in $/bbl) reads as "stable"
 # rather than a real expansion/compression — spot prices wobble a few
@@ -77,19 +80,8 @@ def _fetch_rows(api_key: str, series: tuple[str, str, str], length: int) -> list
     return [r for r in rows if r.get("value") is not None]
 
 
-def _parse_date(period: str) -> datetime | None:
-    try:
-        return datetime.strptime(period, "%Y-%m-%d")
-    except (ValueError, TypeError):
-        return None
-
-
-def _row_nearest(rows: list[dict], target: datetime) -> dict:
-    """The crude series is daily; pick the row closest to `target` so the
-    crude leg lines up with the weekly product legs."""
-    dated = [(r, _parse_date(r.get("period", ""))) for r in rows]
-    dated = [(r, d) for r, d in dated if d is not None]
-    return min(dated, key=lambda pair: abs((pair[1] - target).days))[0]
+def _prices_by_week(rows: list[dict]) -> dict[str, float]:
+    return {r["period"]: float(r["value"]) for r in rows if r.get("period")}
 
 
 def _spread_321(gasoline_per_gal: float, diesel_per_gal: float, crude_per_bbl: float) -> float:
@@ -116,22 +108,13 @@ def fetch_crack_spread() -> dict:
 
     api_key = get_required_env("EIA_API_KEY")
 
-    gasoline = _fetch_rows(api_key, GASOLINE_GC, length=2)
-    diesel = _fetch_rows(api_key, DIESEL_GC, length=2)
-    crude = _fetch_rows(api_key, BRENT, length=15)
-    if len(gasoline) < 2 or len(diesel) < 2 or len(crude) < 2:
-        raise RuntimeError("EIA returned too few spot-price rows to build the crack spread")
+    # A few spare weeks, in case one series publishes later than the others.
+    legs = [_prices_by_week(_fetch_rows(api_key, series, length=5)) for series in (GASOLINE_GC, DIESEL_GC, BRENT)]
+    weeks = sorted(set.intersection(*(set(leg) for leg in legs)), reverse=True)
+    if len(weeks) < 2:
+        raise RuntimeError("EIA returned fewer than two weeks with all three spot prices")
 
-    latest_date = _parse_date(gasoline[0]["period"])
-    crude_now = crude[0]
-    crude_prior = _row_nearest(crude, latest_date - timedelta(days=7)) if latest_date else crude[-1]
-
-    current = _spread_321(
-        float(gasoline[0]["value"]), float(diesel[0]["value"]), float(crude_now["value"])
-    )
-    prior = _spread_321(
-        float(gasoline[1]["value"]), float(diesel[1]["value"]), float(crude_prior["value"])
-    )
+    current, prior = (_spread_321(*(leg[week] for leg in legs)) for week in weeks[:2])
     change = current - prior
 
     _CACHED_PAYLOAD = {
@@ -141,7 +124,7 @@ def fetch_crack_spread() -> dict:
         "unit": "$/barrel",
         "trend": _trend(change),
         "changeWeekly": round(change, 2),
-        "asOf": gasoline[0]["period"],
+        "asOf": weeks[0],
     }
     return _CACHED_PAYLOAD
 

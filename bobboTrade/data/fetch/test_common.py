@@ -77,6 +77,42 @@ class EiaHeaderTests(unittest.TestCase):
         self.assertNotIn("Mozilla", ua)
 
 
+class CrackSpreadTests(unittest.TestCase):
+    """EIA's published weekly prices for the weeks ending 2026-12-04 and 2026-12-11."""
+
+    GASOLINE = {"2026-12-11": "2.436", "2026-12-04": "2.493"}
+    DIESEL = {"2026-12-11": "3.181", "2026-12-04": "3.527"}
+    BRENT = {"2026-12-11": "93.49", "2026-12-04": "99.13"}
+
+    def _run(self, gasoline, diesel, brent):
+        prices = {crack_spread.GASOLINE_GC: gasoline, crack_spread.DIESEL_GC: diesel, crack_spread.BRENT: brent}
+
+        def rows(_key, series, length):
+            return [{"period": p, "value": v} for p, v in prices[series].items()]
+
+        with mock.patch("crack_spread._CACHED_PAYLOAD", None), mock.patch(
+            "crack_spread.get_required_env", return_value="k"
+        ), mock.patch("crack_spread._fetch_rows", side_effect=rows):
+            return crack_spread.fetch_crack_spread()
+
+    def test_all_three_series_are_weekly(self):
+        for series in (crack_spread.GASOLINE_GC, crack_spread.DIESEL_GC, crack_spread.BRENT):
+            self.assertEqual(series[2], "weekly")
+
+    def test_uses_brent_from_the_same_week(self):
+        out = self._run(self.GASOLINE, self.DIESEL, self.BRENT)
+        self.assertEqual((out["value"], out["trend"], out["asOf"]), (19.25, "compressing", "2026-12-11"))
+        self.assertAlmostEqual(out["changeWeekly"], -0.80, delta=0.011)
+
+    def test_ignores_a_week_missing_from_any_series(self):
+        out = self._run(self.GASOLINE, self.DIESEL, {"2026-12-18": "80.00", **self.BRENT})
+        self.assertEqual((out["value"], out["asOf"]), (19.25, "2026-12-11"))
+
+    def test_fails_without_two_common_weeks(self):
+        with self.assertRaises(RuntimeError):
+            self._run(self.GASOLINE, self.DIESEL, {"2026-12-11": "93.49"})
+
+
 class SpacingTests(unittest.TestCase):
     def test_consecutive_twelvedata_calls_are_spaced(self):
         market._last_call_at = 0.0
