@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-22T19:01:39.701492+00:00",
-  "text": "ConocoPhillips jumped 2.6% today as oil prices climbed sharply, with U.S. crude rising to $77.73 per barrel and world oil prices at $83.33. The timing aligns with escalating geopolitical tension in the Middle East: Iran-backed Houthis attacked a Saudi gas facility in Jeddah, and U.S. officials confirmed there's no near-term resolution to the Iran conflict, raising concerns about potential supply disruptions in a critical oil transit region. For an oil producer like ConocoPhillips, higher crude prices flow directly to the bottom line.\n\nThe stock has been climbing steadily for a week\u2014up nearly 10% from $123 to $135.78\u2014suggesting investors are positioning for sustained higher energy prices as Middle East tensions persist. This outweighs any longer-term headwinds from the growing solar industry rebound discussed this week, which could eventually pressure oil demand.",
+  "fetchedAt": "2026-12-22T20:01:55.337021+00:00",
+  "text": "ConocoPhillips stock jumped 2.3% today to $135.41, continuing a sharp four-day rally that has lifted it nearly 10% since December 15th. The timing aligns directly with escalating geopolitical tension in the Middle East: the Houthis struck a Saudi gas facility on December 20th, and as of December 22nd, U.S. officials confirmed there's no near-term resolution to the Iran conflict with attacks ongoing in the Strait of Hormuz. When oil infrastructure faces disruption risk in a critical shipping region, oil prices typically rise and energy producers benefit\u2014and indeed, U.S. crude has climbed to $77.73 per barrel while global crude sits at $83.33, supporting higher revenues for producers like ConocoPhillips.\n\nThis move fits a broader pattern where energy stocks have outperformed over the past week as geopolitical risk has become the dominant market driver, overshadowing other energy-transition news (like solar momentum or nuclear reactor development) that might otherwise pressure traditional oil companies.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 193,
-    "inputTokens": 166277,
-    "outputTokens": 41577,
-    "estimatedCostUsd": 0.374162,
-    "lastCallHour": "2026-12-22T19"
+    "callsThisMonth": 194,
+    "inputTokens": 167129,
+    "outputTokens": 41810,
+    "estimatedCostUsd": 0.376179,
+    "lastCallHour": "2026-12-22T20"
   }
 }
