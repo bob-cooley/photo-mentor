@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-22T05:10:40.587752+00:00",
-  "text": "The stock rose slightly today, bouncing back after a sharp two-week decline. The recovery appears tied to stabilizing crude oil prices (US oil holding around $77.70 per barrel) and refineries running at a robust 96.9 percent capacity \u2014 conditions that support refining margins and profitability for a major processor like this one. Yesterday's gain of about $6.50 suggests momentum has steadied after the December 14-15 selloff.\n\nThe broader backdrop remains uncertain. While refinery utilization is strong, geopolitical tensions in the Middle East \u2014 particularly Houthi attacks on Saudi energy infrastructure and unresolved Iran conflict \u2014 create an overhang of supply risk that could swing crude prices sharply either way. The two-week loss of roughly $4 reflects investor caution about whether these tensions will worsen or stabilize, even as current operating conditions remain favorable.",
+  "fetchedAt": "2026-12-22T13:02:24.643698+00:00",
+  "text": "The stock rose 0.75% today after gaining $27.30 (7.9%) over the past week, driven by rising oil prices and high refinery utilization that boost margins for refiners like this company. US crude settled at $77.73 a barrel today, and refineries are running at 96.9% capacity\u2014near maximum\u2014which means strong demand for processed fuels and pricing power for companies that convert crude into gasoline and diesel.\n\nThe broader backdrop is geopolitical tension in the Middle East: Houthi attacks on Saudi energy infrastructure and unresolved conflict in the Hormuz Strait are keeping oil prices elevated and supply concerns alive, supporting the energy sector's outperformance this week.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 186,
-    "inputTokens": 173729,
-    "outputTokens": 41285,
-    "estimatedCostUsd": 0.380154,
-    "lastCallHour": "2026-12-22T05"
+    "callsThisMonth": 187,
+    "inputTokens": 174643,
+    "outputTokens": 41443,
+    "estimatedCostUsd": 0.381858,
+    "lastCallHour": "2026-12-22T13"
   }
 }
