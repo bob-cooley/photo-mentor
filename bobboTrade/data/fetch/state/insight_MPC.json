@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-22T04:40:40.410051+00:00",
-  "text": "Marathon Petroleum rose modestly today, extending a sharp four-day rally that began after the stock hit $335 on December 15th. The near-term driver appears to be escalating geopolitical tension in the Middle East: Iran-backed Houthis struck a Saudi gas facility on December 20th, and U.S. officials confirmed this week that the Iran conflict remains unresolved with no near-term peace prospects. These developments raise the risk of disruption to oil transit through the Strait of Hormuz, a critical shipping chokepoint \u2014 a concern that typically supports refiners' margins because it can tighten crude oil supplies and boost prices they process.\n\nThe broader context matters here: U.S. refineries are running at 96.9% capacity, among the tightest operating rates, which means refiners benefit most when crude supply tightens or geopolitical risks spike. Meanwhile, oil prices themselves remain relatively moderate (U.S. crude at $77.73/barrel), so the market may be pricing in just the *possibility* of disruption rather than a full crisis, keeping the gains measured rather than explosive.",
+  "fetchedAt": "2026-12-22T05:10:40.587752+00:00",
+  "text": "The stock rose slightly today, bouncing back after a sharp two-week decline. The recovery appears tied to stabilizing crude oil prices (US oil holding around $77.70 per barrel) and refineries running at a robust 96.9 percent capacity \u2014 conditions that support refining margins and profitability for a major processor like this one. Yesterday's gain of about $6.50 suggests momentum has steadied after the December 14-15 selloff.\n\nThe broader backdrop remains uncertain. While refinery utilization is strong, geopolitical tensions in the Middle East \u2014 particularly Houthi attacks on Saudi energy infrastructure and unresolved Iran conflict \u2014 create an overhang of supply risk that could swing crude prices sharply either way. The two-week loss of roughly $4 reflects investor caution about whether these tensions will worsen or stabilize, even as current operating conditions remain favorable.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 185,
-    "inputTokens": 172815,
-    "outputTokens": 41091,
-    "estimatedCostUsd": 0.37827,
-    "lastCallHour": "2026-12-22T04"
+    "callsThisMonth": 186,
+    "inputTokens": 173729,
+    "outputTokens": 41285,
+    "estimatedCostUsd": 0.380154,
+    "lastCallHour": "2026-12-22T05"
   }
 }
