@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-22T16:01:38.347989+00:00",
-  "text": "ConocoPhillips jumped 3.3% today as oil prices climbed sharply, with U.S. crude rising to $77.73 per barrel and world oil to $83.33. The stock has gained nearly $14 in just six trading days\u2014a rally that tracks closely with escalating geopolitical tension in the Middle East. Iran-backed Houthis attacked Saudi infrastructure on December 20th, and as of December 22nd, U.S. officials confirmed no near-term resolution to the Iran conflict, with new attacks reported in the Strait of Hormuz. These threats to global oil supply routes typically push crude prices higher, which benefits oil exploration and production companies like ConocoPhillips.\n\nThe broader context is that oil has remained the beneficiary of Middle East uncertainty while renewable energy gets its own boost from favorable political conditions expected in 2027. For now, the geopolitical premium on crude is driving the energy sector, and ConocoPhillips' upstream production exposure means it captures that price upside directly.",
+  "fetchedAt": "2026-12-22T17:01:38.603757+00:00",
+  "text": "ConocoPhillips jumped 2.86% today to $136.15, extending a sharp four-day rally that's added nearly $13 to the stock since December 18th. The move tracks closely with escalating geopolitical tension in the Middle East: Iran-backed Houthis attacked Saudi energy infrastructure on December 20th, the U.S. and Iran remain far from resolving their conflict (per Secretary Rubio on December 21st), and the Senate failed to pass a defense bill that would have limited Trump's authority for further strikes on Iran. These developments create real risk to global oil supply, particularly through the Strait of Hormuz, a critical shipping chokepoint that ConocoPhillips and other oil producers depend on.\n\nOil prices have risen alongside the geopolitical risk\u2014Brent crude (world price) now sits at $83.33 a barrel, up from levels earlier in the month. For an integrated oil producer like ConocoPhillips, higher crude prices and tighter global supply expectations translate directly to stronger margins and cash generation, which is why the stock has outpaced the broader two-week decline of -0.44%.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 190,
-    "inputTokens": 163719,
-    "outputTokens": 40893,
-    "estimatedCostUsd": 0.368184,
-    "lastCallHour": "2026-12-22T16"
+    "callsThisMonth": 191,
+    "inputTokens": 164572,
+    "outputTokens": 41150,
+    "estimatedCostUsd": 0.370322,
+    "lastCallHour": "2026-12-22T17"
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-22T16:02:09.532073+00:00",
-  "text": "Marathon Petroleum's stock fell slightly today despite a strong two-week rally that brought it up 20% from mid-December lows. The tiny decline appears detached from any single news driver in today's data \u2014 oil prices remain stable (US crude at $77.73/barrel), refineries are running at a healthy 96.9%, and storage levels are normal. The stock may simply be consolidating after its recent sharp gains rather than responding to fresh negative information.\n\nThe broader context remains mixed for refiners. Escalating geopolitical tension in the Middle East \u2014 with Iran-backed attacks on Saudi infrastructure and no near-term diplomatic resolution in sight \u2014 creates supply-chain risk that typically supports oil prices and refinery margins. At the same time, longer-term headwinds like solar's expected rebound and nuclear energy expansion represent competitive pressures on fuel demand over time, though these are years away from meaningfully impacting near-term refining economics.",
+  "fetchedAt": "2026-12-22T17:02:10.604164+00:00",
+  "text": "Marathon Petroleum has climbed 8.2% over two weeks and gained another modest 0.2% today, riding a broader rally in oil refiners as geopolitical tensions support crude prices. US oil sits at $77.73 per barrel while refineries are running at 96.9% capacity\u2014near maximum utilization\u2014and ongoing attacks in the Middle East (Houthis striking Saudi infrastructure, unresolved Iran conflict) have kept global crude elevated at $83.33 per barrel. When refiners run hot and crude prices stay firm, it props up margins on fuel production.\n\nThe steady climb mirrors a tightening physical energy backdrop: gasoline and diesel inventories remain modest at 226 and 113 million barrels respectively, so there's little cushion if geopolitical disruption worsens. The company is well-positioned in an environment where refinery capacity is scarce and crude supply feels fragile\u2014quite different from a world flooded with cheap oil.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 190,
-    "inputTokens": 177383,
-    "outputTokens": 42043,
-    "estimatedCostUsd": 0.387598,
-    "lastCallHour": "2026-12-22T16"
+    "callsThisMonth": 191,
+    "inputTokens": 178296,
+    "outputTokens": 42256,
+    "estimatedCostUsd": 0.389576,
+    "lastCallHour": "2026-12-22T17"
   }
 }
