@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-22T15:01:46.076809+00:00",
-  "text": "ConocoPhillips rose 2.5% today to $135.67, continuing a sharp four-day rally that's pushed the stock up $12.67 since December 17th. The immediate driver is escalating geopolitical tension in the Middle East: Iran-backed Houthis attacked Saudi infrastructure on December 20th, U.S. officials confirmed on December 21st that Iran tensions remain unresolved, and the Senate fell short on a defense bill vote yesterday over Iran strike authority. These developments raise the risk of supply disruptions in a critical oil-producing region, which lifts crude prices and benefits major oil producers like ConocoPhillips.\n\nThe broader context is that oil prices themselves have climbed \u2014 U.S. crude is now at $77.73 a barrel, up from lows earlier this month \u2014 and geopolitical risk premiums tend to persist when Middle East tensions remain live and unresolved. For an integrated oil company, higher crude prices flow directly to earnings, which is why the stock has recovered all of its two-week losses in just four trading days.",
+  "fetchedAt": "2026-12-22T16:01:38.347989+00:00",
+  "text": "ConocoPhillips jumped 3.3% today as oil prices climbed sharply, with U.S. crude rising to $77.73 per barrel and world oil to $83.33. The stock has gained nearly $14 in just six trading days\u2014a rally that tracks closely with escalating geopolitical tension in the Middle East. Iran-backed Houthis attacked Saudi infrastructure on December 20th, and as of December 22nd, U.S. officials confirmed no near-term resolution to the Iran conflict, with new attacks reported in the Strait of Hormuz. These threats to global oil supply routes typically push crude prices higher, which benefits oil exploration and production companies like ConocoPhillips.\n\nThe broader context is that oil has remained the beneficiary of Middle East uncertainty while renewable energy gets its own boost from favorable political conditions expected in 2027. For now, the geopolitical premium on crude is driving the energy sector, and ConocoPhillips' upstream production exposure means it captures that price upside directly.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 189,
-    "inputTokens": 162866,
-    "outputTokens": 40664,
-    "estimatedCostUsd": 0.366186,
-    "lastCallHour": "2026-12-22T15"
+    "callsThisMonth": 190,
+    "inputTokens": 163719,
+    "outputTokens": 40893,
+    "estimatedCostUsd": 0.368184,
+    "lastCallHour": "2026-12-22T16"
   }
 }

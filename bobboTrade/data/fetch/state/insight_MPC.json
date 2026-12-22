@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-22T15:02:16.063463+00:00",
-  "text": "Marathon Petroleum's stock moved up just barely today\u2014a fraction of a percent\u2014after a sharp rally over the past week that's pushed it up $27 from mid-December. The stock's strength is riding on the tailwind of surging crude prices: US oil has climbed to $77.73 a barrel while global crude sits at $83.33, and refineries are running near full capacity at 96.9 percent. For a refiner, this environment is favorable\u2014higher oil prices and high utilization mean better margins on the fuel they produce and sell.\n\nThe backdrop adds urgency: ongoing attacks by Iran-backed Houthis on shipping and infrastructure in the Middle East, most recently striking a Saudi gas facility this week, create ongoing supply fears that keep crude prices elevated. These geopolitical tensions have supported the energy complex without yet disrupting actual oil flows significantly\u2014reflected in the moderate storage levels across crude, gasoline, and diesel\u2014giving refiners a steady, profitable operating environment.",
+  "fetchedAt": "2026-12-22T16:02:09.532073+00:00",
+  "text": "Marathon Petroleum's stock fell slightly today despite a strong two-week rally that brought it up 20% from mid-December lows. The tiny decline appears detached from any single news driver in today's data \u2014 oil prices remain stable (US crude at $77.73/barrel), refineries are running at a healthy 96.9%, and storage levels are normal. The stock may simply be consolidating after its recent sharp gains rather than responding to fresh negative information.\n\nThe broader context remains mixed for refiners. Escalating geopolitical tension in the Middle East \u2014 with Iran-backed attacks on Saudi infrastructure and no near-term diplomatic resolution in sight \u2014 creates supply-chain risk that typically supports oil prices and refinery margins. At the same time, longer-term headwinds like solar's expected rebound and nuclear energy expansion represent competitive pressures on fuel demand over time, though these are years away from meaningfully impacting near-term refining economics.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 189,
-    "inputTokens": 176470,
-    "outputTokens": 41839,
-    "estimatedCostUsd": 0.385665,
-    "lastCallHour": "2026-12-22T15"
+    "callsThisMonth": 190,
+    "inputTokens": 177383,
+    "outputTokens": 42043,
+    "estimatedCostUsd": 0.387598,
+    "lastCallHour": "2026-12-22T16"
   }
 }
