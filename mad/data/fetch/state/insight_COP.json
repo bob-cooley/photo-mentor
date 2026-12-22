@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-22T05:12:51.317549+00:00",
-  "text": "ConocoPhillips rose 1.97% today to $132.37, continuing a sharp four-day rally that has lifted the stock from $123 to current levels. The move is grounded in geopolitical risk to Middle Eastern oil infrastructure: Iran-backed Houthis struck a Saudi gas facility on December 20th, and U.S. officials confirmed this week that tensions with Iran remain unresolved with no near-term diplomatic path. These attacks on critical energy infrastructure in one of the world's most important shipping corridors typically tighten global oil supplies, which supports prices for large independent oil producers like ConocoPhillips.\n\nThe timing matters: U.S. crude is trading around $77.73 per barrel while world crude sits at $83.33, a gap that reflects supply concerns from regional instability. As a major exploration and production company with no refineries, ConocoPhillips benefits directly from higher crude prices, and the sustained tension in the Strait of Hormuz region\u2014where roughly 20% of global oil passes\u2014keeps upward pressure on those prices.",
+  "fetchedAt": "2026-12-22T17:51:09.572834+00:00",
+  "text": "ConocoPhillips jumped 2.6% today as oil prices climbed and geopolitical tensions in the Middle East intensified. Over the past week, the stock has gained roughly 10% as crude has risen sharply\u2014US oil moved from around $70 to $77.73 per barrel. The immediate catalyst appears to be ongoing Iran-backed attacks on energy infrastructure in the region, including a strike on a Saudi gas facility yesterday and continued assaults near the Strait of Hormuz, combined with signals that US-Iran tensions remain unresolved, all of which typically push crude prices higher and benefit oil producers.\n\nThe broader trend reinforces this: as geopolitical risk premia build into oil prices and the market prices in potential supply disruptions from Middle Eastern conflict, an integrated oil company like ConocoPhillips\u2014which produces crude and benefits directly from higher prices\u2014tends to outperform. The gap between world oil ($83.33) and US oil ($77.73) widening also suggests global supply concerns are factoring in.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 8,
-    "inputTokens": 6728,
-    "outputTokens": 1790,
-    "estimatedCostUsd": 0.015678,
-    "lastCallHour": "2026-12-22T05"
+    "callsThisMonth": 9,
+    "inputTokens": 7581,
+    "outputTokens": 2017,
+    "estimatedCostUsd": 0.017666,
+    "lastCallHour": "2026-12-22T17"
   }
 }
