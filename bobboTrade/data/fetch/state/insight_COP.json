@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-23T15:01:49.789048+00:00",
-  "text": "ConocoPhillips rose 0.16% today to $135.46, continuing a sharp four-day rally that started December 16th. The stock has climbed over $11 in that span\u2014roughly 9%\u2014driven by crude oil prices holding firm in the mid-to-high $70s per barrel (US crude at $77.73 today) while geopolitical tension around Iran remains unresolved. As an oil producer, ConocoPhillips benefits directly when crude prices stay elevated; the uncertainty over potential Iranian disruptions to shipping through the Strait of Hormuz helps keep a risk premium baked into oil prices.\n\nThe broader backdrop matters too: today's news that Trump has \"no immediate plan\" for new military action against Iran actually appears to have *stabilized* rather than spooked the market. Earlier this week there was real worry about escalation, but the absence of imminent strikes\u2014combined with oil prices staying resilient rather than spiking on war fears\u2014suggests the market is pricing in a tense but managed standoff. That environment tends to keep energy stocks supported.",
+  "fetchedAt": "2026-12-23T16:01:58.194009+00:00",
+  "text": "ConocoPhillips fell just under 0.2% today to close at $134.98, a small pullback after a sharp four-day rally that added nearly $12 to the stock's price. The decline came as oil prices held relatively steady (US crude at $77.73/barrel), offering no fresh tailwind \u2014 but the real weight appears to be shifting sentiment around geopolitical risk in the Middle East, where U.S.-Iran tensions remain unresolved and attacks near the Strait of Hormuz are ongoing, yet Trump signaled no immediate plans for new military action.\n\nThe broader context matters here: oil refiners and producers benefit when geopolitical premium pushes prices higher, but today's comments suggesting a pause or de-escalation in Iran conflict \u2014 combined with domestic energy policy pivoting toward renewables and home efficiency rebates \u2014 represent headwinds for traditional oil stocks. After a sharp run-up, the market may be repricing expectations for how much upside remains if energy demand policy shifts and military tension doesn't ratchet higher.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 200,
-    "inputTokens": 172262,
-    "outputTokens": 43047,
-    "estimatedCostUsd": 0.387497,
-    "lastCallHour": "2026-12-23T15"
+    "callsThisMonth": 201,
+    "inputTokens": 173117,
+    "outputTokens": 43276,
+    "estimatedCostUsd": 0.389497,
+    "lastCallHour": "2026-12-23T16"
   }
 }

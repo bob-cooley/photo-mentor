@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-23T15:02:22.542683+00:00",
-  "text": "MPC fell slightly today in what amounts to a flat close after a sharp five-day rally that gained nearly $26 per share. The decline appears modest given the backdrop: US crude is trading at $77.73 per barrel (down from higher levels earlier this month), refineries are running at a healthy 96.9 percent capacity, and the geopolitical uncertainty around Iran and the Strait of Hormuz\u2014which could disrupt oil supplies\u2014remains unresolved. The stock's recent strength seems to have paused here rather than reversed.\n\nThe underlying refining environment remains supportive despite today's pullback. Gasoline and diesel inventories are relatively lean (226 million and 113 million barrels respectively), which typically supports refiner margins when demand holds steady. The escalating tensions in the Middle East, while creating headline risk, have not yet materialized into actual supply disruptions, leaving the market to digest both the upside potential from supply concerns and the downside from softer crude prices.",
+  "fetchedAt": "2026-12-23T16:02:33.118365+00:00",
+  "text": "Marathon Petroleum's stock fell slightly today, giving back a small portion of its gains from the previous day. The decline came as oil prices remained relatively stable (US crude at $77.73/barrel) but refineries continue running at a very high utilization rate of 96.9%, which can limit upside for refining margins when there's less operational cushion. The stock had rallied sharply from $340 to $367 over the prior week, so today's pullback may simply reflect profit-taking after that run-up rather than a negative catalyst.\n\nLonger-term, the energy landscape shows mixed signals for refiners. Ongoing geopolitical tensions in the Middle East and the Strait of Hormuz keep oil prices elevated, which supports refiner profitability, but the approval of state-level home energy rebate programs may gradually shift consumer demand toward efficiency improvements and renewable energy \u2014 a headwind that could reduce fuel demand over time.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 200,
-    "inputTokens": 186527,
-    "outputTokens": 44144,
-    "estimatedCostUsd": 0.407247,
-    "lastCallHour": "2026-12-23T15"
+    "callsThisMonth": 201,
+    "inputTokens": 187442,
+    "outputTokens": 44348,
+    "estimatedCostUsd": 0.409182,
+    "lastCallHour": "2026-12-23T16"
   }
 }
