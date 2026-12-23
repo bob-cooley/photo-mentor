@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-23T17:02:12.042708+00:00",
-  "text": "The stock essentially flat-lined today, losing less than 0.003%, which is statistically noise. Over the past week, Marathon Petroleum has climbed 7.9% from $340 to $367, driven by a combination of tight refinery conditions (running at 96.9% capacity) and modest crude oil prices that favor refiner margins\u2014the difference between what they can sell refined products for and what they pay for crude. With U.S. oil at $77.73 and global crude at $83.33, domestic refiners have a cost advantage.\n\nThe recent geopolitical uncertainty around Iran and the Strait of Hormuz, where attacks have continued, has kept oil prices supported at these levels and may be underpinning refiner sentiment. Meanwhile, broader energy headwinds like home energy rebates and solar stock rebounds suggest a longer-term shift toward efficiency and renewables, but those don't appear to be weighing on the stock in the near term\u2014refiners benefit from stable or rising oil prices regardless of longer-term energy transition trends.",
+  "fetchedAt": "2026-12-23T18:02:28.946123+00:00",
+  "text": "Marathon Petroleum's stock dropped a fraction of a percent today and is essentially flat over two weeks, despite refineries running at nearly 97% capacity and crude oil holding steady around $78 a barrel domestically. The tiny move suggests the market is taking the news in stride \u2014 geopolitical tension with Iran and ongoing conflict in the Hormuz Strait (a critical oil shipping chokepoint) have not rattled the energy complex sharply enough to move a major refiner materially.\n\nThe refining backdrop remains solid: high utilization rates and stable crude prices typically support refiner margins, though the recent news cycle around solar incentives and clean energy rebounds in 2027 reflects a longer-term headwind for fossil fuel demand that may be tempering any enthusiasm for energy stocks.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 202,
-    "inputTokens": 188358,
-    "outputTokens": 44578,
-    "estimatedCostUsd": 0.411248,
-    "lastCallHour": "2026-12-23T17"
+    "callsThisMonth": 203,
+    "inputTokens": 189273,
+    "outputTokens": 44744,
+    "estimatedCostUsd": 0.412993,
+    "lastCallHour": "2026-12-23T18"
   }
 }

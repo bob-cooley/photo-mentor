@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-23T17:01:41.875839+00:00",
-  "text": "ConocoPhillips ticked up 0.31% today to $135.66, extending a sharp five-day rally that has pushed the stock up roughly 10% since December 16th. The move aligns with oil prices holding steady\u2014US crude at $77.73 and global Brent at $83.33\u2014and more importantly, with geopolitical developments: statements this week that the Trump administration has \"no immediate plan\" for new military action against Iran, and that tensions in the Hormuz Strait remain unresolved but appear to be cooling rather than escalating. For an oil major like ConocoPhillips, reduced risk of wider Middle Eastern conflict removes a tail risk that had been keeping prices and energy stocks volatile.\n\nThe broader rally you're seeing reflects oil traders and energy investors pricing in a less volatile 2027. Recent news around renewable energy incentives and solar-stock picks might seem bearish for a fossil fuel company, but they're not driving this move\u2014the stock's momentum this week has been almost entirely about geopolitical de-escalation reducing uncertainty in oil markets, which large producers benefit from.",
+  "fetchedAt": "2026-12-23T18:01:54.259077+00:00",
+  "text": "ConocoPhillips rose modestly today as oil prices held steady near $78 per barrel for U.S. crude\u2014a level that has supported the stock's sharp five-day rally from $123.54 to $135.73. The absence of immediate new military action against Iran, combined with ongoing uncertainty in the Strait of Hormuz, has kept geopolitical risk premiums in the oil market intact; traders appear unwilling to bet on a quick resolution to regional tensions that could disrupt supply.\n\nThe broader energy backdrop remains supportive for oil majors. Home energy rebates approved by the Biden administration and expectations of a solar rebound in 2027 point to shifting demand patterns, but near-term crude prices are anchored more by supply concerns than demand weakness. Oil remains elevated relative to historical norms, and as long as Iran tensions simmer without escalation, the company benefits from the current price environment.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 202,
-    "inputTokens": 173972,
-    "outputTokens": 43521,
-    "estimatedCostUsd": 0.391577,
-    "lastCallHour": "2026-12-23T17"
+    "callsThisMonth": 203,
+    "inputTokens": 174827,
+    "outputTokens": 43720,
+    "estimatedCostUsd": 0.393427,
+    "lastCallHour": "2026-12-23T18"
   }
 }
