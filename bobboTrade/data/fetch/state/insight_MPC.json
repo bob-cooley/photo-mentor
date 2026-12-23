@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-23T16:02:33.118365+00:00",
-  "text": "Marathon Petroleum's stock fell slightly today, giving back a small portion of its gains from the previous day. The decline came as oil prices remained relatively stable (US crude at $77.73/barrel) but refineries continue running at a very high utilization rate of 96.9%, which can limit upside for refining margins when there's less operational cushion. The stock had rallied sharply from $340 to $367 over the prior week, so today's pullback may simply reflect profit-taking after that run-up rather than a negative catalyst.\n\nLonger-term, the energy landscape shows mixed signals for refiners. Ongoing geopolitical tensions in the Middle East and the Strait of Hormuz keep oil prices elevated, which supports refiner profitability, but the approval of state-level home energy rebate programs may gradually shift consumer demand toward efficiency improvements and renewable energy \u2014 a headwind that could reduce fuel demand over time.",
+  "fetchedAt": "2026-12-23T17:02:12.042708+00:00",
+  "text": "The stock essentially flat-lined today, losing less than 0.003%, which is statistically noise. Over the past week, Marathon Petroleum has climbed 7.9% from $340 to $367, driven by a combination of tight refinery conditions (running at 96.9% capacity) and modest crude oil prices that favor refiner margins\u2014the difference between what they can sell refined products for and what they pay for crude. With U.S. oil at $77.73 and global crude at $83.33, domestic refiners have a cost advantage.\n\nThe recent geopolitical uncertainty around Iran and the Strait of Hormuz, where attacks have continued, has kept oil prices supported at these levels and may be underpinning refiner sentiment. Meanwhile, broader energy headwinds like home energy rebates and solar stock rebounds suggest a longer-term shift toward efficiency and renewables, but those don't appear to be weighing on the stock in the near term\u2014refiners benefit from stable or rising oil prices regardless of longer-term energy transition trends.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 201,
-    "inputTokens": 187442,
-    "outputTokens": 44348,
-    "estimatedCostUsd": 0.409182,
-    "lastCallHour": "2026-12-23T16"
+    "callsThisMonth": 202,
+    "inputTokens": 188358,
+    "outputTokens": 44578,
+    "estimatedCostUsd": 0.411248,
+    "lastCallHour": "2026-12-23T17"
   }
 }

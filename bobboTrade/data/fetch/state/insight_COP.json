@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-23T16:01:58.194009+00:00",
-  "text": "ConocoPhillips fell just under 0.2% today to close at $134.98, a small pullback after a sharp four-day rally that added nearly $12 to the stock's price. The decline came as oil prices held relatively steady (US crude at $77.73/barrel), offering no fresh tailwind \u2014 but the real weight appears to be shifting sentiment around geopolitical risk in the Middle East, where U.S.-Iran tensions remain unresolved and attacks near the Strait of Hormuz are ongoing, yet Trump signaled no immediate plans for new military action.\n\nThe broader context matters here: oil refiners and producers benefit when geopolitical premium pushes prices higher, but today's comments suggesting a pause or de-escalation in Iran conflict \u2014 combined with domestic energy policy pivoting toward renewables and home efficiency rebates \u2014 represent headwinds for traditional oil stocks. After a sharp run-up, the market may be repricing expectations for how much upside remains if energy demand policy shifts and military tension doesn't ratchet higher.",
+  "fetchedAt": "2026-12-23T17:01:41.875839+00:00",
+  "text": "ConocoPhillips ticked up 0.31% today to $135.66, extending a sharp five-day rally that has pushed the stock up roughly 10% since December 16th. The move aligns with oil prices holding steady\u2014US crude at $77.73 and global Brent at $83.33\u2014and more importantly, with geopolitical developments: statements this week that the Trump administration has \"no immediate plan\" for new military action against Iran, and that tensions in the Hormuz Strait remain unresolved but appear to be cooling rather than escalating. For an oil major like ConocoPhillips, reduced risk of wider Middle Eastern conflict removes a tail risk that had been keeping prices and energy stocks volatile.\n\nThe broader rally you're seeing reflects oil traders and energy investors pricing in a less volatile 2027. Recent news around renewable energy incentives and solar-stock picks might seem bearish for a fossil fuel company, but they're not driving this move\u2014the stock's momentum this week has been almost entirely about geopolitical de-escalation reducing uncertainty in oil markets, which large producers benefit from.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 201,
-    "inputTokens": 173117,
-    "outputTokens": 43276,
-    "estimatedCostUsd": 0.389497,
-    "lastCallHour": "2026-12-23T16"
+    "callsThisMonth": 202,
+    "inputTokens": 173972,
+    "outputTokens": 43521,
+    "estimatedCostUsd": 0.391577,
+    "lastCallHour": "2026-12-23T17"
   }
 }
