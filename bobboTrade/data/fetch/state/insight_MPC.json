@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-23T18:02:28.946123+00:00",
-  "text": "Marathon Petroleum's stock dropped a fraction of a percent today and is essentially flat over two weeks, despite refineries running at nearly 97% capacity and crude oil holding steady around $78 a barrel domestically. The tiny move suggests the market is taking the news in stride \u2014 geopolitical tension with Iran and ongoing conflict in the Hormuz Strait (a critical oil shipping chokepoint) have not rattled the energy complex sharply enough to move a major refiner materially.\n\nThe refining backdrop remains solid: high utilization rates and stable crude prices typically support refiner margins, though the recent news cycle around solar incentives and clean energy rebounds in 2027 reflects a longer-term headwind for fossil fuel demand that may be tempering any enthusiasm for energy stocks.",
+  "fetchedAt": "2026-12-23T19:02:14.510220+00:00",
+  "text": "MPC rose a modest 0.28% today as the stock has climbed steadily over the past week, gaining about 2.4% since mid-December. The refining sector has benefited from elevated global oil prices\u2014Brent crude at $93 a barrel versus U.S. crude at $86\u2014and U.S. refineries running at nearly full capacity (98.2%), which supports margins for a major refiner like Marathon. Fuel inventories remain moderate, with gasoline storage at healthy but not excessive levels, limiting downward pressure on fuel prices.\n\nThe broader backdrop of geopolitical tension in the Middle East\u2014particularly unresolved conflict in the Hormuz Strait and no near-term peace resolution with Iran\u2014has kept oil prices elevated, which generally supports refiner profitability. Meanwhile, news about energy rebate programs and a solar rebound in 2027 reflect longer-term shifts toward renewables, but these don't directly affect near-term refining operations.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 203,
-    "inputTokens": 189273,
-    "outputTokens": 44744,
-    "estimatedCostUsd": 0.412993,
-    "lastCallHour": "2026-12-23T18"
+    "callsThisMonth": 204,
+    "inputTokens": 190188,
+    "outputTokens": 44961,
+    "estimatedCostUsd": 0.414993,
+    "lastCallHour": "2026-12-23T19"
   }
 }
