@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-22T21:02:37.484056+00:00",
-  "text": "Marathon Petroleum stock rose 1.3% today, extending a sharp four-day rally that's pushed it up roughly 9.5% since mid-December. The move is grounded in tightening global oil supply: escalating Iran-backed attacks on Saudi energy infrastructure and broader geopolitical tensions in the Hormuz Strait have raised crude prices and kept U.S. refineries running at 96.9% capacity, supporting margins for refiners like Marathon. Oil prices themselves haven't surged dramatically\u2014U.S. crude is around $77.73 a barrel\u2014but the supply risk and high refinery utilization rates create a supportive backdrop for refining profits.\n\nThe rally also reflects a broader shift in the energy market. With geopolitical tensions persisting and no near-term resolution in sight, traders are treating the energy sector as a hedge against continued Middle Eastern instability, which keeps demand for U.S. refining capacity firm.",
+  "fetchedAt": "2026-12-23T01:00:36.960284+00:00",
+  "text": "Marathon Petroleum has climbed 1.3% today to $367.24, extending a sharp six-day rally that has lifted the stock 9.6% since mid-December. The move reflects mounting tension in the Middle East \u2014 specifically continued attacks by Iran-backed Houthis on Saudi energy infrastructure and U.S. officials confirming no near-term resolution to the Iran conflict \u2014 which raises the risk of disruption to global oil supplies and regional refining capacity. With U.S. crude at $77.73 and world crude at $83.33, the geopolitical premium is baked into prices, and refineries running at 96.9% utilization, the market is pricing in sustained demand and tighter margins for companies like this one.\n\nThe rally also coincides with a sharp reversal in energy sentiment over the past week. Broader energy stocks have benefited as geopolitical risk pushes oil higher and renewable energy faces headwinds under a shifting political landscape \u2014 a backdrop that favors traditional refiners over the solar and green energy plays that major banks flagged as potential 2027 winners.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 195,
-    "inputTokens": 181946,
-    "outputTokens": 43110,
-    "estimatedCostUsd": 0.397496,
-    "lastCallHour": "2026-12-22T21"
+    "callsThisMonth": 196,
+    "inputTokens": 182860,
+    "outputTokens": 43351,
+    "estimatedCostUsd": 0.399615,
+    "lastCallHour": "2026-12-23T01"
   }
 }
