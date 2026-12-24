@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-24T20:02:18.739157+00:00",
-  "text": "The stock ticked up slightly today as refineries operated at very high utilization (98.2%), supporting steady demand for fuel products from facilities like this company's plants. Oil prices remain relatively stable\u2014US crude around $86 and global crude around $93 per barrel\u2014which keeps the refining margins predictable without sharp swings that would hurt earnings.\n\nThe two-week uptrend reflects a broader steadiness in the energy sector: refineries are running hot, storage levels for gasoline and diesel remain moderate (not bloated, which would pressure prices), and geopolitical uncertainty around Iran has not escalated into immediate military action that might disrupt oil supplies. This combination has kept refining conditions favorable.",
+  "fetchedAt": "2026-12-24T21:02:27.308680+00:00",
+  "text": "The stock ticked up slightly today as refineries operated at very high capacity (98.2%) while US crude held steady around $86 per barrel. Strong refinery utilization is good for Marathon Petroleum's core business\u2014the company makes money by processing oil into fuel, and when refineries run hot like this, margins tend to be healthier.\n\nThe broader context is some easing of near-term geopolitical risk: Trump signaled no immediate military action against Iran after recent tensions that had rattled energy markets. That removes a near-term wildcard that could have spiked oil prices and created supply uncertainty, which allows the energy sector to settle into a steadier operating rhythm.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 216,
-    "inputTokens": 201050,
-    "outputTokens": 47261,
-    "estimatedCostUsd": 0.437355,
-    "lastCallHour": "2026-12-24T20"
+    "callsThisMonth": 217,
+    "inputTokens": 201954,
+    "outputTokens": 47408,
+    "estimatedCostUsd": 0.438994,
+    "lastCallHour": "2026-12-24T21"
   }
 }
