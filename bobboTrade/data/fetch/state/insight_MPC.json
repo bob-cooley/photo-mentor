@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-24T18:02:22.984959+00:00",
-  "text": "Marathon Petroleum edged up 0.36% today to close at $366.05, extending a solid two-week rally of 2.18%. The modest gain reflects a stable refining environment: US refineries are running at 98.2% capacity, oil inventories remain at reasonable levels (682.8 million barrels), and crude is holding steady near $86\u201393 per barrel depending on location. With demand signals intact and no major supply disruptions, there's little pressure on the stock from energy fundamentals today.\n\nThe bigger picture is that tensions over Iran policy have eased slightly\u2014Trump said there's \"no immediate plan\" for new military action after initially escalating rhetoric, which removes a near-term risk to global oil supply that had been weighing on energy stocks. Refiners like Marathon benefit from stable, moderately priced crude rather than from price spikes driven by geopolitical risk, so the de-escalation removes an overhang without creating headwinds for the business.",
+  "fetchedAt": "2026-12-24T19:01:59.993493+00:00",
+  "text": "The stock edged up 0.39% today in a relatively flat close, extending a two-week gain of 2.21%. The move comes as US refineries operate at exceptionally high capacity (98.2%), which supports margins for a refiner like this one\u2014the gap between crude oil costs and refined product prices remains favorable with US oil at $86.64/barrel while global crude sits higher at $93.05, meaning domestic refiners have a cost advantage. Oil storage levels remain healthy, and gasoline inventories are ample, suggesting steady demand absorption without sudden supply pressure.\n\nThe stock has gained ground steadily over recent trading sessions despite broader geopolitical noise around Iran policy and energy transition\u2014suggesting investors are focused on the near-term refining fundamentals rather than longer-term policy headwinds. The state-level home energy rebate programs mentioned in the news could eventually pressure fuel demand, but that's a slow-building trend; right now, refineries running flat-out is the operative story.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 214,
-    "inputTokens": 199242,
-    "outputTokens": 46893,
-    "estimatedCostUsd": 0.433707,
-    "lastCallHour": "2026-12-24T18"
+    "callsThisMonth": 215,
+    "inputTokens": 200146,
+    "outputTokens": 47110,
+    "estimatedCostUsd": 0.435696,
+    "lastCallHour": "2026-12-24T19"
   }
 }
