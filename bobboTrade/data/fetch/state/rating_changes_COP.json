@@ -1,11 +1,41 @@
 {
   "payload": {
     "ticker": "COP",
-    "fetchedAt": "2026-12-24T01:08:09.458141+00:00",
+    "fetchedAt": "2026-12-24T08:15:59.256244+00:00",
     "source": "finance.yahoo.com",
     "windowDays": 60,
     "status": "ok",
     "changes": [
+      {
+        "date": "2026-12-03",
+        "firm": "Piper Sandler",
+        "kind": "maintained",
+        "fromGrade": "Neutral",
+        "toGrade": "Neutral",
+        "targetAction": "Raises",
+        "targetFrom": 157.0,
+        "targetTo": 184.0
+      },
+      {
+        "date": "2026-11-18",
+        "firm": "Morgan Stanley",
+        "kind": "maintained",
+        "fromGrade": "Overweight",
+        "toGrade": "Overweight",
+        "targetAction": "Raises",
+        "targetFrom": 159.0,
+        "targetTo": 160.0
+      },
+      {
+        "date": "2026-11-13",
+        "firm": "Barclays",
+        "kind": "maintained",
+        "fromGrade": "Overweight",
+        "toGrade": "Overweight",
+        "targetAction": "Raises",
+        "targetFrom": 150.0,
+        "targetTo": 165.0
+      },
       {
         "date": "2026-11-12",
         "firm": "Bernstein",

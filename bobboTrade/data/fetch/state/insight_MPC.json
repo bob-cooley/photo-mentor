@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-24T01:08:55.360022+00:00",
-  "text": "Marathon Petroleum fell slightly today, giving back less than 1% after a sharp four-day climb. The stock has been riding higher on strong refinery utilization\u2014refineries are running at 98.2% capacity\u2014and tighter oil supplies (682.8 million barrels in storage, below seasonal norms), both of which support refiner margins. However, today's pullback appears modest and routine after the stock gained $26.76 in four trading days; no major news broke that would justify a larger reversal.\n\nThe broader context shows some crosscurrents for the energy sector. Talk of expanded home energy efficiency rebates and a solar rebound in 2027 point toward longer-term headwinds for traditional fuels, though those are gradual trends. Geopolitical risk around Iran has also eased slightly with Trump saying there's \"no immediate plan\" for new military action, which removes some of the premium oil prices have been pricing in\u2014crude is down from earlier highs, though still elevated near $87/barrel domestically.",
+  "fetchedAt": "2026-12-24T08:16:40.077377+00:00",
+  "text": "Marathon Petroleum's stock fell slightly today after climbing sharply over the past week. The decline comes as oil refineries are running at exceptionally high capacity (98.2%), which can pressure margins \u2014 refiners make money on the difference between crude oil costs and what they can sell refined products for, and when everyone is running flat out, that spread tends to narrow. US crude is trading at $86.64 per barrel, which remains relatively moderate and doesn't appear to be driving a sharp move on its own.\n\nThe stock's small pullback also fits into a broader holiday-week trading pattern \u2014 volume tends to be thin and moves can be choppy as the year winds down. The geopolitical tensions around Iran mentioned in recent news haven't escalated into immediate military action (Trump said there's \"no immediate plan\"), which removes some of the upside risk premium that had pushed the stock up $27 in the last week.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 207,
-    "inputTokens": 192927,
-    "outputTokens": 45552,
-    "estimatedCostUsd": 0.420687,
-    "lastCallHour": "2026-12-24T01"
+    "callsThisMonth": 208,
+    "inputTokens": 193830,
+    "outputTokens": 45748,
+    "estimatedCostUsd": 0.42257,
+    "lastCallHour": "2026-12-24T08"
   }
 }
