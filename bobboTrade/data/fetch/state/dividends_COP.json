@@ -1,7 +1,7 @@
 {
   "payload": {
     "ticker": "COP",
-    "fetchedAt": "2026-12-23T21:01:19.641466+00:00",
+    "fetchedAt": "2026-12-24T17:01:21.526001+00:00",
     "source": "SEC XBRL company facts (data.sec.gov)",
     "currency": "USD",
     "current": {

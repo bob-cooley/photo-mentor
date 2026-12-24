@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-24T16:06:34.577399+00:00",
-  "text": "ConocoPhillips rose 0.86% today to $136.53, continuing a strong five-day rally that's added nearly $9.50 to the stock price since December 17th. The main driver is oil prices: US crude is trading at $86.64 per barrel, up sharply from recent lows, while global oil sits at $93.05\u2014a gap that often reflects strong demand and tightness in energy supplies. As an oil producer, ConocoPhillips benefits directly when crude prices climb.\n\nThe broader context is geopolitical stability around Middle Eastern oil supplies. Trump's statement on December 23rd that there's \"no immediate plan\" for military action against Iran likely eased concerns about potential disruptions to global oil flows, which had been a risk factor hanging over energy prices. Combined with the holiday-season strength in crude, this has lifted the entire oil and gas sector.",
+  "fetchedAt": "2026-12-24T17:01:38.110452+00:00",
+  "text": "ConocoPhillips rose 0.75% today to $136.39, continuing a steady climb over the past week that's added nearly $9 to the stock since December 17th. The main driver appears to be oil prices: US crude is trading at $86.64 per barrel and global crude at $93.05, both levels that support profitability for a major oil producer like this one. The stock's consistent upward trend over six trading days suggests investors are becoming more confident in energy prices and the company's earnings outlook.\n\nThe broader context includes mixed signals in the energy market. While there's growing political and media focus on renewable energy transitions\u2014including solar stock picks from major banks and new state home energy rebate programs\u2014geopolitical stability in the Middle East (suggested by Trump's statement on no immediate Iran action) may be reducing near-term supply disruption fears, allowing oil prices to hold steady without the volatility premium they'd carry in a more tense scenario.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 212,
-    "inputTokens": 182454,
-    "outputTokens": 45442,
-    "estimatedCostUsd": 0.409664,
-    "lastCallHour": "2026-12-24T16"
+    "callsThisMonth": 213,
+    "inputTokens": 183297,
+    "outputTokens": 45654,
+    "estimatedCostUsd": 0.411567,
+    "lastCallHour": "2026-12-24T17"
   }
 }
