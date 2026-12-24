@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-24T15:02:13.505980+00:00",
-  "text": "Marathon Petroleum stock rose 1.77% today to close at $371.20, capping a strong four-day rally that has gained 3.6% since mid-last week. The refining sector is running at very high utilization\u201498.2% of US refinery capacity\u2014which typically improves margins and profitability for refiners like Marathon. With crude oil prices holding steady around $87 per barrel domestically and gasoline and diesel inventories at moderate levels, refineries have good conditions to convert crude into fuel at favorable spreads.\n\nThe broader context is that energy markets have stabilized after recent geopolitical uncertainty around Iran and Middle East tensions appeared to ease somewhat over the past few days, as reflected in Trump's statement on no immediate military plans. Refiner stocks often benefit when crude prices hold steady and refinery capacity is fully utilized, since that combination maximizes the profit margin between what they pay for oil and what they sell refined products for.",
+  "fetchedAt": "2026-12-24T16:07:05.261064+00:00",
+  "text": "Marathon Petroleum shares rose 1.05% today, closing at $368.56 on the back of a modest rally over the past week. The stock has gained 2.88% over two weeks as U.S. crude oil held steady around $86.64 per barrel and refinery utilization climbed to 98.2%\u2014near maximum capacity. Higher refinery runs typically boost margins for refiners like Marathon, since they're processing more crude into fuel products to sell.\n\nNothing in today's news moves clearly point to a single catalyst for the day's gain, but the broader backdrop remains supportive: geopolitical uncertainty around Iran has eased with Trump's statement of \"no immediate plan\" for new military action, which had been a source of oil price volatility. Combined with refineries running at near-peak levels and inventories of gasoline and diesel remaining moderate, the conditions for profitable refining operations remain intact.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 211,
-    "inputTokens": 196537,
-    "outputTokens": 46312,
-    "estimatedCostUsd": 0.428097,
-    "lastCallHour": "2026-12-24T15"
+    "callsThisMonth": 212,
+    "inputTokens": 197438,
+    "outputTokens": 46511,
+    "estimatedCostUsd": 0.429993,
+    "lastCallHour": "2026-12-24T16"
   }
 }
