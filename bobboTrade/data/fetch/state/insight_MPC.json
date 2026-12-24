@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-23T21:02:00.819366+00:00",
-  "text": "Marathon Petroleum gave up a small fraction of a percent today, falling to $364.93, though the decline is modest and sits within the stock's recent trading range. The move doesn't have an obvious trigger in today's headlines\u2014oil prices remain stable (US crude at $86.64, global at $93.05), refineries are running at a healthy 98.2%, and storage levels are normal. The slight pullback appears to be minor profit-taking after the stock climbed roughly $24 over the past week.\n\nLonger-term, refining margins are under subtle pressure from two shifting currents: energy efficiency programs and solar adoption are gradually reducing demand for traditional fuels, while ongoing Middle East tensions and attacks in the Hormuz Strait create lingering uncertainty around crude supply. For now, strong refinery utilization and stable oil prices support operations, but these headwinds could weigh on the sector's growth trajectory through 2027.",
+  "fetchedAt": "2026-12-24T01:08:55.360022+00:00",
+  "text": "Marathon Petroleum fell slightly today, giving back less than 1% after a sharp four-day climb. The stock has been riding higher on strong refinery utilization\u2014refineries are running at 98.2% capacity\u2014and tighter oil supplies (682.8 million barrels in storage, below seasonal norms), both of which support refiner margins. However, today's pullback appears modest and routine after the stock gained $26.76 in four trading days; no major news broke that would justify a larger reversal.\n\nThe broader context shows some crosscurrents for the energy sector. Talk of expanded home energy efficiency rebates and a solar rebound in 2027 point toward longer-term headwinds for traditional fuels, though those are gradual trends. Geopolitical risk around Iran has also eased slightly with Trump saying there's \"no immediate plan\" for new military action, which removes some of the premium oil prices have been pricing in\u2014crude is down from earlier highs, though still elevated near $87/barrel domestically.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 206,
-    "inputTokens": 192018,
-    "outputTokens": 45325,
-    "estimatedCostUsd": 0.418643,
-    "lastCallHour": "2026-12-23T21"
+    "callsThisMonth": 207,
+    "inputTokens": 192927,
+    "outputTokens": 45552,
+    "estimatedCostUsd": 0.420687,
+    "lastCallHour": "2026-12-24T01"
   }
 }
