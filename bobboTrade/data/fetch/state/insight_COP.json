@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-24T21:02:01.772980+00:00",
-  "text": "ConocoPhillips rose 0.6% today to $136.24, continuing a sharp four-day climb that's added nearly $9 to the stock since December 17. The rally tracks closely with crude oil prices: US oil traded at $86.64 per barrel today while Brent crude (the global benchmark) sits at $93.05, both near levels that support higher energy company profits. The stock has gained ground as oil prices recovered, suggesting investors are pricing in stronger earnings from higher crude values.\n\nThe broader energy backdrop is mixed. While news about solar incentives and home energy rebates signals continued climate-focused spending, geopolitical risk around Iran \u2014 and ongoing debates over oil projects like the North Sea's Rosebank field \u2014 keep energy markets supported. For an oil producer like this company, stable-to-higher crude prices are the dominant driver, which is what's shown up in the stock's sustained climb over the past week.",
+  "fetchedAt": "2026-12-25T02:08:35.829181+00:00",
+  "text": "ConocoPhillips gained 0.64% today, extending a strong four-day rally that's pushed the stock up nearly 7% since mid-December. The move tracks closely with crude oil prices, which have held firm in the $86\u2013$93 range globally\u2014high enough to support energy company earnings and cash flows. The recent upward momentum reflects a broader shift: oil has stabilized after earlier weakness, and markets appear less worried about an immediate economic slowdown that would crater demand.\n\nThe Trump administration's statement that there's \"no immediate plan\" for military action against Iran likely helped ease geopolitical risk premiums in oil prices, removing a source of uncertainty that had weighed on energy stocks. This kind of clarity around Middle East tensions tends to benefit oil majors like ConocoPhillips when it lowers the probability of sudden supply shocks.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 217,
-    "inputTokens": 186675,
-    "outputTokens": 46428,
-    "estimatedCostUsd": 0.418815,
-    "lastCallHour": "2026-12-24T21"
+    "callsThisMonth": 218,
+    "inputTokens": 187520,
+    "outputTokens": 46614,
+    "estimatedCostUsd": 0.42059,
+    "lastCallHour": "2026-12-25T02"
   }
 }

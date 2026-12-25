@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-24T21:02:27.308680+00:00",
-  "text": "The stock ticked up slightly today as refineries operated at very high capacity (98.2%) while US crude held steady around $86 per barrel. Strong refinery utilization is good for Marathon Petroleum's core business\u2014the company makes money by processing oil into fuel, and when refineries run hot like this, margins tend to be healthier.\n\nThe broader context is some easing of near-term geopolitical risk: Trump signaled no immediate military action against Iran after recent tensions that had rattled energy markets. That removes a near-term wildcard that could have spiked oil prices and created supply uncertainty, which allows the energy sector to settle into a steadier operating rhythm.",
+  "fetchedAt": "2026-12-25T02:09:04.454259+00:00",
+  "text": "The stock edged up 0.39% today as refineries across the U.S. ran at 98.2% capacity\u2014near maximum utilization\u2014while crude oil held steady around $86-$87 per barrel domestically. At these high refining rates, Marathon Petroleum has less downtime and can process more crude into gasoline and diesel, which supports margins and output. The modest gain reflects the tight operating environment that benefits a major refiner.\n\nOver the past two weeks, the stock has climbed 2.21%, riding along with a broader recovery in energy since mid-December. While geopolitical tension around Iran has spiked in the news, the absence of any imminent military action announced by the Trump administration appears to have reduced uncertainty\u2014and crude prices have held in a stable range rather than spiking, which is what refiners prefer for predictable operations.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 217,
-    "inputTokens": 201954,
-    "outputTokens": 47408,
-    "estimatedCostUsd": 0.438994,
-    "lastCallHour": "2026-12-24T21"
+    "callsThisMonth": 218,
+    "inputTokens": 202858,
+    "outputTokens": 47598,
+    "estimatedCostUsd": 0.440848,
+    "lastCallHour": "2026-12-25T02"
   }
 }
