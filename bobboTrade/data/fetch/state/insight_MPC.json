@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-26T09:24:01.099456+00:00",
-  "text": "Marathon Petroleum stock edged up 0.39% today, closing a week of modest gains (up 2.21% over two weeks). The refinery sector remains well-supported: US refineries are running at 98.2% capacity with oil prices holding steady around $86 per barrel domestically, which keeps the economics of turning crude into fuel favorable. Yesterday's small dip and today's recovery fit a pattern of consolidation near recent highs rather than any sharp directional move.\n\nThe backdrop for refiners remains solid. Geopolitical tension around Iran\u2014reflected in recent headlines about military action debates\u2014tends to keep oil prices elevated as traders price in supply risk, while domestic energy policy (like the state rebate programs mentioned) can support fuel demand. With storage levels moderate and refineries operating near maximum, the company is well-positioned to capture margin from the current environment, though nothing in today's data points to a specific catalyst for the small move.",
+  "fetchedAt": "2026-12-26T16:01:06.585699+00:00",
+  "text": "Marathon Petroleum inched up 0.39% today to $366.14, holding near a one-week high as refineries operated at 98.2% capacity\u2014near maximum utilization\u2014while US crude oil stayed around $86.64 per barrel. The stock has climbed 2.21% over two weeks as refining margins have tightened amid strong refinery activity and relatively stable oil prices; refineries running at near-peak capacity with moderate oil inventories (682.8 million barrels) typically support solid margins for processors that turn crude into gasoline and diesel.\n\nThe recent geopolitical noise around Iran and energy policy\u2014Trump's comments on military action, the stalled defense bill, and Britain's Rosebank oil field debate\u2014hasn't disrupted the fundamentals driving the trade. Energy demand signals like home rebate programs and high refinery utilization remain the more direct drivers of Marathon's recent gains.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 220,
-    "inputTokens": 204666,
-    "outputTokens": 47983,
-    "estimatedCostUsd": 0.444581,
-    "lastCallHour": "2026-12-26T09"
+    "callsThisMonth": 221,
+    "inputTokens": 205570,
+    "outputTokens": 48184,
+    "estimatedCostUsd": 0.44649,
+    "lastCallHour": "2026-12-26T16"
   }
 }
