@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-26T20:01:51.936741+00:00",
-  "text": "The stock ticked up slightly today as refineries operated at very high capacity (98.2%) while U.S. oil held steady around $86.64 per barrel. After a sharp jump on December 22nd, the stock has stabilized near those elevated levels, suggesting investors are pricing in sustained strong refinery margins \u2014 the profit refiners make by turning crude into gasoline and diesel. With U.S. refineries running hot and storage levels moderate across crude and products, there's little indication of demand weakness or margin pressure right now.\n\nThe broader energy backdrop remains stable despite geopolitical noise around Iran and Middle East tensions. While headlines about potential military action could theoretically disrupt oil supplies, Trump's statement that there's \"no immediate plan\" for new Iran strikes appears to have removed some tail-risk premium, allowing the stock to hold its recent gains without fresh upside momentum.",
+  "fetchedAt": "2026-12-26T23:33:12.537070+00:00",
+  "text": "The stock rose slightly today after climbing sharply over the past two weeks, with refinery utilization at 98.2 percent \u2014 near maximum capacity \u2014 and crude oil prices holding steady around $87 domestically. A refiner's profit depends heavily on the spread between crude costs and what it can sell refined products for; at very high utilization rates with moderate oil prices and no recent supply shocks, refineries are running profitably. The geopolitical tension around Iran strikes that dominated headlines over the past few days has not materialized into actual conflict, which removes a tail risk (potential for supply disruptions) that had been weighing on energy stocks.\n\nThe broader context is a stable refining environment heading into the new year \u2014 high operating rates, reasonable inventory levels across crude and products, and no immediate supply crisis. The holiday-season news cycle has shifted away from energy conflict toward domestic policy, which typically favors steady operational performance over headline-driven swings.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 222,
-    "inputTokens": 206474,
-    "outputTokens": 48372,
-    "estimatedCostUsd": 0.448334,
-    "lastCallHour": "2026-12-26T20"
+    "callsThisMonth": 223,
+    "inputTokens": 207378,
+    "outputTokens": 48575,
+    "estimatedCostUsd": 0.450253,
+    "lastCallHour": "2026-12-26T23"
   }
 }
