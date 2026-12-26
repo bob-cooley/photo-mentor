@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-25T09:51:48.196092+00:00",
-  "text": "ConocoPhillips rose 0.6% today to $136.24, continuing a sharp four-day rally that has pushed the stock up roughly 7% since December 17. The move reflects a broader lift in oil prices: US crude climbed to $86.64 per barrel and global oil to $93.05, likely supported by geopolitical uncertainty around Iran and Middle Eastern tensions\u2014Trump's statement about \"no immediate plan\" for military action suggests restraint rather than escalation, which typically stabilizes energy markets.\n\nThe rally also fits into a wider energy sector momentum over the past week. While renewable energy is getting attention (solar rebound talk from major banks), traditional oil majors like ConocoPhillips benefit when crude prices hold firm and uncertainty keeps energy premiums elevated. The modest strength in both US and global oil prices isn't dramatic, but it's enough to lift an integrated oil producer whose earnings move with commodity prices.",
+  "fetchedAt": "2026-12-26T09:23:34.159674+00:00",
+  "text": "ConocoPhillips rose 0.6% today to $136.24, continuing a steady climb over the past week that's added nearly 7% since mid-December. The move tracks closely with oil prices: US crude is trading at $86.64 per barrel, while global oil prices sit at $93.05\u2014both holding at levels that support energy company profits. The stock's gain reflects the broader strength in oil as markets digest geopolitical uncertainty, including recent tensions involving Iran that could affect Middle East production, though no immediate military action is planned.\n\nThe underlying tailwind is structural: oil demand remains steady while energy transition talk (solar rebates, renewable tax credits) hasn't yet dented crude consumption enough to pressure prices downward. For an integrated energy company like this one, stable-to-firm oil prices and the gap between global and US crude ($6.41 per barrel) create favorable conditions for both production and refining operations.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 219,
-    "inputTokens": 188365,
-    "outputTokens": 46817,
-    "estimatedCostUsd": 0.42245,
-    "lastCallHour": "2026-12-25T09"
+    "callsThisMonth": 220,
+    "inputTokens": 189210,
+    "outputTokens": 47021,
+    "estimatedCostUsd": 0.424315,
+    "lastCallHour": "2026-12-26T09"
   }
 }
