@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-27T13:02:33.481852+00:00",
-  "text": "The stock ticked up 0.39% today in a narrow trading range after a sharp 3.7% run-up over the past two trading days. US refinery utilization is running at 98.2%\u2014near maximum capacity\u2014which supports strong margins for a refiner; crude is priced at $86.64 domestically and $93.05 globally, holding in a range that's been supportive for the past week. The modest daily move reflects a market settling after the late-week rally rather than any fresh catalyst today.\n\nThe two-week gain of 2.21% aligns with refiners benefiting from tight refinery operations and stable oil prices. Headlines about Iran tensions have lingered without escalating into major geopolitical disruption to supply, and there's no indication of refining headwinds from the recent US home energy rebate programs\u2014if anything, steady economic activity supports fuel demand.",
+  "fetchedAt": "2026-12-27T14:02:36.437004+00:00",
+  "text": "The stock edged up 0.39% today, closing a week of solid gains (up 2.21% over two weeks). The refinery sector is running at 98.2% capacity with oil prices holding steady around $86.50 per barrel domestically, which supports stable margins for refiners \u2014 the combination of high utilization and reasonable crude costs creates the conditions for profitability that have lifted the stock this month.\n\nGeopolitical uncertainty around Iran has also likely supported energy prices and refiner stocks this week. Trump's comments about having \"no immediate plan\" for military action against Iran and the Senate falling short on defense bill votes create some relief from the risk of sudden supply disruptions that could spike crude prices unpredictably \u2014 for a refiner, predictable market conditions are preferable to the alternative.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 226,
-    "inputTokens": 210090,
-    "outputTokens": 49196,
-    "estimatedCostUsd": 0.45607,
-    "lastCallHour": "2026-12-27T13"
+    "callsThisMonth": 227,
+    "inputTokens": 210994,
+    "outputTokens": 49372,
+    "estimatedCostUsd": 0.457854,
+    "lastCallHour": "2026-12-27T14"
   }
 }

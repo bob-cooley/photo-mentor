@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-27T13:01:58.136254+00:00",
-  "text": "ConocoPhillips rose 0.6% today to $136.24, continuing a sharp four-day climb that's added nearly $9 to the stock since December 17th. The rally tracks closely with crude oil prices: US oil gained ground to $86.64 per barrel today, while the broader global benchmark sits at $93.05. This week's geopolitical calm\u2014particularly Trump's statement on December 23rd that there's \"no immediate plan\" for new military action against Iran\u2014has reduced the risk premium that typically spikes oil prices during Middle East tensions, allowing the market to price in more stable energy supply.\n\nThe stock's momentum also reflects a broader seasonal tailwind for oil majors heading into year-end. The home energy rebate programs approved by the Energy Department (announced December 23rd) signal continued US energy infrastructure spending, which supports longer-term demand for the refined products and crude that integrated producers like ConocoPhillips supply. Combined with easing geopolitical risk, this has helped pull the stock higher over the past week.",
+  "fetchedAt": "2026-12-27T14:02:09.666592+00:00",
+  "text": "ConocoPhillips rose 0.6% today to $136.24, continuing a sharp upward move over the past week that has gained nearly 7% since mid-December. The stock's climb tracks closely with crude oil prices: US oil has held around $86.64 per barrel while global prices sit at $93.05, and broader energy stocks have benefited from reduced geopolitical risk after Trump said there is \"no immediate plan\" for new military action against Iran \u2014 a major concern that had weighed on energy prices earlier in the month.\n\nThe week-long rally reflects relief over the Iran situation specifically. Earlier last week, tensions spiked when Democrats blocked Senate advancement of a defense bill partly to limit Trump's authority to strike Iran, raising fears of escalation; the market now appears to be pricing in lower odds of military conflict that could disrupt Middle Eastern oil supplies. For an oil major like ConocoPhillips, lower geopolitical premium on crude translates directly to improved economics on its production and refining operations.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 226,
-    "inputTokens": 194270,
-    "outputTokens": 48230,
-    "estimatedCostUsd": 0.43542,
-    "lastCallHour": "2026-12-27T13"
+    "callsThisMonth": 227,
+    "inputTokens": 195113,
+    "outputTokens": 48454,
+    "estimatedCostUsd": 0.437383,
+    "lastCallHour": "2026-12-27T14"
   }
 }
