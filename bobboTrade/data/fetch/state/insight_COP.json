@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-27T11:35:18.694233+00:00",
-  "text": "ConocoPhillips gained 0.6% today as oil prices held firm, with U.S. crude near $86.50 per barrel and global crude near $93. The stock has climbed roughly 7% over the past week, tracking a broader recovery in energy prices and reflecting investor appetite for oil producers heading into year-end. The company benefits directly from higher crude prices, which improve profit margins on the oil it produces and sells.\n\nThe backdrop includes ongoing geopolitical uncertainty around Iran and Middle East tensions, which typically support crude prices by creating supply concerns. Headlines about the Rosebank oil field development in the North Sea also reinforce that major oil projects remain economically viable even as energy policy shifts globally \u2014 a signal that energy demand and prices are expected to stay elevated enough to justify new production.",
+  "fetchedAt": "2026-12-27T13:01:58.136254+00:00",
+  "text": "ConocoPhillips rose 0.6% today to $136.24, continuing a sharp four-day climb that's added nearly $9 to the stock since December 17th. The rally tracks closely with crude oil prices: US oil gained ground to $86.64 per barrel today, while the broader global benchmark sits at $93.05. This week's geopolitical calm\u2014particularly Trump's statement on December 23rd that there's \"no immediate plan\" for new military action against Iran\u2014has reduced the risk premium that typically spikes oil prices during Middle East tensions, allowing the market to price in more stable energy supply.\n\nThe stock's momentum also reflects a broader seasonal tailwind for oil majors heading into year-end. The home energy rebate programs approved by the Energy Department (announced December 23rd) signal continued US energy infrastructure spending, which supports longer-term demand for the refined products and crude that integrated producers like ConocoPhillips supply. Combined with easing geopolitical risk, this has helped pull the stock higher over the past week.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 225,
-    "inputTokens": 193427,
-    "outputTokens": 47999,
-    "estimatedCostUsd": 0.433422,
-    "lastCallHour": "2026-12-27T11"
+    "callsThisMonth": 226,
+    "inputTokens": 194270,
+    "outputTokens": 48230,
+    "estimatedCostUsd": 0.43542,
+    "lastCallHour": "2026-12-27T13"
   }
 }

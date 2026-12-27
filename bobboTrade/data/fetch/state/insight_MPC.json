@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-27T11:35:44.896241+00:00",
-  "text": "The stock ticked up 0.39% today to $366.14, capping a strong two-week rally of 2.21%. The move reflects broad strength in refining stocks over the past few days\u2014the stock jumped from $353 on December 17th to nearly $367 today\u2014driven by a combination of tight refining conditions and stable crude oil prices. U.S. refineries are running at 98.2% capacity with oil inventories relatively modest at 682.8 million barrels, which supports margins for refiners like Marathon. Crude itself is holding around $86.64 per barrel domestically, steady enough to avoid sudden shocks.\n\nGeopolitical uncertainty around Iran has also kept energy markets on edge this month. While Trump has signaled \"no immediate plan\" for military action, the recent Senate defense bill vote showed Democratic pushback on his Iran authority, leaving the situation unresolved. This kind of lingering tension typically keeps crude and refined products underpinned as traders price in tail risks\u2014even if prices aren't spiking, the uncertainty prevents sharp selloffs in energy stocks.",
+  "fetchedAt": "2026-12-27T13:02:33.481852+00:00",
+  "text": "The stock ticked up 0.39% today in a narrow trading range after a sharp 3.7% run-up over the past two trading days. US refinery utilization is running at 98.2%\u2014near maximum capacity\u2014which supports strong margins for a refiner; crude is priced at $86.64 domestically and $93.05 globally, holding in a range that's been supportive for the past week. The modest daily move reflects a market settling after the late-week rally rather than any fresh catalyst today.\n\nThe two-week gain of 2.21% aligns with refiners benefiting from tight refinery operations and stable oil prices. Headlines about Iran tensions have lingered without escalating into major geopolitical disruption to supply, and there's no indication of refining headwinds from the recent US home energy rebate programs\u2014if anything, steady economic activity supports fuel demand.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 225,
-    "inputTokens": 209186,
-    "outputTokens": 48997,
-    "estimatedCostUsd": 0.454171,
-    "lastCallHour": "2026-12-27T11"
+    "callsThisMonth": 226,
+    "inputTokens": 210090,
+    "outputTokens": 49196,
+    "estimatedCostUsd": 0.45607,
+    "lastCallHour": "2026-12-27T13"
   }
 }
