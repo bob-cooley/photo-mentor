@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-27T16:01:56.118617+00:00",
-  "text": "ConocoPhillips rose 0.6% today as oil prices held firm and geopolitical tension around Iran's nuclear program ticked higher. The U.S. benchmark crude stayed at $86.64 per barrel while global oil traded at $93.05\u2014a gap that reflects uncertainty about global supply. News that Iran's atomic energy chief rejected international nuclear inspectors typically adds to Middle East risk premiums in oil, since concerns about Iranian escalation can disrupt regional energy flows.\n\nThe stock has climbed roughly 7% over the past week, riding a broader rally in oil majors as markets price in tighter energy supplies. Energy companies like ConocoPhillips benefit when oil prices rise or when geopolitical friction keeps prices elevated, since higher crude prices flow directly to their production revenues.",
+  "fetchedAt": "2026-12-27T17:07:14.203454+00:00",
+  "text": "ConocoPhillips rose 0.64% today as oil prices strengthened, with US crude at $86.64 per barrel and global crude at $93.05. The move continues a consistent upward trend over the past week\u2014the stock has climbed nearly 7% from $127 to $136 since mid-December\u2014driven by steady demand and geopolitical uncertainty. News that Iran's nuclear chief rejected international inspections adds to regional tension, which typically keeps oil prices elevated as markets price in supply-chain risk.\n\nThe rally also reflects a broader recovery in energy stocks after the holiday period and the confirmation that US home energy rebate programs are moving forward, which signals sustained demand for oil-related products and services in the coming year.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 229,
-    "inputTokens": 196789,
-    "outputTokens": 48839,
-    "estimatedCostUsd": 0.440984,
-    "lastCallHour": "2026-12-27T16"
+    "callsThisMonth": 230,
+    "inputTokens": 197627,
+    "outputTokens": 49001,
+    "estimatedCostUsd": 0.442632,
+    "lastCallHour": "2026-12-27T17"
   }
 }
