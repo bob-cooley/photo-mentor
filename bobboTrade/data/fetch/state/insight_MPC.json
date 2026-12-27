@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-27T04:08:03.671426+00:00",
-  "text": "The stock edged up 0.39% today as refineries ran at 98.2% capacity\u2014near maximum utilization\u2014while US crude held steady at $86.64 per barrel. With refineries operating at this high level and oil storage relatively full (682.8 million barrels), the company benefits from strong processing volumes and stable input costs, supporting a mild gain after yesterday's larger jump.\n\nThe broader trend remains positive: over two weeks the stock is up 2.21%, riding steady oil prices and elevated refinery utilization. The recent geopolitical uncertainty around Iran has settled somewhat with Trump's statement of \"no immediate plan\" for new strikes, which removes some of the upside volatility but leaves the market less spooked than it was earlier in the week\u2014a steadier environment for refiners to operate in.",
+  "fetchedAt": "2026-12-27T11:35:44.896241+00:00",
+  "text": "The stock ticked up 0.39% today to $366.14, capping a strong two-week rally of 2.21%. The move reflects broad strength in refining stocks over the past few days\u2014the stock jumped from $353 on December 17th to nearly $367 today\u2014driven by a combination of tight refining conditions and stable crude oil prices. U.S. refineries are running at 98.2% capacity with oil inventories relatively modest at 682.8 million barrels, which supports margins for refiners like Marathon. Crude itself is holding around $86.64 per barrel domestically, steady enough to avoid sudden shocks.\n\nGeopolitical uncertainty around Iran has also kept energy markets on edge this month. While Trump has signaled \"no immediate plan\" for military action, the recent Senate defense bill vote showed Democratic pushback on his Iran authority, leaving the situation unresolved. This kind of lingering tension typically keeps crude and refined products underpinned as traders price in tail risks\u2014even if prices aren't spiking, the uncertainty prevents sharp selloffs in energy stocks.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 224,
-    "inputTokens": 208282,
-    "outputTokens": 48754,
-    "estimatedCostUsd": 0.452052,
-    "lastCallHour": "2026-12-27T04"
+    "callsThisMonth": 225,
+    "inputTokens": 209186,
+    "outputTokens": 48997,
+    "estimatedCostUsd": 0.454171,
+    "lastCallHour": "2026-12-27T11"
   }
 }
