@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-27T14:02:09.666592+00:00",
-  "text": "ConocoPhillips rose 0.6% today to $136.24, continuing a sharp upward move over the past week that has gained nearly 7% since mid-December. The stock's climb tracks closely with crude oil prices: US oil has held around $86.64 per barrel while global prices sit at $93.05, and broader energy stocks have benefited from reduced geopolitical risk after Trump said there is \"no immediate plan\" for new military action against Iran \u2014 a major concern that had weighed on energy prices earlier in the month.\n\nThe week-long rally reflects relief over the Iran situation specifically. Earlier last week, tensions spiked when Democrats blocked Senate advancement of a defense bill partly to limit Trump's authority to strike Iran, raising fears of escalation; the market now appears to be pricing in lower odds of military conflict that could disrupt Middle Eastern oil supplies. For an oil major like ConocoPhillips, lower geopolitical premium on crude translates directly to improved economics on its production and refining operations.",
+  "fetchedAt": "2026-12-27T15:02:08.088000+00:00",
+  "text": "ConocoPhillips rose 0.6% today as oil prices held steady above $86 per barrel and geopolitical tension around Iran's nuclear program tightened. The company has climbed roughly 7% over the past week\u2014a rally that tracks with crude prices moving higher since mid-December, when they were in the low $127 range. Iran's statement that it is strengthening its nuclear capabilities, combined with the absence of immediate U.S. military action, creates an uncertain but potentially bullish environment for energy producers: supply disruptions remain a tail risk that keeps prices elevated.\n\nThe broader energy market is also benefiting from policy shifts under the new administration. Home energy rebate programs launched across states, which could support longer-term energy demand, and discussions around the Rosebank oil field in the North Sea underscore that governments are balancing climate goals with economic energy needs\u2014a dynamic that favors established oil producers over the transition timeline some markets had priced in earlier.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 227,
-    "inputTokens": 195113,
-    "outputTokens": 48454,
-    "estimatedCostUsd": 0.437383,
-    "lastCallHour": "2026-12-27T14"
+    "callsThisMonth": 228,
+    "inputTokens": 195951,
+    "outputTokens": 48666,
+    "estimatedCostUsd": 0.439281,
+    "lastCallHour": "2026-12-27T15"
   }
 }
