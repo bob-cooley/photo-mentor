@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-27T15:02:33.433389+00:00",
-  "text": "The stock rose 0.39% today to $366.14, extending a 2-week climb of 2.21%. Refinery operating rates sit at a robust 98.2%, and crude inventories remain relatively moderate at 682.8 million barrels, supporting stable refining margins \u2014 the company profits when it can convert cheap crude into more valuable fuel products. The uptick fits within a broader recovery: oil prices have held steady around $86\u2013$93 per barrel globally, and geopolitical tensions over Iran's nuclear program, while headline news, appear to be contained rather than escalating into immediate supply disruptions that would spike costs.\n\nThe stock's underlying strength over two weeks reflects a steadier energy environment. With refineries running near capacity and no major inventory gluts pressuring downstream fuel prices, Marathon has had stable conditions to operate profitably \u2014 a steady state that's often overlooked but underpin consistent returns for the sector.",
+  "fetchedAt": "2026-12-27T16:02:23.833775+00:00",
+  "text": "Marathon Petroleum edged up 0.39% today in a quiet session that caps a two-week gain of 2.21%. The move tracks with refinery conditions staying robust\u2014refineries are running at 98.2% capacity, near maximum utilization\u2014while oil storage levels remain moderate at 682.8 million barrels. With US crude holding steady around $86.64 per barrel and no major supply disruptions in today's news, the stock appears to be grinding upward on the tailwind of strong operational demand.\n\nThe broader context is geopolitical uncertainty that's kept oil prices elevated despite no immediate escalation. Iran tensions remain in headlines, but Trump signaled no imminent military action against Iran, which paradoxically supports a \"stable but firm\" oil price environment\u2014high enough to keep refineries running hard and profitable, but not so volatile as to panic the market. This steady state has been pushing energy stocks modestly higher over the past two weeks.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 228,
-    "inputTokens": 211893,
-    "outputTokens": 49574,
-    "estimatedCostUsd": 0.459763,
-    "lastCallHour": "2026-12-27T15"
+    "callsThisMonth": 229,
+    "inputTokens": 212792,
+    "outputTokens": 49782,
+    "estimatedCostUsd": 0.461702,
+    "lastCallHour": "2026-12-27T16"
   }
 }

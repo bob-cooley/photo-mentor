@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-27T15:02:08.088000+00:00",
-  "text": "ConocoPhillips rose 0.6% today as oil prices held steady above $86 per barrel and geopolitical tension around Iran's nuclear program tightened. The company has climbed roughly 7% over the past week\u2014a rally that tracks with crude prices moving higher since mid-December, when they were in the low $127 range. Iran's statement that it is strengthening its nuclear capabilities, combined with the absence of immediate U.S. military action, creates an uncertain but potentially bullish environment for energy producers: supply disruptions remain a tail risk that keeps prices elevated.\n\nThe broader energy market is also benefiting from policy shifts under the new administration. Home energy rebate programs launched across states, which could support longer-term energy demand, and discussions around the Rosebank oil field in the North Sea underscore that governments are balancing climate goals with economic energy needs\u2014a dynamic that favors established oil producers over the transition timeline some markets had priced in earlier.",
+  "fetchedAt": "2026-12-27T16:01:56.118617+00:00",
+  "text": "ConocoPhillips rose 0.6% today as oil prices held firm and geopolitical tension around Iran's nuclear program ticked higher. The U.S. benchmark crude stayed at $86.64 per barrel while global oil traded at $93.05\u2014a gap that reflects uncertainty about global supply. News that Iran's atomic energy chief rejected international nuclear inspectors typically adds to Middle East risk premiums in oil, since concerns about Iranian escalation can disrupt regional energy flows.\n\nThe stock has climbed roughly 7% over the past week, riding a broader rally in oil majors as markets price in tighter energy supplies. Energy companies like ConocoPhillips benefit when oil prices rise or when geopolitical friction keeps prices elevated, since higher crude prices flow directly to their production revenues.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 228,
-    "inputTokens": 195951,
-    "outputTokens": 48666,
-    "estimatedCostUsd": 0.439281,
-    "lastCallHour": "2026-12-27T15"
+    "callsThisMonth": 229,
+    "inputTokens": 196789,
+    "outputTokens": 48839,
+    "estimatedCostUsd": 0.440984,
+    "lastCallHour": "2026-12-27T16"
   }
 }
