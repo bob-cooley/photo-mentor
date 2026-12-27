@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-27T19:01:54.662533+00:00",
-  "text": "ConocoPhillips rose 0.64% today as oil prices climbed, with US crude up to $86.64 per barrel. The stock has been on a steady four-day run upward\u2014climbing from $127 on December 17 to $136.24 today\u2014that tracks closely with broader oil market strength. The most recent catalyst appears to be geopolitical tension: Iran's nuclear chief said the country has strengthened its nuclear activities and won't allow international inspectors, a statement that typically raises concern about potential supply disruptions and pushes investors toward energy stocks as a hedge.\n\nOil majors like ConocoPhillips benefit when crude prices rise because they earn more from producing and selling oil. The gap between global oil (trading at $93 per barrel) and US oil suggests some underlying supply tightness, which keeps prices elevated and supports the rally in energy stocks.",
+  "fetchedAt": "2026-12-27T20:02:16.428319+00:00",
+  "text": "ConocoPhillips rose 0.64% today, continuing a steady climb over the past week that's added about 6.8% since December 17th. The main driver is the sharp rise in crude oil prices: US oil hit $86.64 a barrel today while world oil prices reached $93.05, both significantly higher than they were a week ago. For an oil company, higher crude prices directly translate to higher revenues and profits from their production and refining operations.\n\nThe underlying concern keeping oil prices elevated is geopolitical tension around Iran. Recent reports that Iran's nuclear program has advanced and that it's resisting international inspection, combined with earlier rhetoric about potential military strikes, create uncertainty about Middle Eastern oil supplies. Even though Trump said today there's \"no immediate plan\" for new military action, the tension alone is enough to keep investors nervous about future supply disruptions \u2014 and that nervousness supports higher oil prices, which benefit producers like ConocoPhillips.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 232,
-    "inputTokens": 199303,
-    "outputTokens": 49405,
-    "estimatedCostUsd": 0.446328,
-    "lastCallHour": "2026-12-27T19"
+    "callsThisMonth": 233,
+    "inputTokens": 200141,
+    "outputTokens": 49614,
+    "estimatedCostUsd": 0.448211,
+    "lastCallHour": "2026-12-27T20"
   }
 }
