@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-28T17:02:54.556058+00:00",
-  "text": "Marathon Petroleum stock declined slightly today in a relatively flat session, with the move too small to pin on any single headline. The refining environment remains supportive\u2014refineries are running at 98.2% capacity and gasoline inventories are modest\u2014but crude oil prices have eased into the mid-$80s per barrel, which can weigh on refiner margins if it signals softer demand ahead. The stock has still climbed nearly 5% over two weeks, so today's tick downward looks like consolidation rather than a reversal.\n\nThe broader context here is that geopolitical tensions (Iran's escalating nuclear activities, the global debate over new oil fields like Rosebank) are keeping crude price floors elevated, but the U.S. oil market itself isn't tight\u2014storage levels are near normal, and refineries have little room to expand production. For a refiner like this, that means decent utilization but limited upside from margins widening further.",
+  "fetchedAt": "2026-12-28T18:02:52.519264+00:00",
+  "text": "MPC fell slightly today in a narrow trading range, dropping less than 0.7% to close at $363.59. The move appears modest given that the stock has gained 4.6% over the past two weeks and closed near a recent high just four trading days ago. Nothing in the data here clearly explains today's small pullback\u2014oil prices remain reasonably firm (US crude at $86.64/barrel), refineries are running at 98.2% capacity, and there were no company-specific announcements. The slight retreat may simply reflect profit-taking after the recent rally or normal year-end market churn.\n\nBroader context: refineries are operating at near-maximum levels with healthy fuel inventories in place, which generally supports refiner margins. However, geopolitical uncertainty around Iran's nuclear program (reported this week) could keep crude prices somewhat volatile, though it hasn't triggered any sharp moves so far.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 241,
-    "inputTokens": 223312,
-    "outputTokens": 52033,
-    "estimatedCostUsd": 0.483477,
-    "lastCallHour": "2026-12-28T17"
+    "callsThisMonth": 242,
+    "inputTokens": 224153,
+    "outputTokens": 52232,
+    "estimatedCostUsd": 0.485313,
+    "lastCallHour": "2026-12-28T18"
   }
 }
