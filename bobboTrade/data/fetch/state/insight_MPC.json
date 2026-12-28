@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-27T21:02:26.973434+00:00",
-  "text": "MPC edged up 0.39% today in a quiet session at the end of the holiday week. The modest gain reflects steady refining conditions: refineries are running at 98.2% capacity, and storage levels across gasoline and diesel remain relatively balanced, keeping margins stable. Oil prices held firm with US crude at $86.64 per barrel, providing no headwind for the refiner.\n\nThe slight climb fits into a broader two-week gain of 2.21%, suggesting investors have been responding to tight refining utilization and steady energy demand into year-end. The geopolitical noise around Iran that made headlines this week\u2014including comments on nuclear activities and Trump's statement against immediate military action\u2014hasn't significantly moved the crude market or the refiner's outlook so far.",
+  "fetchedAt": "2026-12-28T01:57:10.021401+00:00",
+  "text": "The stock rose slightly today in a market where oil refiners are operating at very high capacity (98.2%) and crude inventories remain relatively lean at 682.8 million barrels. The two-week climb of 2.21% reflects steady strength in refining conditions: with US oil at $86.64 and refineries running near full throttle, margins for turning crude into gasoline and diesel remain healthy. Today's modest gain of less than half a percent sits within this broader positive momentum rather than being driven by any single new catalyst.\n\nGeopolitical tensions involving Iran and oil supply\u2014including reports of escalating nuclear activities and uncertainty about potential military strikes\u2014may be supporting oil prices and underpinning refiner sentiment, though the lack of \"immediate\" military action announced by US leadership has kept crude from spiking dramatically. With demand-side tailwinds like state home energy rebate programs in motion, the refining sector is operating in a constructive environment that hasn't shifted notably in the past day.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 234,
-    "inputTokens": 217287,
-    "outputTokens": 50730,
-    "estimatedCostUsd": 0.470937,
-    "lastCallHour": "2026-12-27T21"
+    "callsThisMonth": 235,
+    "inputTokens": 218186,
+    "outputTokens": 50948,
+    "estimatedCostUsd": 0.472926,
+    "lastCallHour": "2026-12-28T01"
   }
 }
