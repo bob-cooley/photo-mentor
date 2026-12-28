@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-28T09:21:32.572315+00:00",
-  "text": "The stock ticked up less than 0.4% today, continuing a modest rally that started around December 17th (up 2.21% over two weeks). Nothing in the news or data from today clearly explains this small move \u2014 there are geopolitical headlines about Iran's nuclear program, but no fresh company news or oil price shock to drive the action. Refineries are running at 98.2% capacity with stable crude and product inventories, so operational conditions remain tight and favorable.\n\nThe broader context is that refining margins remain supported by strong refinery utilization and tight fuel supplies heading into year-end. Oil prices have held relatively steady (US crude around $86.50), which typically suits refiners who benefit from stable input costs paired with constrained gasoline and diesel inventories.",
+  "fetchedAt": "2026-12-28T13:02:47.395139+00:00",
+  "text": "Marathon Petroleum inched up 0.39% today to $366.14, extending a modest two-week rally of 2.21%. The move reflects broad strength in refining stocks tied to tight refinery operating conditions \u2014 U.S. refineries are running at 98.2% capacity with oil storage at multi-year lows (682.8 million barrels), which typically supports margins for companies that turn crude into fuel.\n\nThe uptick also comes as geopolitical tensions linger around Iran's nuclear program, which historically can tighten global oil markets and add a risk premium. With U.S. crude at $86.64 and global oil at $93.05, there's a widening gap reflecting supply concerns that benefit refiners positioned to process available barrels at higher margins.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 236,
-    "inputTokens": 219067,
-    "outputTokens": 51119,
-    "estimatedCostUsd": 0.474662,
-    "lastCallHour": "2026-12-28T09"
+    "callsThisMonth": 237,
+    "inputTokens": 219948,
+    "outputTokens": 51293,
+    "estimatedCostUsd": 0.476413,
+    "lastCallHour": "2026-12-28T13"
   }
 }
