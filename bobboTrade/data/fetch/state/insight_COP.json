@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-28T01:56:41.420230+00:00",
-  "text": "ConocoPhillips rose 0.64% today as crude oil prices firmed slightly\u2014US oil holding at $86.64 per barrel\u2014and geopolitical tension around Iran's nuclear program re-entered headlines. The stock has climbed steadily over the past week, gaining roughly 7% since mid-December as oil prices have recovered from their recent lows. Iran's announcement that it has strengthened its nuclear capabilities and won't allow international inspectors typically raises concerns about potential military conflict or sanctions, which historically tighten global oil supplies and support prices for major producers like ConocoPhillips.\n\nThe broader context is a tug-of-war in energy markets: oil prices remain well below their recent highs despite geopolitical risk, suggesting investors are balancing Middle East tension against weaker global demand signals. Meanwhile, US oil is trading notably cheaper than global oil ($6.41 cheaper per barrel), which can pressure US refiners more than integrated producers like ConocoPhillips that operate upstream assets worldwide.",
+  "fetchedAt": "2026-12-28T09:21:04.841740+00:00",
+  "text": "ConocoPhillips gained 0.64% today as crude oil prices held steady and geopolitical risk in the Middle East ticked upward. The stock has climbed nearly 9 dollars over the past week\u2014from $127 on December 17 to $136 today\u2014and that rally appears tied to escalating tension around Iran's nuclear program, which typically reduces expectations for future oil supply and supports prices. With US crude at $86.64 and global oil at $93.05 per barrel, ConocoPhillips benefits as an oil producer from any shock that keeps energy markets firm.\n\nThe broader energy sector has also received a boost from recent policy signals: home energy rebate programs are ramping up across US states, and the Rosebank oil field approval in Britain signals that governments are willing to greenlight oil production projects despite climate pressures. That backdrop of steady-to-supportive energy demand and geopolitical risk premium appears to be anchoring the stock's recent strength.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 235,
-    "inputTokens": 201817,
-    "outputTokens": 50008,
-    "estimatedCostUsd": 0.451857,
-    "lastCallHour": "2026-12-28T01"
+    "callsThisMonth": 236,
+    "inputTokens": 202638,
+    "outputTokens": 50225,
+    "estimatedCostUsd": 0.453763,
+    "lastCallHour": "2026-12-28T09"
   }
 }

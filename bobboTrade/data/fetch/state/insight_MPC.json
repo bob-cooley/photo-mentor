@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-28T01:57:10.021401+00:00",
-  "text": "The stock rose slightly today in a market where oil refiners are operating at very high capacity (98.2%) and crude inventories remain relatively lean at 682.8 million barrels. The two-week climb of 2.21% reflects steady strength in refining conditions: with US oil at $86.64 and refineries running near full throttle, margins for turning crude into gasoline and diesel remain healthy. Today's modest gain of less than half a percent sits within this broader positive momentum rather than being driven by any single new catalyst.\n\nGeopolitical tensions involving Iran and oil supply\u2014including reports of escalating nuclear activities and uncertainty about potential military strikes\u2014may be supporting oil prices and underpinning refiner sentiment, though the lack of \"immediate\" military action announced by US leadership has kept crude from spiking dramatically. With demand-side tailwinds like state home energy rebate programs in motion, the refining sector is operating in a constructive environment that hasn't shifted notably in the past day.",
+  "fetchedAt": "2026-12-28T09:21:32.572315+00:00",
+  "text": "The stock ticked up less than 0.4% today, continuing a modest rally that started around December 17th (up 2.21% over two weeks). Nothing in the news or data from today clearly explains this small move \u2014 there are geopolitical headlines about Iran's nuclear program, but no fresh company news or oil price shock to drive the action. Refineries are running at 98.2% capacity with stable crude and product inventories, so operational conditions remain tight and favorable.\n\nThe broader context is that refining margins remain supported by strong refinery utilization and tight fuel supplies heading into year-end. Oil prices have held relatively steady (US crude around $86.50), which typically suits refiners who benefit from stable input costs paired with constrained gasoline and diesel inventories.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 235,
-    "inputTokens": 218186,
-    "outputTokens": 50948,
-    "estimatedCostUsd": 0.472926,
-    "lastCallHour": "2026-12-28T01"
+    "callsThisMonth": 236,
+    "inputTokens": 219067,
+    "outputTokens": 51119,
+    "estimatedCostUsd": 0.474662,
+    "lastCallHour": "2026-12-28T09"
   }
 }
