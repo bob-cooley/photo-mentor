@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-28T18:02:27.650943+00:00",
-  "text": "ConocoPhillips stock rose 0.74% today, continuing a steady climb over the past two weeks (up 6.91% since December 18). The gain reflects a broader rally in oil majors as crude prices have climbed: US oil is trading at $86.64 per barrel and world oil at $93.05 per barrel, both levels that support higher revenues and cash flow for large producers like ConocoPhillips.\n\nGeopolitical risk premiums are building into oil prices as well. Reports that Iran's nuclear activities have intensified and that the country is resisting international inspectors add uncertainty to Middle East supply\u2014a classic driver of crude price strength that benefits oil explorers and producers holding existing reserves and production.",
+  "fetchedAt": "2026-12-28T19:01:57.603312+00:00",
+  "text": "ConocoPhillips stock rose slightly today as oil prices held steady near $87 a barrel domestically and $93 globally, continuing a strong two-week rally that has pushed the stock up nearly 7%. The stock has gained ground consistently since late December, with no major negative news specific to the company during this period.\n\nThe broader backdrop supporting the move is geopolitical tension around global oil supply. Recent reports of Iran expanding its nuclear activities without allowing international inspectors signal potential friction that could disrupt Middle Eastern oil flows \u2014 a key driver of global crude prices and, by extension, the value of major oil producers like ConocoPhillips.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 242,
-    "inputTokens": 207369,
-    "outputTokens": 51329,
-    "estimatedCostUsd": 0.464014,
-    "lastCallHour": "2026-12-28T18"
+    "callsThisMonth": 243,
+    "inputTokens": 208151,
+    "outputTokens": 51469,
+    "estimatedCostUsd": 0.465496,
+    "lastCallHour": "2026-12-28T19"
   }
 }
