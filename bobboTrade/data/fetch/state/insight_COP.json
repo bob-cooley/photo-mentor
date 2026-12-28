@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-28T19:01:57.603312+00:00",
-  "text": "ConocoPhillips stock rose slightly today as oil prices held steady near $87 a barrel domestically and $93 globally, continuing a strong two-week rally that has pushed the stock up nearly 7%. The stock has gained ground consistently since late December, with no major negative news specific to the company during this period.\n\nThe broader backdrop supporting the move is geopolitical tension around global oil supply. Recent reports of Iran expanding its nuclear activities without allowing international inspectors signal potential friction that could disrupt Middle Eastern oil flows \u2014 a key driver of global crude prices and, by extension, the value of major oil producers like ConocoPhillips.",
+  "fetchedAt": "2026-12-28T20:02:29.729454+00:00",
+  "text": "ConocoPhillips stock has risen 0.67% today and 6.84% over the past two weeks, driven primarily by rising oil prices and geopolitical tension. The world oil price sits at $93.05 per barrel\u2014well above the U.S. price of $86.64\u2014and Iran's statement on December 27th that it has strengthened its nuclear activities and won't allow international inspectors has added uncertainty to Middle East supply, a typical driver of oil price premiums. As an oil producer, ConocoPhillips benefits directly when crude prices move higher.\n\nThe stock's steady climb since December 18th ($129.81 to $137.15) tracks closely with oil market strength. Tensions over Iran's nuclear program can ripple through energy markets by raising concerns about potential supply disruptions, which typically lifts prices for crude producers like ConocoPhillips.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 243,
-    "inputTokens": 208151,
-    "outputTokens": 51469,
-    "estimatedCostUsd": 0.465496,
-    "lastCallHour": "2026-12-28T19"
+    "callsThisMonth": 244,
+    "inputTokens": 208933,
+    "outputTokens": 51666,
+    "estimatedCostUsd": 0.467263,
+    "lastCallHour": "2026-12-28T20"
   }
 }
