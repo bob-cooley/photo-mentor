@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-29T13:03:20.047106+00:00",
-  "text": "ConocoPhillips rose 1% today as oil prices climbed, with US crude up to $86.64 a barrel. The stock has gained 7.2% over the past two weeks\u2014a period marked by rising geopolitical tension around the Strait of Hormuz, where dozens of vessels have been attacked since mid-December. Those tensions typically push oil prices higher by raising concerns about supply disruptions, which benefits oil producers like ConocoPhillips.\n\nThe gap between US oil ($86.64) and world oil prices ($93.05) also suggests tightness in global supply relative to domestic availability, another factor that typically supports exploration and production companies' margins and valuations during periods of regional instability.",
+  "fetchedAt": "2026-12-29T14:03:34.841927+00:00",
+  "text": "ConocoPhillips rose 1% today as oil prices held firm amid geopolitical tension in the Middle East. The U.S. crude price sits at $86.64 per barrel, and recent headlines about Iran's nuclear activities and vessel attacks around the Strait of Hormuz have kept energy markets on edge\u2014concerns that typically support oil and energy stocks, since disruptions to supply can push prices higher and boost refiner and producer margins.\n\nThe stock is up 7.2% over two weeks, a move that tracks the broader recovery in oil prices and the market's reaction to escalating Iran tensions. This kind of geopolitical premium tends to be fragile, though: if tensions ease or if diplomacy moves forward, the rally could reverse just as quickly.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 248,
-    "inputTokens": 211967,
-    "outputTokens": 52456,
-    "estimatedCostUsd": 0.474247,
-    "lastCallHour": "2026-12-29T13"
+    "callsThisMonth": 249,
+    "inputTokens": 212723,
+    "outputTokens": 52622,
+    "estimatedCostUsd": 0.475833,
+    "lastCallHour": "2026-12-29T14"
   }
 }

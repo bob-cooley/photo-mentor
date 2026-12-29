@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-29T13:04:22.259065+00:00",
-  "text": "Marathon Petroleum fell slightly today, but the move is small noise against the stock's strong two-week gain of 5%. The company has been climbing alongside rising oil prices and tight refinery conditions \u2014 U.S. crude is up to $86.64 a barrel, refineries are running at 98.2% capacity (near maximum), and storage levels are lean, all factors that support refiner margins. Today's tiny dip likely reflects normal daily trading rather than any new negative catalyst.\n\nThe broader backdrop remains supportive. Geopolitical tensions around the Strait of Hormuz \u2014 where dozens of vessels have been attacked and Iran is resisting nuclear talks \u2014 keep crude prices elevated and supply uncertainty high. For a refiner like this one, tight physical market conditions and strong crude prices typically translate to healthier profits, which is probably why the stock has gained ground over the past two weeks despite today's flat-to-down close.",
+  "fetchedAt": "2026-12-29T14:04:09.248438+00:00",
+  "text": "Marathon Petroleum stock dipped slightly today, but the move is too small to pin to any single catalyst in the data\u2014it's essentially flat noise. The stock has actually climbed 5% over the past two weeks, which is the more meaningful story: refineries across the U.S. are running at nearly full capacity (98.2%), and crude inventories remain relatively lean at 682.8 million barrels, both factors that typically support refiner margins and stock performance.\n\nThe broader tailwind here is that oil prices have held firm\u2014U.S. crude around $86.64 per barrel\u2014while U.S. refineries are maximized. When refineries run hot and crude supply isn't flooding in, the difference between what refiners buy crude for and what they sell refined products for (gasoline, diesel) tends to widen, which is good for the bottom line. That's likely helped push the stock up over the past couple of weeks, even if today itself was a pullback.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 248,
-    "inputTokens": 229130,
-    "outputTokens": 53354,
-    "estimatedCostUsd": 0.4959,
-    "lastCallHour": "2026-12-29T13"
+    "callsThisMonth": 249,
+    "inputTokens": 229829,
+    "outputTokens": 53569,
+    "estimatedCostUsd": 0.497674,
+    "lastCallHour": "2026-12-29T14"
   }
 }
