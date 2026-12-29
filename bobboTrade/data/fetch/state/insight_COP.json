@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-29T17:02:08.220961+00:00",
-  "text": "ConocoPhillips rose 1.15% today as oil prices held firm and geopolitical tension in the Middle East kept a floor under energy stocks. The U.S. oil price sits at $86.64 a barrel, while global oil trades higher at $93.05\u2014a spread reflecting supply concerns tied to recent attacks on dozens of vessels in and around the Strait of Hormuz. Trump's statement about U.S. control of that critical chokepoint, combined with Iran's hardening stance on nuclear talks and international inspections, keeps the risk of further disruption alive.\n\nOver two weeks the stock has climbed 11%, a move that tracks the broader recovery in oil prices and growing market concern that Middle East instability could tighten global energy supplies. When geopolitical risk premiums widen, integrated oil companies like ConocoPhillips\u2014which both produce crude and refine it\u2014tend to see support, since tighter markets can boost margins across their operations.",
+  "fetchedAt": "2026-12-29T18:03:23.922892+00:00",
+  "text": "ConocoPhillips rose 1.44% today as oil prices climbed, with U.S. crude gaining ground to $86.64 a barrel. The two-week surge of 11.45% reflects mounting geopolitical tension in the Middle East: Trump's Dec. 29 statement asserting U.S. control of the Strait of Hormuz, combined with escalating nuclear tensions between Iran and Western powers, has raised the risk premium on oil. When a critical chokepoint for global oil shipments faces instability, traders bid up prices across the board, and energy companies like this one benefit directly.\n\nThe stock has climbed steadily over the past week\u2014from $132.37 on Dec. 21 to $139.61 today\u2014tracking both the oil price rally and the widening geopolitical risk. Tensions in the region threaten supply, which historically pushes investors toward oil producers as a hedge, particularly when headlines suggest potential disruption to shipping around Hormuz.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 252,
-    "inputTokens": 214991,
-    "outputTokens": 53223,
-    "estimatedCostUsd": 0.481106,
-    "lastCallHour": "2026-12-29T17"
+    "callsThisMonth": 253,
+    "inputTokens": 215747,
+    "outputTokens": 53443,
+    "estimatedCostUsd": 0.482962,
+    "lastCallHour": "2026-12-29T18"
   }
 }
