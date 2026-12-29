@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-29T16:03:50.581150+00:00",
-  "text": "Marathon Petroleum stock rose 1.42% today, closing a solid two-week rally that's gained 7.66% overall. The move reflects strengthening refinery economics: US crude is trading at $86.64 a barrel while refineries nationwide are running at 98.2% capacity\u2014near maximum utilization\u2014which typically widens the profit margin refiners earn by turning crude into gasoline and diesel. Additionally, geopolitical tension in the Strait of Hormuz, where dozens of vessels have been attacked since mid-December amid US-Iran friction, reinforces expectations that oil supply tightness will persist, supporting both crude prices and refiner margins.\n\nThe rally has built over several days despite relatively flat inventory levels and amid broader uncertainty around Iran negotiations. This suggests the market is pricing in a scenario where refinery utilization stays elevated and crude remains firm\u2014both favorable conditions for a major refiner like Marathon, regardless of how the geopolitical situation resolves.",
+  "fetchedAt": "2026-12-29T17:02:43.703197+00:00",
+  "text": "MPC rose nearly 2% today as oil prices and refinery utilization remain elevated, supporting margins for a major U.S. refiner. U.S. crude is holding around $86.64 per barrel while refineries across the country are running at 98.2% capacity\u2014near maximum\u2014which typically allows refiners to convert crude into products like gasoline and diesel at better profit spreads. The company also sits in a two-week uptrend, gaining 8.2%, signaling investor confidence in the sector.\n\nGeopolitical tension in the Middle East is a backdrop here: recent news about U.S. control of the Strait of Hormuz and Iran's expanding nuclear activities have kept crude prices elevated and volatile, which can sustain strong refining economics when capacity is tight and global oil markets remain unsettled.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 251,
-    "inputTokens": 231473,
-    "outputTokens": 53986,
-    "estimatedCostUsd": 0.501403,
-    "lastCallHour": "2026-12-29T16"
+    "callsThisMonth": 252,
+    "inputTokens": 232295,
+    "outputTokens": 54168,
+    "estimatedCostUsd": 0.503135,
+    "lastCallHour": "2026-12-29T17"
   }
 }
