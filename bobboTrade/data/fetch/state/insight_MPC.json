@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-29T15:04:49.912667+00:00",
-  "text": "Marathon Petroleum rose 1.49% today as oil prices firmed and refinery utilization hit near-record levels. US crude traded at $86.64 per barrel while refineries operated at 98.2% capacity\u2014a sign of strong demand for refined products like gasoline and diesel. The stock has climbed 7.73% over two weeks, tracking improvements in refinery margins as oil supply concerns have kept prices elevated.\n\nRecent geopolitical tensions around Iran and the Strait of Hormuz are underpinning this strength. Vessel attacks in the region since mid-December and talk of US control over the chokepoint have kept energy markets priced for supply risk, which benefits refiners by widening the gap between crude costs and what they can sell refined fuels for. With storage levels moderate (gasoline and diesel both below typical seasonal peaks) and refineries running flat out, the company is well-positioned to capture margin in a tighter energy landscape.",
+  "fetchedAt": "2026-12-29T16:03:50.581150+00:00",
+  "text": "Marathon Petroleum stock rose 1.42% today, closing a solid two-week rally that's gained 7.66% overall. The move reflects strengthening refinery economics: US crude is trading at $86.64 a barrel while refineries nationwide are running at 98.2% capacity\u2014near maximum utilization\u2014which typically widens the profit margin refiners earn by turning crude into gasoline and diesel. Additionally, geopolitical tension in the Strait of Hormuz, where dozens of vessels have been attacked since mid-December amid US-Iran friction, reinforces expectations that oil supply tightness will persist, supporting both crude prices and refiner margins.\n\nThe rally has built over several days despite relatively flat inventory levels and amid broader uncertainty around Iran negotiations. This suggests the market is pricing in a scenario where refinery utilization stays elevated and crude remains firm\u2014both favorable conditions for a major refiner like Marathon, regardless of how the geopolitical situation resolves.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 250,
-    "inputTokens": 230651,
-    "outputTokens": 53778,
-    "estimatedCostUsd": 0.499541,
-    "lastCallHour": "2026-12-29T15"
+    "callsThisMonth": 251,
+    "inputTokens": 231473,
+    "outputTokens": 53986,
+    "estimatedCostUsd": 0.501403,
+    "lastCallHour": "2026-12-29T16"
   }
 }
