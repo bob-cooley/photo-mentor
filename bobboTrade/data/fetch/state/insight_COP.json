@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-29T19:01:55.580804+00:00",
-  "text": "ConocoPhillips rose 1.3% today to $139.47, continuing a sharp two-week rally that's added 11% to the stock. The immediate driver is geopolitical tension around the Strait of Hormuz, where Trump's declaration of U.S. \"total control\" and ongoing vessel attacks have rattled global oil markets\u2014pushing crude to $86.64 domestically and $93.05 globally. Higher oil prices directly benefit oil producers like ConocoPhillips, since they earn more per barrel they extract and sell.\n\nThis move fits a broader pattern: Iran's escalating nuclear activities and breakdown in diplomatic talks raise the risk of further supply disruptions in one of the world's most critical shipping lanes, keeping oil prices elevated and supporting energy stocks through year-end.",
+  "fetchedAt": "2026-12-29T20:03:13.059539+00:00",
+  "text": "ConocoPhillips rose 1.55% today as oil prices strengthened on geopolitical tension in the Middle East. The U.S. assertion of \"total control\" over the Strait of Hormuz, combined with ongoing Iranian nuclear escalation and recent vessel attacks in the region, has raised concerns about potential supply disruptions \u2014 a classic driver for oil prices higher. With Brent crude (world oil price) at $93 a barrel, up sharply from the low $70s earlier this month, the company benefits as a major oil producer with exposure to global crude prices.\n\nThe stock's 11.6% jump over two weeks reflects this broader energy rally tied to Middle East tensions, which have been building since mid-December with the vessel attacks. Oil companies typically see earnings lift when crude prices rise, so investors are pricing in improved profitability if these elevated prices hold.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 254,
-    "inputTokens": 216503,
-    "outputTokens": 53618,
-    "estimatedCostUsd": 0.484593,
-    "lastCallHour": "2026-12-29T19"
+    "callsThisMonth": 255,
+    "inputTokens": 217259,
+    "outputTokens": 53809,
+    "estimatedCostUsd": 0.486304,
+    "lastCallHour": "2026-12-29T20"
   }
 }
