@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-28T21:02:04.450099+00:00",
-  "text": "ConocoPhillips rose 1% today to $137.62, continuing a strong two-week rally that's up 7.2%. The stock has climbed steadily since late December, tracking closely with oil prices: U.S. crude is trading at $86.64 per barrel, up from lower levels earlier in the month, while global oil prices sit at $93.05. This week's gains accelerated as geopolitical tensions intensified\u2014Iran's nuclear chief announced his country is strengthening its nuclear activities and rejecting international inspectors, a statement that typically raises concern about potential regional conflict and tightens the global oil supply outlook.\n\nThe rally fits into a broader pattern for oil majors when crude prices rise and geopolitical risk increases. For an integrated energy company like ConocoPhillips, higher oil prices directly boost profitability on upstream production, while regional instability in the Middle East typically supports crude valuations by signaling potential supply disruptions.",
+  "fetchedAt": "2026-12-29T03:28:20.039300+00:00",
+  "text": "ConocoPhillips rose 1% today to $137.63, continuing a strong two-week rally that has pushed the stock up 7.2% since late December. The gain reflects a broader rally in oil and energy stocks tied to geopolitical tension: Iran's nuclear chief said this week that the country has strengthened its nuclear activities and won't allow international inspectors, a development that typically raises concerns about Middle East stability and tightens crude supply expectations. US oil is trading around $86.64 per barrel, up from levels earlier in the month, supporting the energy sector's upward momentum.\n\nThis move also fits a longer-term shift in how markets are pricing energy. Major oil fields like Rosebank in the North Sea\u2014which governments have approved despite climate concerns\u2014signal that global energy demand and supply constraints may persist, supporting valuations for established producers like ConocoPhillips.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 245,
-    "inputTokens": 209714,
-    "outputTokens": 51877,
-    "estimatedCostUsd": 0.469099,
-    "lastCallHour": "2026-12-28T21"
+    "callsThisMonth": 246,
+    "inputTokens": 210455,
+    "outputTokens": 52072,
+    "estimatedCostUsd": 0.470815,
+    "lastCallHour": "2026-12-29T03"
   }
 }
