@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-29T14:03:34.841927+00:00",
-  "text": "ConocoPhillips rose 1% today as oil prices held firm amid geopolitical tension in the Middle East. The U.S. crude price sits at $86.64 per barrel, and recent headlines about Iran's nuclear activities and vessel attacks around the Strait of Hormuz have kept energy markets on edge\u2014concerns that typically support oil and energy stocks, since disruptions to supply can push prices higher and boost refiner and producer margins.\n\nThe stock is up 7.2% over two weeks, a move that tracks the broader recovery in oil prices and the market's reaction to escalating Iran tensions. This kind of geopolitical premium tends to be fragile, though: if tensions ease or if diplomacy moves forward, the rally could reverse just as quickly.",
+  "fetchedAt": "2026-12-29T15:03:54.989622+00:00",
+  "text": "ConocoPhillips rose 1.44% today as oil prices strengthened on geopolitical tension in the Middle East. The U.S. claim of \"total control\" over the Strait of Hormuz\u2014a critical chokepoint for global oil shipments\u2014and ongoing tensions between Iran and Washington over nuclear talks have kept markets nervous about potential supply disruptions. With crude around $87 per barrel domestically and $93 globally, energy companies benefit directly from higher oil prices, since they sell at these elevated levels.\n\nThe stock's broader 11% climb over the past two weeks reflects this sustained oil price support; Hormuz has been a flashpoint since mid-December with vessel attacks, so each headline about U.S.-Iran friction reinforces supply-risk concerns that keep energy investors buying.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 249,
-    "inputTokens": 212723,
-    "outputTokens": 52622,
-    "estimatedCostUsd": 0.475833,
-    "lastCallHour": "2026-12-29T14"
+    "callsThisMonth": 250,
+    "inputTokens": 213479,
+    "outputTokens": 52796,
+    "estimatedCostUsd": 0.477459,
+    "lastCallHour": "2026-12-29T15"
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-29T14:04:09.248438+00:00",
-  "text": "Marathon Petroleum stock dipped slightly today, but the move is too small to pin to any single catalyst in the data\u2014it's essentially flat noise. The stock has actually climbed 5% over the past two weeks, which is the more meaningful story: refineries across the U.S. are running at nearly full capacity (98.2%), and crude inventories remain relatively lean at 682.8 million barrels, both factors that typically support refiner margins and stock performance.\n\nThe broader tailwind here is that oil prices have held firm\u2014U.S. crude around $86.64 per barrel\u2014while U.S. refineries are maximized. When refineries run hot and crude supply isn't flooding in, the difference between what refiners buy crude for and what they sell refined products for (gasoline, diesel) tends to widen, which is good for the bottom line. That's likely helped push the stock up over the past couple of weeks, even if today itself was a pullback.",
+  "fetchedAt": "2026-12-29T15:04:49.912667+00:00",
+  "text": "Marathon Petroleum rose 1.49% today as oil prices firmed and refinery utilization hit near-record levels. US crude traded at $86.64 per barrel while refineries operated at 98.2% capacity\u2014a sign of strong demand for refined products like gasoline and diesel. The stock has climbed 7.73% over two weeks, tracking improvements in refinery margins as oil supply concerns have kept prices elevated.\n\nRecent geopolitical tensions around Iran and the Strait of Hormuz are underpinning this strength. Vessel attacks in the region since mid-December and talk of US control over the chokepoint have kept energy markets priced for supply risk, which benefits refiners by widening the gap between crude costs and what they can sell refined fuels for. With storage levels moderate (gasoline and diesel both below typical seasonal peaks) and refineries running flat out, the company is well-positioned to capture margin in a tighter energy landscape.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 249,
-    "inputTokens": 229829,
-    "outputTokens": 53569,
-    "estimatedCostUsd": 0.497674,
-    "lastCallHour": "2026-12-29T14"
+    "callsThisMonth": 250,
+    "inputTokens": 230651,
+    "outputTokens": 53778,
+    "estimatedCostUsd": 0.499541,
+    "lastCallHour": "2026-12-29T15"
   }
 }
