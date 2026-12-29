@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-29T03:28:47.303439+00:00",
-  "text": "Marathon Petroleum fell slightly today, down 0.21%, a minor pullback after the stock gained 5% over the past two weeks. The move appears modest relative to what's happening in the energy market: US oil is trading at $86.64 per barrel while refineries are running at 98.2% capacity\u2014near maximum utilization\u2014which is typically favorable for refiners like Marathon. Nothing in the data here explains today's small decline clearly; it could simply be normal daily volatility on an otherwise strong two-week run.\n\nThe broader context is that refiners benefit when crude prices stay moderate and refining capacity stays tight, both of which are true right now. However, geopolitical uncertainty around Iran's nuclear program (reported December 27th) adds an unpredictable element to oil markets that can create day-to-day swings, even when fundamentals for refiners remain solid.",
+  "fetchedAt": "2026-12-29T12:01:17.140425+00:00",
+  "text": "Marathon Petroleum stock dipped slightly today despite a strong two-week run, with no clear trigger in the day's data. The company operates in a stable refining environment\u2014U.S. refineries are running at 98.2% capacity with healthy crude and product inventories\u2014while oil prices remain firm at $86.64 per barrel domestically. The tiny decline appears to be a minor pullback after a 5% gain over two weeks rather than a reaction to any specific news.\n\nBroader geopolitical tensions around the Strait of Hormuz, where dozens of vessels have been attacked, normally support higher oil prices and refiner margins, though these concerns have already been priced in over the past two weeks. The company's recent leadership change and updated guidance from late October haven't prevented steady momentum through the holiday season.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 246,
-    "inputTokens": 227484,
-    "outputTokens": 52978,
-    "estimatedCostUsd": 0.492374,
-    "lastCallHour": "2026-12-29T03"
+    "callsThisMonth": 247,
+    "inputTokens": 228307,
+    "outputTokens": 53155,
+    "estimatedCostUsd": 0.494082,
+    "lastCallHour": "2026-12-29T12"
   }
 }
