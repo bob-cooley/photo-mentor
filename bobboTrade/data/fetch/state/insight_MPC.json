@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-29T18:03:50.967626+00:00",
-  "text": "Marathon Petroleum gained 2.9% today, closing a strong two-week rally of 9.3%. The jump comes as U.S. oil refineries are running at 98.2% capacity\u2014near maximum utilization\u2014while crude inventories sit at 682.8 million barrels. With refineries operating at peak efficiency and U.S. oil priced at $86.64 per barrel against a global benchmark of $93.05, Marathon has room to capture margin on refined products like gasoline and diesel, which are both in relatively tight supply.\n\nThe broader context here is geopolitical tension around the Strait of Hormuz, where dozens of vessels faced attacks through mid-December and Iran is resisting international oversight of its nuclear program. While the U.S. claims control of the strait, any disruption to Middle Eastern oil flows would tighten global crude supplies further and potentially raise refining margins for U.S. producers\u2014exactly the conditions that favor a refiner like Marathon in the near term.",
+  "fetchedAt": "2026-12-29T19:02:22.637437+00:00",
+  "text": "Marathon Petroleum jumped 2.6% today as oil prices and refinery operating rates both moved in directions that benefit refiners. US crude is trading at $86.64 a barrel, and American refineries are running at 98.2%\u2014near maximum capacity\u2014which means the company is processing more crude into fuel products at a time when margins are supported by global crude trading at $93.05. This combination of high utilization and decent oil pricing typically translates into stronger profitability for refiners like Marathon.\n\nThe broader backdrop has also shifted in refiners' favor over the past two weeks. Geopolitical tensions around the Strait of Hormuz have been elevated following recent vessel attacks and rhetoric about control of the shipping lane, which historically tightens crude supplies and supports energy prices. At the same time, US fuel inventories remain well-supplied\u2014gasoline and diesel stocks are both comfortable\u2014which prevents margins from being squeezed by oversupply at the downstream end.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 253,
-    "inputTokens": 233117,
-    "outputTokens": 54389,
-    "estimatedCostUsd": 0.505062,
-    "lastCallHour": "2026-12-29T18"
+    "callsThisMonth": 254,
+    "inputTokens": 233939,
+    "outputTokens": 54600,
+    "estimatedCostUsd": 0.506939,
+    "lastCallHour": "2026-12-29T19"
   }
 }
