@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-29T21:02:05.683229+00:00",
-  "text": "ConocoPhillips gained 1.4% today, continuing a strong two-week rally that has pushed the stock up 11% since late December. The gains track closely with oil prices, which have climbed as tensions around Iran's nuclear program and the Strait of Hormuz have escalated\u2014a critical chokepoint through which roughly one-third of global seaborne oil passes. With the U.S. asserting control over the region and Iran resisting international oversight, investors are pricing in continued risk to global oil supply, which supports higher crude prices and boosts the profits of producers like ConocoPhillips.\n\nThe stock's recent momentum reflects how directly oil companies move with crude itself; U.S. oil is currently trading at $86.64 per barrel while global crude sits at $93.05, and that price floor is now benefiting the company's production and refining outlook. This tighter, pricier market environment is a tailwind that extends beyond today's move.",
+  "fetchedAt": "2026-12-30T01:12:52.994274+00:00",
+  "text": "ConocoPhillips rose 1.4% today, continuing a sharp rally that's gained 11% over the past two weeks. The move aligns with escalating tension around the Strait of Hormuz, where dozens of vessels have been attacked since mid-December and Iran is resisting direct talks with the U.S. \u2014 these geopolitical risks typically push oil prices higher as traders worry about potential supply disruptions from one of the world's largest oil-producing regions. The company, as a major oil producer, benefits when crude prices rise because it sells more barrels at higher prices.\n\nThe broader context is that U.S. oil is currently trading around $86.64 per barrel while global oil sits at $93.05 \u2014 a gap that reflects some of that geopolitical premium already priced in. With tensions around Hormuz still unresolved and no clear de-escalation on the horizon, the upward pressure on oil prices and energy stocks like this one is likely to persist as long as supply-chain concerns remain.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 256,
-    "inputTokens": 218015,
-    "outputTokens": 54025,
-    "estimatedCostUsd": 0.48814,
-    "lastCallHour": "2026-12-29T21"
+    "callsThisMonth": 257,
+    "inputTokens": 218771,
+    "outputTokens": 54250,
+    "estimatedCostUsd": 0.490021,
+    "lastCallHour": "2026-12-30T01"
   }
 }

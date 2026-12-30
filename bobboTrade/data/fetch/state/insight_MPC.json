@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-29T21:02:32.831324+00:00",
-  "text": "Marathon Petroleum jumped 3.1% today, adding to a 9.4% gain over the past two weeks. The move follows geopolitical tension around the Strait of Hormuz, where dozens of vessels have been attacked since mid-December\u2014a critical chokepoint for global oil shipping. With refineries running at 98.2% capacity (near maximum), tighter crude supplies and higher oil prices benefit refiners like Marathon, which profit when they can process cheap crude into more valuable fuels and sell into a constrained market.\n\nThe broader backdrop reinforces this. World oil prices have climbed to $93 per barrel while US domestic oil sits at $86.50, widening the profit margin refiners capture when they buy cheaper domestic crude and sell refined products into global markets. Supply concerns from Middle Eastern tensions, combined with high refinery utilization and relatively low storage levels, create an environment where refiners can sustain strong margins.",
+  "fetchedAt": "2026-12-30T01:14:08.655212+00:00",
+  "text": "The stock jumped 3.1% today, capping a 9.4% rally over the past two weeks. The concrete driver here is tightening global oil supplies: U.S. oil prices have climbed to $86.64 per barrel, and more importantly, the geopolitical tension around the Strait of Hormuz\u2014where dozens of vessels were attacked in mid-December and where Iran is now openly questioning talks with Washington\u2014creates real risk that oil shipments could be disrupted. Refineries are running at 98.2% capacity, so any supply squeeze directly translates to margin pressure and urgency for producers and refiners like this company.\n\nThe broader context is that crude prices are up sharply while refinery utilization is at peak levels, which is the scenario refiners profit from\u2014they buy crude and sell finished products (gasoline, diesel) into a tighter market. Combined with gasoline and diesel inventories remaining relatively low, the company sits in a favorable near-term environment for processing margins, though that advantage depends on the geopolitical risk staying elevated or worsening without escalating into actual supply loss.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 256,
-    "inputTokens": 235583,
-    "outputTokens": 54987,
-    "estimatedCostUsd": 0.510518,
-    "lastCallHour": "2026-12-29T21"
+    "callsThisMonth": 257,
+    "inputTokens": 236407,
+    "outputTokens": 55231,
+    "estimatedCostUsd": 0.512562,
+    "lastCallHour": "2026-12-30T01"
   }
 }
