@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-30T16:03:36.051524+00:00",
-  "text": "Marathon's stock edged down slightly today after climbing nearly 12% over the past two weeks, with the small decline coming as oil prices have retreated from their recent highs. Yesterday's jump to $376.57 appears to have been driven by geopolitical tension in the Persian Gulf\u2014Trump's statement about U.S. control of the Hormuz Strait signaled reduced supply risk, while U.S. oil prices have held relatively stable around $86 per barrel. Today's pullback of less than 0.3% suggests mild profit-taking after that rally, with no major fresh catalyst visible in the data.\n\nThe timing matters: refineries are running at 98.2% capacity, near maximum utilization, which means Marathon benefits when crude flows smoothly and geopolitical risk premiums are priced into oil. The recent leadership change and Iran's escalating nuclear posture created uncertainty over the past month, but yesterday's U.S. assertion of control over Hormuz\u2014a critical chokepoint for Middle Eastern oil exports\u2014apparently convinced investors the supply chain would remain secure, lifting the entire refining sector higher. Today's modest retreat is consistent with normal consolidation after such a sharp two-day gain.",
+  "fetchedAt": "2026-12-30T17:04:48.882120+00:00",
+  "text": "Marathon Petroleum fell slightly today after jumping nearly 3% yesterday, with the stock essentially flat over the past two trading sessions. The modest decline follows yesterday's sharp gains, which may have reflected relief that geopolitical tensions around the Strait of Hormuz\u2014where dozens of vessels were attacked earlier in December and Iran continues to escalate nuclear activities\u2014haven't disrupted global oil supply enough to crater prices. US crude is holding at $86.64 per barrel, and US refineries are running at 98.2% capacity, keeping conditions stable for a major refiner.\n\nThe two-week surge of nearly 12% has tracked broader strength in oil refining: refineries are operating at near-maximum levels with moderate inventory levels across crude, gasoline, and diesel, all supporting healthy margins for processors like Marathon. After yesterday's jump, today's small pullback looks like profit-taking rather than a shift in underlying conditions.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 262,
-    "inputTokens": 240527,
-    "outputTokens": 56322,
-    "estimatedCostUsd": 0.522137,
-    "lastCallHour": "2026-12-30T16"
+    "callsThisMonth": 263,
+    "inputTokens": 241384,
+    "outputTokens": 56519,
+    "estimatedCostUsd": 0.523979,
+    "lastCallHour": "2026-12-30T17"
   }
 }
