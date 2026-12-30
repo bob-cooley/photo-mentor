@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-30T20:02:50.369107+00:00",
-  "text": "Marathon Petroleum fell slightly today, giving back a small portion of yesterday's sharp 3% gain. The stock had jumped significantly on December 29th, likely driven by the geopolitical backdrop around the Strait of Hormuz \u2014 a critical chokepoint for global oil supplies where tensions have spiked over recent weeks with vessel attacks and standoffs between Iran and the U.S. Today's modest decline appears to be profit-taking after that rally rather than a response to new negative news.\n\nThe broader refining environment remains supportive for a company like Marathon: U.S. refineries are running at 97.3% capacity, oil storage is moderate at 691.6 million barrels, and the two-week gain of 11.5% reflects the market's recognition that geopolitical disruption in the Middle East can tighten global oil supplies and boost refiner margins. However, U.S. crude prices (around $81/barrel) remain well below world prices (around $88/barrel), which typically limits upside for domestic refiners competing in a global market.",
+  "fetchedAt": "2026-12-30T21:05:10.587993+00:00",
+  "text": "Marathon's stock ticked down today by just 0.11%, a minor move that comes after a sharp 12% run-up over the past two weeks. The decline appears to be consolidation rather than a reaction to any new driver \u2014 refineries are running at a robust 97.3%, crude inventories remain elevated at 684 million barrels, and crude prices (US at $80.90/barrel) have held relatively steady. With the stock up nearly $10 since late December and no major company-specific news today, this small pullback is consistent with profit-taking after a strong rally.\n\nThe bigger context is that geopolitical tension around Middle Eastern oil supplies has tightened considerably in the past few days \u2014 Trump's statements about U.S. control of the Strait of Hormuz and ongoing friction with Iran over nuclear activities have raised the premium on crude and lifted refinery stocks generally. That tailwind helped drive the two-week gain, though today's market was focused elsewhere (CNBC noted big moves in tech names like Palo Alto and GE Vernova).",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 266,
-    "inputTokens": 244087,
-    "outputTokens": 57108,
-    "estimatedCostUsd": 0.529627,
-    "lastCallHour": "2026-12-30T20"
+    "callsThisMonth": 267,
+    "inputTokens": 244988,
+    "outputTokens": 57343,
+    "estimatedCostUsd": 0.531703,
+    "lastCallHour": "2026-12-30T21"
   }
 }

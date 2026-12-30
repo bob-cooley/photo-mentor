@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-30T20:01:58.783803+00:00",
-  "text": "ConocoPhillips fell slightly today, giving back a small fraction of yesterday's sharp 1.4% jump\u2014though the stock is still up nearly 13% over the past two weeks. The modest decline came as oil prices softened slightly, with US crude dropping to $80.90 per barrel today from higher levels earlier in the week. After a strong run fueled by geopolitical tension around the Strait of Hormuz and Iran's nuclear activities, a minor pullback in energy prices was enough to trim today's gains.\n\nThe bigger picture is that oil majors like ConocoPhillips have been riding a wave of Middle East risk premium into the year-end. Tensions over the Strait of Hormuz\u2014where dozens of vessels were attacked this month and where the Trump administration claims strategic control\u2014have kept crude prices elevated and the sector bid up. Even a small price slip doesn't erase that underlying support, which is why the two-week gain remains substantial despite today's small move down.",
+  "fetchedAt": "2026-12-30T21:03:29.949327+00:00",
+  "text": "ConocoPhillips fell slightly today after a strong two-week run, retreating less than 1% to $138.38. The stock had surged 12.5% over the past two weeks riding a wave of oil-price strength\u2014US crude climbed from around $74 to $80.90 per barrel in that stretch\u2014but today's modest pullback reflects profit-taking after that sharp rally and suggests some hesitation as markets digest recent geopolitical moves.\n\nThe broader backdrop remains unsettled. Tensions around the Strait of Hormuz have escalated, with Iran questioning U.S. commitment to talks and Trump asserting American control over the chokepoint through which roughly one-third of global seaborne oil flows. While such geopolitical risk typically props up oil prices by signaling potential supply disruptions, today's small decline suggests traders may be pausing to reassess whether the spike already priced in the worst-case scenarios, or whether year-end position squaring is creating temporary weakness after the holiday.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 266,
-    "inputTokens": 225870,
-    "outputTokens": 56077,
-    "estimatedCostUsd": 0.506255,
-    "lastCallHour": "2026-12-30T20"
+    "callsThisMonth": 267,
+    "inputTokens": 226710,
+    "outputTokens": 56302,
+    "estimatedCostUsd": 0.50822,
+    "lastCallHour": "2026-12-30T21"
   }
 }
