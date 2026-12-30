@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-30T21:03:29.949327+00:00",
-  "text": "ConocoPhillips fell slightly today after a strong two-week run, retreating less than 1% to $138.38. The stock had surged 12.5% over the past two weeks riding a wave of oil-price strength\u2014US crude climbed from around $74 to $80.90 per barrel in that stretch\u2014but today's modest pullback reflects profit-taking after that sharp rally and suggests some hesitation as markets digest recent geopolitical moves.\n\nThe broader backdrop remains unsettled. Tensions around the Strait of Hormuz have escalated, with Iran questioning U.S. commitment to talks and Trump asserting American control over the chokepoint through which roughly one-third of global seaborne oil flows. While such geopolitical risk typically props up oil prices by signaling potential supply disruptions, today's small decline suggests traders may be pausing to reassess whether the spike already priced in the worst-case scenarios, or whether year-end position squaring is creating temporary weakness after the holiday.",
+  "fetchedAt": "2026-12-30T22:42:34.713196+00:00",
+  "text": "ConocoPhillips fell 0.85% today to $138.38, giving back a small fraction of its strong two-week rally that saw the stock climb 12.5%. The pullback came as oil prices drifted lower \u2014 US crude settled at $80.90 a barrel, down from the $139.56 close yesterday \u2014 suggesting some profit-taking after the sharp week-long run-up. The stock had surged on geopolitical risk premiums tied to Middle East tensions, particularly around the Strait of Hormuz where dozens of vessels were attacked in mid-December and ongoing US-Iran friction over nuclear activities and regional control.\n\nToday's modest decline reflects the typical volatility when risk premiums deflate slightly. With oil prices off their recent highs but still elevated by historical standards, and tensions in the Persian Gulf unresolved, the fundamental backdrop that drove the rally remains in place \u2014 it was simply time for a breather after such a sharp move higher.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 267,
-    "inputTokens": 226710,
-    "outputTokens": 56302,
-    "estimatedCostUsd": 0.50822,
-    "lastCallHour": "2026-12-30T21"
+    "callsThisMonth": 268,
+    "inputTokens": 227550,
+    "outputTokens": 56515,
+    "estimatedCostUsd": 0.510125,
+    "lastCallHour": "2026-12-30T22"
   }
 }
