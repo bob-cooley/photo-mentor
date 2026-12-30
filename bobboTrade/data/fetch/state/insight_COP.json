@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-30T18:01:59.063567+00:00",
-  "text": "ConocoPhillips fell slightly today, losing about 0.3% to close at $139.14, despite sitting near a two-week high. The stock has surged 13% over the past two weeks on the back of rising oil prices\u2014US crude climbed to $86.64 per barrel and global Brent crude to $93.05\u2014which typically lifts the profit outlook for major oil producers. Today's small pullback appears to be consolidation after that strong run rather than a reaction to any new negative development.\n\nGeopolitical tensions around Iran and the Strait of Hormuz, a critical chokepoint for global oil shipments, have likely supported prices and the stock over this period. Trump's statements about US control of Hormuz and ongoing friction with Iran create uncertainty about supply disruptions, which keeps crude prices elevated and benefits large integrated oil companies like ConocoPhillips.",
+  "fetchedAt": "2026-12-30T19:02:15.129864+00:00",
+  "text": "ConocoPhillips fell slightly today as oil prices retreated after a strong two-week rally. US crude dropped to $80.90 per barrel, down from the highs that fueled the stock's 12.85% gain since late December. The small decline\u2014less than half a percent\u2014reflects profit-taking after the sharp recent climb rather than any new negative catalyst.\n\nThe underlying driver of the recent strength has been geopolitical tension in the Middle East: Trump administration rhetoric about controlling the Strait of Hormuz and escalating nuclear tensions with Iran have kept oil markets supported at elevated levels. That tension remains unresolved, which is why today's pullback appears minor; investors are still pricing in supply risk from potential disruptions to one of the world's critical oil chokepoints.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 264,
-    "inputTokens": 224190,
-    "outputTokens": 55688,
-    "estimatedCostUsd": 0.50263,
-    "lastCallHour": "2026-12-30T18"
+    "callsThisMonth": 265,
+    "inputTokens": 225030,
+    "outputTokens": 55859,
+    "estimatedCostUsd": 0.504325,
+    "lastCallHour": "2026-12-30T19"
   }
 }
