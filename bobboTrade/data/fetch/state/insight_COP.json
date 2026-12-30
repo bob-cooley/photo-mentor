@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-30T15:02:16.142241+00:00",
-  "text": "ConocoPhillips fell slightly today after climbing nearly 13% over the past two weeks on oil-price strength and Middle East tensions. The small decline came as the stock pulled back from yesterday's high of $139.56\u2014a typical consolidation after a sharp run-up. US crude oil stayed near $86 per barrel today, stable but not rising further, which removed the tailwind that had pushed the stock higher through late December.\n\nThe bigger story is the two-week surge itself, which tracks closely with escalating tensions around the Strait of Hormuz. Reports of vessel attacks in mid-December and Trump's recent assertion of \"total control\" over the strait, combined with Iran's hardening stance on nuclear activities, have kept energy markets on edge\u2014making oil companies like ConocoPhillips attractive to investors hedging against supply disruption risk. Oil prices remain well above lows from earlier in the year, underpinning the sector's strength.",
+  "fetchedAt": "2026-12-30T16:02:03.066803+00:00",
+  "text": "ConocoPhillips fell slightly today despite a strong two-week rally that saw the stock climb 13.4%. The tiny decline came as oil prices held steady\u2014US crude at $86.64 per barrel and global oil at $93.05\u2014after surging over the past two weeks on geopolitical risk. That risk stems from escalating tensions around the Strait of Hormuz, where dozens of vessels have been attacked since mid-December and the Trump administration has asserted control, while Iran signals it's strengthening its nuclear capabilities rather than pursuing peace talks.\n\nThe stock's solid gains over the past two weeks reflect the broader market repricing of oil and energy stocks upward due to the Hormuz shipping disruptions and Iran's hardening stance. With a $6.26 spread between US and world oil prices, there's volatility baked into the global energy picture\u2014the kind of uncertainty that typically lifts major oil producers' valuations when supply feels less secure.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 261,
-    "inputTokens": 221796,
-    "outputTokens": 55088,
-    "estimatedCostUsd": 0.497236,
-    "lastCallHour": "2026-12-30T15"
+    "callsThisMonth": 262,
+    "inputTokens": 222553,
+    "outputTokens": 55299,
+    "estimatedCostUsd": 0.499048,
+    "lastCallHour": "2026-12-30T16"
   }
 }

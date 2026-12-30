@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-30T15:05:20.306741+00:00",
-  "text": "Marathon Petroleum dropped slightly today despite a strong two-week rally, as geopolitical risk around the Strait of Hormuz\u2014a critical chokepoint for global oil shipments\u2014remains in the headlines without escalating further. The stock jumped nearly 12% over the past two weeks partly on the back of tighter crude supplies and elevated oil prices, but today's modest decline suggests investors are taking some profits after that run, especially with no major new catalyst beyond ongoing regional tensions.\n\nUS refineries are running at 98.2% capacity with relatively low crude inventories, which typically supports margins for refiners like Marathon Petroleum. However, with Hormuz concerns having been priced in over the past week and no fresh company-specific news today, the small pullback appears to be consolidation rather than a shift in the underlying bullish setup for the refining sector.",
+  "fetchedAt": "2026-12-30T16:03:36.051524+00:00",
+  "text": "Marathon's stock edged down slightly today after climbing nearly 12% over the past two weeks, with the small decline coming as oil prices have retreated from their recent highs. Yesterday's jump to $376.57 appears to have been driven by geopolitical tension in the Persian Gulf\u2014Trump's statement about U.S. control of the Hormuz Strait signaled reduced supply risk, while U.S. oil prices have held relatively stable around $86 per barrel. Today's pullback of less than 0.3% suggests mild profit-taking after that rally, with no major fresh catalyst visible in the data.\n\nThe timing matters: refineries are running at 98.2% capacity, near maximum utilization, which means Marathon benefits when crude flows smoothly and geopolitical risk premiums are priced into oil. The recent leadership change and Iran's escalating nuclear posture created uncertainty over the past month, but yesterday's U.S. assertion of control over Hormuz\u2014a critical chokepoint for Middle Eastern oil exports\u2014apparently convinced investors the supply chain would remain secure, lifting the entire refining sector higher. Today's modest retreat is consistent with normal consolidation after such a sharp two-day gain.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 261,
-    "inputTokens": 239703,
-    "outputTokens": 56061,
-    "estimatedCostUsd": 0.520008,
-    "lastCallHour": "2026-12-30T15"
+    "callsThisMonth": 262,
+    "inputTokens": 240527,
+    "outputTokens": 56322,
+    "estimatedCostUsd": 0.522137,
+    "lastCallHour": "2026-12-30T16"
   }
 }
