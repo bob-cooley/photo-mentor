@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-30T01:14:08.655212+00:00",
-  "text": "The stock jumped 3.1% today, capping a 9.4% rally over the past two weeks. The concrete driver here is tightening global oil supplies: U.S. oil prices have climbed to $86.64 per barrel, and more importantly, the geopolitical tension around the Strait of Hormuz\u2014where dozens of vessels were attacked in mid-December and where Iran is now openly questioning talks with Washington\u2014creates real risk that oil shipments could be disrupted. Refineries are running at 98.2% capacity, so any supply squeeze directly translates to margin pressure and urgency for producers and refiners like this company.\n\nThe broader context is that crude prices are up sharply while refinery utilization is at peak levels, which is the scenario refiners profit from\u2014they buy crude and sell finished products (gasoline, diesel) into a tighter market. Combined with gasoline and diesel inventories remaining relatively low, the company sits in a favorable near-term environment for processing margins, though that advantage depends on the geopolitical risk staying elevated or worsening without escalating into actual supply loss.",
+  "fetchedAt": "2026-12-30T09:01:57.448363+00:00",
+  "text": "The stock jumped 3.1% today as oil prices and refinery utilization hit levels that benefit refiners like Marathon. US crude is trading at $86.64 a barrel while refineries nationwide are running at 98.2% capacity\u2014near maximum\u2014which means strong demand for refined products (gasoline, diesel) and healthy margins on turning crude into fuel. The recent jump also caps a broader 9.4% two-week rally, suggesting investors are positioning for sustained strength in the refining sector.\n\nThe geopolitical backdrop adds tailwind: tensions around Iran and the Strait of Hormuz, where dozens of vessels were attacked in mid-December, have kept oil prices elevated and global supply concerns live. For a refiner, higher crude prices paired with full-throttle refinery runs typically mean fatter profit margins, which is likely driving the recent move.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 257,
-    "inputTokens": 236407,
-    "outputTokens": 55231,
-    "estimatedCostUsd": 0.512562,
-    "lastCallHour": "2026-12-30T01"
+    "callsThisMonth": 258,
+    "inputTokens": 237231,
+    "outputTokens": 55417,
+    "estimatedCostUsd": 0.514316,
+    "lastCallHour": "2026-12-30T09"
   }
 }
