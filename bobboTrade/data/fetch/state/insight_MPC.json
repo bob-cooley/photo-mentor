@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-30T13:07:25.507350+00:00",
-  "text": "MPC jumped 3.1% today, following a broader rally over the past week that has pushed the stock up 9.4%. The biggest driver appears to be escalating geopolitical tension around the Strait of Hormuz\u2014Trump's statement today that the U.S. has \"total control\" of the waterway, combined with ongoing vessel attacks and Iran's hardening stance on nuclear talks, signals risk to one of the world's most critical oil chokepoints. For a refiner like Marathon, this uncertainty typically pushes crude oil prices higher (the price gap between U.S. and global oil widened to $6.41 per barrel today), which can improve refining margins when refineries are running at near-capacity like they are now at 98.2%.\n\nThe timing also matters: refineries are running flat-out with low fuel inventories across the board (gasoline and diesel storage both below historical norms), which means any supply disruption or price spike has an outsized impact on what refiners can earn from each barrel they process. The stock's 9.4% move in two weeks suggests the market has been pricing in growing Hormuz risk incrementally as news has developed.",
+  "fetchedAt": "2026-12-30T14:03:24.753195+00:00",
+  "text": "Marathon Petroleum surged 3.1% today, extending a nearly 9.4% gain over two weeks. The move coincides with heightened geopolitical tension around the Strait of Hormuz, where dozens of vessels have been attacked since mid-December. Oil refiners benefit when crude prices rise and supply routes face disruption risk \u2014 both conditions are present now, with US oil at $86.64 and world oil at $93.05 per barrel. The company's refineries are also running at near-peak capacity (98.2%), meaning they can convert more of that higher-priced crude into products to sell.\n\nThe broader refining environment has tightened considerably: gasoline and diesel stockpiles are relatively lean for this time of year, so any supply disruption or demand spike would pressure inventories lower and support refined product margins \u2014 the spread between crude in and products out that determines refinery profitability.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 259,
-    "inputTokens": 238055,
-    "outputTokens": 55675,
-    "estimatedCostUsd": 0.51643,
-    "lastCallHour": "2026-12-30T13"
+    "callsThisMonth": 260,
+    "inputTokens": 238879,
+    "outputTokens": 55876,
+    "estimatedCostUsd": 0.518259,
+    "lastCallHour": "2026-12-30T14"
   }
 }
