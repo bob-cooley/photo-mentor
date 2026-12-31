@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-31T11:58:56.993815+00:00",
-  "text": "Marathon Petroleum stock fell slightly today despite oil prices jumping 6% on reports that President Trump is considering major new strikes on Iran. The refining sector typically benefits when crude prices rise\u2014higher oil costs can translate to better profit margins for refiners when they convert that oil into gasoline and diesel\u2014yet MPC was essentially flat. This mild disconnect suggests the market may be pricing in some uncertainty about how geopolitical escalation plays out for refiner economics over the near term.\n\nThe stock is still up 12% over two weeks, riding along with the broader energy rally that has included the crude surge. U.S. refineries are running at 98.2% capacity, near their practical ceiling, which means Marathon has limited room to ramp up production to capitalize on higher oil prices\u2014a constraint that may be weighing on investor enthusiasm even as crude costs climb.",
+  "fetchedAt": "2026-12-31T13:02:56.142781+00:00",
+  "text": "Marathon Petroleum stock barely budged today, falling just 0.12%, despite oil prices jumping 6% on news that President Trump is considering major new strikes on Iran. The stock's flat performance is puzzling given that refiners typically benefit when crude prices rise\u2014higher oil prices don't immediately hurt refining profits if they can pass costs to customers. The company rode a strong two-week rally of 12%, so today's pause after yesterday's near-$377 close may simply reflect profit-taking rather than any new negative development.\n\nThe broader context here is geopolitical tension around Iran, which has been building over days with Trump's statements about controlling the Strait of Hormuz and reports of vessel attacks in the region. Refineries are running at 97.3% capacity with healthy product inventories, so the operational backdrop remains solid\u2014the stock's restrained response today likely reflects that investors are waiting to see whether these threats materialize into actual supply disruptions before betting further on crude price strength.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 270,
-    "inputTokens": 247725,
-    "outputTokens": 57942,
-    "estimatedCostUsd": 0.537435,
-    "lastCallHour": "2026-12-31T11"
+    "callsThisMonth": 271,
+    "inputTokens": 248658,
+    "outputTokens": 58156,
+    "estimatedCostUsd": 0.539438,
+    "lastCallHour": "2026-12-31T13"
   }
 }

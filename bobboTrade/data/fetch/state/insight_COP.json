@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-31T11:56:41.469671+00:00",
-  "text": "ConocoPhillips fell 0.84% today to $138.39, giving back a small portion of its strong two-week rally but remaining up 12.5% over that span. The pullback came as oil prices cooled slightly\u2014U.S. crude dropped to $86.64 per barrel\u2014after surging 6% on the last trading day of the year on reports that Trump was considering new military strikes on Iran. That geopolitical premium has now partially faded, taking energy stocks with it.\n\nThe bigger picture is that ConocoPhillips has benefited enormously from the year-end spike in crude prices driven by Middle East tensions and uncertainty around Iranian oil supplies. With Brent crude at $93 and U.S. crude at $86, oil explorers and producers like ConocoPhillips see higher realized prices for the barrels they pump\u2014the core driver of their earnings. Today's modest dip reflects profit-taking after such a strong run rather than any fundamental shift in the company's business.",
+  "fetchedAt": "2026-12-31T13:02:16.107630+00:00",
+  "text": "ConocoPhillips fell 0.84% today after gaining strongly over the past two weeks, as oil prices pulled back slightly from yesterday's spike. Yesterday crude jumped 6% on reports that Trump was considering major strikes on Iran\u2014a geopolitical risk premium that briefly lifted energy stocks. Today's small decline reflects some of that enthusiasm cooling, though oil prices remain elevated: US crude is at $80.90 per barrel, well above where it started the year, and global Brent is at $88.09.\n\nThe bigger picture is that energy stocks have been riding a wave of geopolitical tension around Iran and the Persian Gulf. Attacks on vessels in the Strait of Hormuz, escalating rhetoric from Trump, and uncertainty about supply all pushed crude higher and lifted refiner and producer valuations over the past fortnight. Even a modest daily pullback doesn't erase the fact that the company is up 12% in two weeks\u2014it's just the normal chop on top of a strong underlying trend.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 270,
-    "inputTokens": 229261,
-    "outputTokens": 56962,
-    "estimatedCostUsd": 0.514071,
-    "lastCallHour": "2026-12-31T11"
+    "callsThisMonth": 271,
+    "inputTokens": 230132,
+    "outputTokens": 57181,
+    "estimatedCostUsd": 0.516037,
+    "lastCallHour": "2026-12-31T13"
   }
 }
