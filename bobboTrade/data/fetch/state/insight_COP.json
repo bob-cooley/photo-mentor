@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-31T20:01:57.519724+00:00",
-  "text": "ConocoPhillips rose 0.6% today to close at $139.19, capping a strong two-week rally of nearly 13%. The move comes after oil prices jumped 6% on New Year's Eve following reports that President Trump is considering major strikes on Iran \u2014 a significant geopolitical risk that typically pushes up crude prices and benefits large oil producers like ConocoPhillips. Additionally, Houthi naval mine deployments in the Red Sea's strategic oil shipping lanes have added to supply-chain concerns, further supporting energy prices.\n\nThe rally reflects a broader shift in energy sentiment heading into 2027, with geopolitical tensions and tighter supply narratives offsetting recent headwinds in the sector. Oil majors have benefited as market focus has moved away from renewable energy concerns and back toward traditional energy security.",
+  "fetchedAt": "2026-12-31T21:01:52.838279+00:00",
+  "text": "ConocoPhillips rose 0.64% today as oil prices strengthened on year-end geopolitical tensions. Brent crude finished 2026 near $88 per barrel, posting its biggest annual gain in five years, driven by concerns over potential Trump administration strikes on Iran and Houthi naval mines disrupting tanker traffic through the Red Sea. For an oil producer like ConocoPhillips, higher crude prices directly improve profit margins on barrels sold.\n\nThe stock's 12.7% jump over two weeks reflects the broader rally in energy as 2026 closed with multiple supply-risk stories in play. Oil markets tend to price in these geopolitical risks immediately, and energy stocks ride that momentum higher.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 278,
-    "inputTokens": 236255,
-    "outputTokens": 58656,
-    "estimatedCostUsd": 0.529535,
-    "lastCallHour": "2026-12-31T20"
+    "callsThisMonth": 279,
+    "inputTokens": 237121,
+    "outputTokens": 58817,
+    "estimatedCostUsd": 0.531206,
+    "lastCallHour": "2026-12-31T21"
   }
 }
