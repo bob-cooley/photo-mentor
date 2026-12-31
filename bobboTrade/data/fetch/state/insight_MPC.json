@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-31T15:02:22.950180+00:00",
-  "text": "Marathon Petroleum stock jumped 1.8% today, closing out a strong two-week rally of 12.4%. The move follows a 6% surge in oil prices on New Year's Eve after reports that President Trump is considering major new strikes on Iran\u2014a geopolitical shock that rippled through energy markets. Crude prices rising from roughly $74 a barrel two weeks ago to nearly $81 today directly benefit refiners like Marathon, which process crude into gasoline and diesel; higher crude costs translate to wider profit margins on refined products when demand holds.\n\nThe rally also reflects tightening global energy supplies: U.S. refineries are running at 97.3% capacity (near maximum), and oil storage has tightened to 684 million barrels. With Iranian tensions escalating and Trump signaling potential military action, the market is pricing in supply disruption risk, which props up crude prices and bolsters refiner economics.",
+  "fetchedAt": "2026-12-31T16:02:36.035297+00:00",
+  "text": "The stock rose 1.5% today, capping a remarkable two-week rally of 12% that accelerated sharply over the past three trading days. The timing tracks directly with oil prices\u2014crude jumped 6% on the last trading day of the year after reports that Trump was considering major new strikes on Iran, a potential disruption to global oil supplies. Refineries are running at 97.3% capacity, near maximum utilization, which means higher crude prices flow through to stronger margins for refiners like Marathon.\n\nThe broader backdrop makes the move stick: weeks of geopolitical tension around Iran, the Strait of Hormuz, and U.S. policy have kept oil markets on edge, with Brent crude headed for its biggest annual gain in five years. A refiner's profitability hinges partly on the difference between crude costs and refined product prices; when crude spikes on supply-disruption fears while refineries are already maxed out, that spread can widen sharply in the refiner's favor.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 273,
-    "inputTokens": 250522,
-    "outputTokens": 58554,
-    "estimatedCostUsd": 0.543292,
-    "lastCallHour": "2026-12-31T15"
+    "callsThisMonth": 274,
+    "inputTokens": 251453,
+    "outputTokens": 58775,
+    "estimatedCostUsd": 0.545328,
+    "lastCallHour": "2026-12-31T16"
   }
 }

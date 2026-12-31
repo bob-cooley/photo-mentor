@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-31T15:01:54.675216+00:00",
-  "text": "ConocoPhillips rose slightly today, capping a strong two-week rally that tracks closely with surging oil prices. Crude jumped 6% on December 31st alone after reports that Trump was weighing major new strikes on Iran\u2014a geopolitical risk that tends to push oil higher as traders worry about potential supply disruptions from the world's fourth-largest oil producer. The stock has gained 12.4% over two weeks as global oil prices (Brent) climbed from around $82 to $88 per barrel, lifting the earnings outlook for a major oil producer.\n\nThe rally reflects a broader pattern: rising geopolitical tension in the Middle East\u2014with escalating rhetoric over Iran's nuclear program, attacks on vessels near the Strait of Hormuz, and Trump administration pressure on Iranian and Venezuelan oil supplies\u2014has tightened the global oil market and rewarded companies that pump crude. For a major integrated oil company like this one, higher oil prices directly improve cash flow and profitability.",
+  "fetchedAt": "2026-12-31T16:02:10.335061+00:00",
+  "text": "ConocoPhillips rose 0.77% today, extending a two-week rally of nearly 13%. The driver is straightforward: oil prices jumped 6% on December 31st after reports that President Trump is considering major new strikes on Iran. Crude futures (both US WTI at $80.90 and global Brent at $88.09) moved higher on geopolitical risk, and energy stocks like ConocoPhillips rally when oil prices rise because higher crude prices improve their production economics and profitability.\n\nThis fits into a broader streak of Iran-related tension over the past week\u2014from December 27th through December 31st, there were reports of Iranian nuclear escalation, attacks on shipping near the Strait of Hormuz, and Trump's statements about US control of that crucial chokepoint. Each piece of geopolitical friction has pushed oil prices up, and ConocoPhillips has tracked that move upward consistently across the two-week period.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 273,
-    "inputTokens": 231873,
-    "outputTokens": 57623,
-    "estimatedCostUsd": 0.519988,
-    "lastCallHour": "2026-12-31T15"
+    "callsThisMonth": 274,
+    "inputTokens": 232743,
+    "outputTokens": 57840,
+    "estimatedCostUsd": 0.521943,
+    "lastCallHour": "2026-12-31T16"
   }
 }
