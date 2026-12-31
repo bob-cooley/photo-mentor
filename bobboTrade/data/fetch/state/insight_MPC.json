@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-31T13:02:56.142781+00:00",
-  "text": "Marathon Petroleum stock barely budged today, falling just 0.12%, despite oil prices jumping 6% on news that President Trump is considering major new strikes on Iran. The stock's flat performance is puzzling given that refiners typically benefit when crude prices rise\u2014higher oil prices don't immediately hurt refining profits if they can pass costs to customers. The company rode a strong two-week rally of 12%, so today's pause after yesterday's near-$377 close may simply reflect profit-taking rather than any new negative development.\n\nThe broader context here is geopolitical tension around Iran, which has been building over days with Trump's statements about controlling the Strait of Hormuz and reports of vessel attacks in the region. Refineries are running at 97.3% capacity with healthy product inventories, so the operational backdrop remains solid\u2014the stock's restrained response today likely reflects that investors are waiting to see whether these threats materialize into actual supply disruptions before betting further on crude price strength.",
+  "fetchedAt": "2026-12-31T14:02:27.325002+00:00",
+  "text": "Marathon Petroleum stock barely moved today, closing down just 0.1%, even as crude oil prices spiked 6% following reports that President Trump is considering major new military strikes on Iran. The jump in oil prices\u2014driven by geopolitical risk around a critical shipping chokepoint\u2014would normally lift refiner stocks, since higher crude costs are more than offset by the ability to sell refined products at premium prices during supply disruptions. That the stock remained essentially flat suggests the market is pricing in uncertainty about whether this geopolitical escalation will actually materialize.\n\nThe stock is still up sharply over the past two weeks (12.18%), a run that coincides with rising oil prices and extremely high refinery utilization at 97.3%, which both support strong refining margins. Today's lack of movement appears to be consolidation after a strong rally rather than a reversal of the recent positive momentum for the sector.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 271,
-    "inputTokens": 248658,
-    "outputTokens": 58156,
-    "estimatedCostUsd": 0.539438,
-    "lastCallHour": "2026-12-31T13"
+    "callsThisMonth": 272,
+    "inputTokens": 249591,
+    "outputTokens": 58352,
+    "estimatedCostUsd": 0.541351,
+    "lastCallHour": "2026-12-31T14"
   }
 }
