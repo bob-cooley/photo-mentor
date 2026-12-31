@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-31T14:02:27.325002+00:00",
-  "text": "Marathon Petroleum stock barely moved today, closing down just 0.1%, even as crude oil prices spiked 6% following reports that President Trump is considering major new military strikes on Iran. The jump in oil prices\u2014driven by geopolitical risk around a critical shipping chokepoint\u2014would normally lift refiner stocks, since higher crude costs are more than offset by the ability to sell refined products at premium prices during supply disruptions. That the stock remained essentially flat suggests the market is pricing in uncertainty about whether this geopolitical escalation will actually materialize.\n\nThe stock is still up sharply over the past two weeks (12.18%), a run that coincides with rising oil prices and extremely high refinery utilization at 97.3%, which both support strong refining margins. Today's lack of movement appears to be consolidation after a strong rally rather than a reversal of the recent positive momentum for the sector.",
+  "fetchedAt": "2026-12-31T15:02:22.950180+00:00",
+  "text": "Marathon Petroleum stock jumped 1.8% today, closing out a strong two-week rally of 12.4%. The move follows a 6% surge in oil prices on New Year's Eve after reports that President Trump is considering major new strikes on Iran\u2014a geopolitical shock that rippled through energy markets. Crude prices rising from roughly $74 a barrel two weeks ago to nearly $81 today directly benefit refiners like Marathon, which process crude into gasoline and diesel; higher crude costs translate to wider profit margins on refined products when demand holds.\n\nThe rally also reflects tightening global energy supplies: U.S. refineries are running at 97.3% capacity (near maximum), and oil storage has tightened to 684 million barrels. With Iranian tensions escalating and Trump signaling potential military action, the market is pricing in supply disruption risk, which props up crude prices and bolsters refiner economics.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 272,
-    "inputTokens": 249591,
-    "outputTokens": 58352,
-    "estimatedCostUsd": 0.541351,
-    "lastCallHour": "2026-12-31T14"
+    "callsThisMonth": 273,
+    "inputTokens": 250522,
+    "outputTokens": 58554,
+    "estimatedCostUsd": 0.543292,
+    "lastCallHour": "2026-12-31T15"
   }
 }

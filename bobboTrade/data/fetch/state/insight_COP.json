@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-31T14:02:01.573956+00:00",
-  "text": "ConocoPhillips fell 0.84% today, breaking a strong four-day rally that had pushed the stock up 1.3% from the year-end close of $136.24. The pullback came despite oil prices jumping 6% overnight on reports that President Trump is weighing major new strikes on Iran\u2014a move that would typically lift energy stocks by tightening global oil supplies. The weakness suggests investors may be taking profits after the recent run-up, or pricing in uncertainty about whether reported military action will actually materialize.\n\nThe stock is still up 12.48% over the past two weeks, riding a wave of geopolitical tension around Iran, Venezuela, and the Strait of Hormuz that has kept crude prices elevated. With Brent crude now at $88 and WTI at $81 per barrel, oil majors like ConocoPhillips benefit from higher prices\u2014but that benefit is already baked into recent gains, making today's small retreat a normal pause rather than a reversal.",
+  "fetchedAt": "2026-12-31T15:01:54.675216+00:00",
+  "text": "ConocoPhillips rose slightly today, capping a strong two-week rally that tracks closely with surging oil prices. Crude jumped 6% on December 31st alone after reports that Trump was weighing major new strikes on Iran\u2014a geopolitical risk that tends to push oil higher as traders worry about potential supply disruptions from the world's fourth-largest oil producer. The stock has gained 12.4% over two weeks as global oil prices (Brent) climbed from around $82 to $88 per barrel, lifting the earnings outlook for a major oil producer.\n\nThe rally reflects a broader pattern: rising geopolitical tension in the Middle East\u2014with escalating rhetoric over Iran's nuclear program, attacks on vessels near the Strait of Hormuz, and Trump administration pressure on Iranian and Venezuelan oil supplies\u2014has tightened the global oil market and rewarded companies that pump crude. For a major integrated oil company like this one, higher oil prices directly improve cash flow and profitability.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 272,
-    "inputTokens": 231003,
-    "outputTokens": 57405,
-    "estimatedCostUsd": 0.518028,
-    "lastCallHour": "2026-12-31T14"
+    "callsThisMonth": 273,
+    "inputTokens": 231873,
+    "outputTokens": 57623,
+    "estimatedCostUsd": 0.519988,
+    "lastCallHour": "2026-12-31T15"
   }
 }
