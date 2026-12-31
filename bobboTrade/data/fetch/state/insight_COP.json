@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-30T22:42:34.713196+00:00",
-  "text": "ConocoPhillips fell 0.85% today to $138.38, giving back a small fraction of its strong two-week rally that saw the stock climb 12.5%. The pullback came as oil prices drifted lower \u2014 US crude settled at $80.90 a barrel, down from the $139.56 close yesterday \u2014 suggesting some profit-taking after the sharp week-long run-up. The stock had surged on geopolitical risk premiums tied to Middle East tensions, particularly around the Strait of Hormuz where dozens of vessels were attacked in mid-December and ongoing US-Iran friction over nuclear activities and regional control.\n\nToday's modest decline reflects the typical volatility when risk premiums deflate slightly. With oil prices off their recent highs but still elevated by historical standards, and tensions in the Persian Gulf unresolved, the fundamental backdrop that drove the rally remains in place \u2014 it was simply time for a breather after such a sharp move higher.",
+  "fetchedAt": "2026-12-31T03:25:28.049657+00:00",
+  "text": "ConocoPhillips fell 0.84% today to $138.39, giving back a small portion of its strong 12.5% run-up over the past two weeks. The pullback came as oil prices retreated slightly\u2014US crude dropped to $86.64 per barrel today after the stock had climbed sharply yesterday on geopolitical tension around the Strait of Hormuz, where dozens of vessels were attacked between mid-December and late December. With global oil now at $93.05, the immediate crisis premium appears to be fading as markets assess whether the disruption risk will persist.\n\nThe broader context is that energy stocks have benefited from sustained Middle East tensions and the perception that oil supply could face real constraints. Trump's statements about US control of Hormuz and ongoing friction with Iran over nuclear activities created a risk-on environment for oil companies over the past week, but today's modest decline suggests traders are pausing to see whether rhetoric translates into actual supply disruptions or de-escalation.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 268,
-    "inputTokens": 227550,
-    "outputTokens": 56515,
-    "estimatedCostUsd": 0.510125,
-    "lastCallHour": "2026-12-30T22"
+    "callsThisMonth": 269,
+    "inputTokens": 228390,
+    "outputTokens": 56735,
+    "estimatedCostUsd": 0.512065,
+    "lastCallHour": "2026-12-31T03"
   }
 }

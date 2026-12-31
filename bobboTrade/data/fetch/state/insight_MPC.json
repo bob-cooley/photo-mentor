@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-30T22:44:47.427240+00:00",
-  "text": "Marathon Petroleum fell just barely today, a hair-trigger move on what appears to be normal end-of-year trading noise rather than anything substantial. The stock is up nearly 12% over two weeks and refineries are running at 97.3% capacity with crude oil holding steady around $81 a barrel domestically, so there's no refining headwind here\u2014if anything, tight supply and high utilization typically support refiner margins.\n\nThe geopolitical chatter around Iran, Venezuela, and the Strait of Hormuz has been in the news cycle all week, but none of that shifted materially today. With storage levels elevated (684 million barrels of crude on hand) and no company-specific announcements, today's tiny decline looks like profit-taking after a strong two-week rally rather than a reaction to any new information.",
+  "fetchedAt": "2026-12-31T03:27:22.257239+00:00",
+  "text": "The stock edged down just 0.12% today, a negligible move that barely registered after a strong 12% rally over the past two weeks. The modest decline likely reflects profit-taking after that sharp run-up, with no specific news about the refiner itself to push it lower\u2014the broader energy backdrop remains supportive, with U.S. crude holding near $81 and U.S. refineries running at a tight 97.3% capacity, which typically favors margins for companies like Marathon.\n\nThe bigger picture is geopolitical tension around oil supply. Trump administration statements about controlling the Strait of Hormuz and ongoing friction with Iran\u2014including reports that Iranian nuclear activities are expanding\u2014create uncertainty about global crude flows through one of the world's most critical chokepoints. Meanwhile, U.S. crude inventories sit at 684 million barrels, which is relatively modest. These cross-currents have powered the two-week gain, though today's data offers no clue whether the market is recalibrating those risks or simply taking a breather after the rally.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 268,
-    "inputTokens": 245891,
-    "outputTokens": 57525,
-    "estimatedCostUsd": 0.533516,
-    "lastCallHour": "2026-12-30T22"
+    "callsThisMonth": 269,
+    "inputTokens": 246792,
+    "outputTokens": 57759,
+    "estimatedCostUsd": 0.535587,
+    "lastCallHour": "2026-12-31T03"
   }
 }
