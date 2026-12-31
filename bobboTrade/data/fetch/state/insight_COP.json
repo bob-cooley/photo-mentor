@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-31T03:25:28.049657+00:00",
-  "text": "ConocoPhillips fell 0.84% today to $138.39, giving back a small portion of its strong 12.5% run-up over the past two weeks. The pullback came as oil prices retreated slightly\u2014US crude dropped to $86.64 per barrel today after the stock had climbed sharply yesterday on geopolitical tension around the Strait of Hormuz, where dozens of vessels were attacked between mid-December and late December. With global oil now at $93.05, the immediate crisis premium appears to be fading as markets assess whether the disruption risk will persist.\n\nThe broader context is that energy stocks have benefited from sustained Middle East tensions and the perception that oil supply could face real constraints. Trump's statements about US control of Hormuz and ongoing friction with Iran over nuclear activities created a risk-on environment for oil companies over the past week, but today's modest decline suggests traders are pausing to see whether rhetoric translates into actual supply disruptions or de-escalation.",
+  "fetchedAt": "2026-12-31T11:56:41.469671+00:00",
+  "text": "ConocoPhillips fell 0.84% today to $138.39, giving back a small portion of its strong two-week rally but remaining up 12.5% over that span. The pullback came as oil prices cooled slightly\u2014U.S. crude dropped to $86.64 per barrel\u2014after surging 6% on the last trading day of the year on reports that Trump was considering new military strikes on Iran. That geopolitical premium has now partially faded, taking energy stocks with it.\n\nThe bigger picture is that ConocoPhillips has benefited enormously from the year-end spike in crude prices driven by Middle East tensions and uncertainty around Iranian oil supplies. With Brent crude at $93 and U.S. crude at $86, oil explorers and producers like ConocoPhillips see higher realized prices for the barrels they pump\u2014the core driver of their earnings. Today's modest dip reflects profit-taking after such a strong run rather than any fundamental shift in the company's business.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 269,
-    "inputTokens": 228390,
-    "outputTokens": 56735,
-    "estimatedCostUsd": 0.512065,
-    "lastCallHour": "2026-12-31T03"
+    "callsThisMonth": 270,
+    "inputTokens": 229261,
+    "outputTokens": 56962,
+    "estimatedCostUsd": 0.514071,
+    "lastCallHour": "2026-12-31T11"
   }
 }

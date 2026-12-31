@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-31T03:27:22.257239+00:00",
-  "text": "The stock edged down just 0.12% today, a negligible move that barely registered after a strong 12% rally over the past two weeks. The modest decline likely reflects profit-taking after that sharp run-up, with no specific news about the refiner itself to push it lower\u2014the broader energy backdrop remains supportive, with U.S. crude holding near $81 and U.S. refineries running at a tight 97.3% capacity, which typically favors margins for companies like Marathon.\n\nThe bigger picture is geopolitical tension around oil supply. Trump administration statements about controlling the Strait of Hormuz and ongoing friction with Iran\u2014including reports that Iranian nuclear activities are expanding\u2014create uncertainty about global crude flows through one of the world's most critical chokepoints. Meanwhile, U.S. crude inventories sit at 684 million barrels, which is relatively modest. These cross-currents have powered the two-week gain, though today's data offers no clue whether the market is recalibrating those risks or simply taking a breather after the rally.",
+  "fetchedAt": "2026-12-31T11:58:56.993815+00:00",
+  "text": "Marathon Petroleum stock fell slightly today despite oil prices jumping 6% on reports that President Trump is considering major new strikes on Iran. The refining sector typically benefits when crude prices rise\u2014higher oil costs can translate to better profit margins for refiners when they convert that oil into gasoline and diesel\u2014yet MPC was essentially flat. This mild disconnect suggests the market may be pricing in some uncertainty about how geopolitical escalation plays out for refiner economics over the near term.\n\nThe stock is still up 12% over two weeks, riding along with the broader energy rally that has included the crude surge. U.S. refineries are running at 98.2% capacity, near their practical ceiling, which means Marathon has limited room to ramp up production to capitalize on higher oil prices\u2014a constraint that may be weighing on investor enthusiasm even as crude costs climb.",
   "status": "ok",
   "usage": {
     "month": "2026-12",
-    "callsThisMonth": 269,
-    "inputTokens": 246792,
-    "outputTokens": 57759,
-    "estimatedCostUsd": 0.535587,
-    "lastCallHour": "2026-12-31T03"
+    "callsThisMonth": 270,
+    "inputTokens": 247725,
+    "outputTokens": 57942,
+    "estimatedCostUsd": 0.537435,
+    "lastCallHour": "2026-12-31T11"
   }
 }
