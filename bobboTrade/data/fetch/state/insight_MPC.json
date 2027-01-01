@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2027-01-01T17:57:35.686815+00:00",
-  "text": "Marathon Petroleum ticked up 0.79% today to $379.12, capping a strong two-week run of 11.35%. The move reflects broad strength in oil refining stocks driven by geopolitical tensions that pushed crude prices higher year-end\u2014Trump's reported consideration of new Iran strikes and Houthi mine deployments in the Red Sea both tightened global oil supply expectations. At the same time, U.S. refineries are running at 97.3% capacity with oil storage at multi-year lows (684 million barrels), meaning refiners have limited room to absorb supply shocks and stand to benefit if crude prices stay elevated or tighten further.\n\nThe broader tailwind for refining margins comes from the widening gap between U.S. and global oil prices: WTI crude is $80.90 per barrel while Brent (the global benchmark) sits at $88.09\u2014a $7.19 spread that refiners can exploit since they buy domestic crude and sell into a higher-priced global market. However, the same geopolitical risks driving oil prices higher also create uncertainty heading into 2027, so this strength could prove volatile if tensions ease or crude demand slows.",
+  "fetchedAt": "2027-01-01T23:15:37.082317+00:00",
+  "text": "Marathon Petroleum gained 0.79% today to close at $379.12, continuing a sharp rally that's lifted the stock 11.35% over just two weeks. The immediate driver is escalating geopolitical tension with Iran\u2014the U.K. withdrew embassy staff on January 1st, and reports indicate Trump is weighing significant military strikes, which sent oil prices higher and boosted refiner valuations heading into year-end. Oil futures posted their biggest annual gain in five years largely on these Iran concerns, and refiners benefit when crude prices rise relative to refined product prices.\n\nThe broader tailwind for Marathon is tighter refining conditions: U.S. refineries are running at 97.3% capacity, and crude oil in storage sits at 684 million barrels\u2014relatively lean for this time of year. When refineries are running hard and crude supply is tight, margins tend to widen, which translates directly to refiner profits. The lingering uncertainty over Iran sanctions and potential military action into 2027 has created an environment where energy investors are rotating back into oil-linked equities.",
   "status": "ok",
   "usage": {
     "month": "2027-01",
-    "callsThisMonth": 3,
-    "inputTokens": 2762,
-    "outputTokens": 650,
-    "estimatedCostUsd": 0.006012,
-    "lastCallHour": "2027-01-01T17"
+    "callsThisMonth": 4,
+    "inputTokens": 3677,
+    "outputTokens": 888,
+    "estimatedCostUsd": 0.008117,
+    "lastCallHour": "2027-01-01T23"
   }
 }

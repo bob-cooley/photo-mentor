@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2027-01-01T17:56:43.829272+00:00",
-  "text": "ConocoPhillips rose 0.74% today, adding to a strong two-week gain of 12.85%. The climb reflects persistent oil market strength heading into 2027\u2014Brent crude closed 2026 up sharply after reports that the Trump administration was weighing renewed strikes on Iran, and ongoing Houthi mine deployments in the Red Sea (a major shipping lane for oil) continue to create supply concerns. At $80.90 per barrel for US crude, the market is pricing in genuine geopolitical risk to energy supplies.\n\nThe broader backdrop amplifies the appeal of oil producers: tensions between the US and Iran remain unresolved rather than settled, and shipping disruptions from both the Red Sea conflict and the strongest El Ni\u00f1o in decades could keep crude elevated through 2027. For a company like ConocoPhillips, which profits when oil prices rise, this environment supports the stock's momentum regardless of company-specific news.",
+  "fetchedAt": "2027-01-01T23:14:58.679389+00:00",
+  "text": "ConocoPhillips ticked up 0.74% to close at $139.42, building on a strong two-week rally of nearly 13%. The move follows a year-end surge in oil prices driven by geopolitical tension\u2014specifically mounting concerns about potential U.S. military strikes on Iran and Houthi mine deployments threatening shipping lanes in the Red Sea. Both developments raise the risk of supply disruptions, which pushes crude prices higher and directly benefits oil producers like ConocoPhillips.\n\nThe rally reflects a classic risk-premium play in energy markets. With Brent crude now at $88.09 per barrel and U.S. oil at $80.90, the stock has momentum entering 2027 from investors pricing in sustained higher energy prices if geopolitical tensions escalate further or persist.",
   "status": "ok",
   "usage": {
     "month": "2027-01",
-    "callsThisMonth": 3,
-    "inputTokens": 2632,
-    "outputTokens": 574,
-    "estimatedCostUsd": 0.005502,
-    "lastCallHour": "2027-01-01T17"
+    "callsThisMonth": 4,
+    "inputTokens": 3509,
+    "outputTokens": 756,
+    "estimatedCostUsd": 0.007289,
+    "lastCallHour": "2027-01-01T23"
   }
 }
