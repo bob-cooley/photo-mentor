@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2027-01-01T01:13:48.274693+00:00",
-  "text": "ConocoPhillips gained 0.73% today, adding to a strong two-week rally of 12.84%. The move reflects oil prices holding firm heading into the new year\u2014Brent crude at $88.09 and WTI at $80.90 per barrel\u2014buoyed by geopolitical tensions that have lifted the entire energy sector. News on New Year's Eve that President Trump was considering major strikes on Iran, combined with reports of Houthi mines deployed at the Red Sea chokepoint, have kept crude prices elevated and supported major oil producers like ConocoPhillips.\n\nThe two-week surge also sits against a backdrop of oil's strongest annual performance in five years, driven by these same supply-risk concerns. As a large-cap integrated energy company with significant crude output, ConocoPhillips benefits directly from higher oil prices translating into stronger cash flows and earnings.",
+  "fetchedAt": "2027-01-01T09:18:01.999603+00:00",
+  "text": "ConocoPhillips rose 0.74% today, continuing a strong two-week climb of nearly 13%. The move follows oil prices posting their biggest annual gain in five years, driven by geopolitical tensions\u2014specifically Trump administration threats of renewed strikes on Iran and Houthi naval mines blocking a major oil shipping route in the Red Sea. Both of these developments tighten global oil supply, which benefits crude producers like ConocoPhillips.\n\nThe broader rally reflects genuine supply concerns rather than temporary noise. The Iran-U.S. standoff remains unresolved heading into 2027, and the Red Sea disruptions are active and ongoing, keeping traders willing to pay higher prices for crude that directly feeds ConocoPhillips' production and revenues.",
   "status": "ok",
   "usage": {
     "month": "2027-01",
-    "callsThisMonth": 1,
-    "inputTokens": 868,
-    "outputTokens": 199,
-    "estimatedCostUsd": 0.001863,
-    "lastCallHour": "2027-01-01T01"
+    "callsThisMonth": 2,
+    "inputTokens": 1750,
+    "outputTokens": 365,
+    "estimatedCostUsd": 0.003575,
+    "lastCallHour": "2027-01-01T09"
   }
 }
