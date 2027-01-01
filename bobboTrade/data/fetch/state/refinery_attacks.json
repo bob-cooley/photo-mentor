@@ -698,14 +698,14 @@
     "https://www.france24.com/en/tanker-hit-at-saudi-arabian-port": "2026-12-30T13:08:13.684887+00:00"
   },
   "usage": {
-    "month": "2026-12",
-    "calls": 9,
-    "inputTokens": 9263,
-    "outputTokens": 1535,
-    "estimatedCostUsd": 0.016938
+    "month": "2027-01",
+    "calls": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "estimatedCostUsd": 0.0
   },
   "backfillDone": true,
   "backfillComplete": false,
   "lastGdeltOk": false,
-  "lastRunAt": "2026-12-31T21:13:20.428360+00:00"
+  "lastRunAt": "2027-01-01T01:17:40.904468+00:00"
 }

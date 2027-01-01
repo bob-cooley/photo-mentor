@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2026-12-31T21:02:42.245827+00:00",
-  "text": "The stock rose 0.60% today to close out 2026 with an 11% gain over two weeks, riding a broader rally in oil refining as crude prices climbed sharply on year-end geopolitical concerns. Oil prices posted their biggest annual gain in five years after reports that the Trump administration was considering new strikes on Iran, and the Houthis' deployment of naval mines at a key Red Sea oil shipping chokepoint added to supply disruption fears. These two developments pushed crude higher and tightened the market for refined products, benefiting refiners like this one.\n\nThe timing matters: US refineries are running at 97.3% capacity utilization, leaving little room to ramp up production if demand spikes, which magnifies the profit impact when crude rallies on supply concerns. Combined with relatively modest gasoline and diesel storage levels, the refining sector has tailwinds heading into 2027 if geopolitical tensions persist.",
+  "fetchedAt": "2027-01-01T01:16:54.671978+00:00",
+  "text": "Marathon Petroleum rose 0.82% today to close at $379.21, extending a strong two-week rally of over 11%. The gain reflects broader momentum in oil refining stocks driven by geopolitical tensions that pushed crude prices sharply higher\u2014oil hit its biggest annual gain in five years on year-end trading, fueled by reports that President Trump was considering new strikes on Iran and news that Houthis deployed mines in the Red Sea oil chokepoint. US refineries are running at 97.3% capacity with relatively tight fuel inventories, meaning a refiner like Marathon benefits directly when crude prices rise and product margins widen.\n\nThe rally also fits into year-end positioning, with the Investment Committee's 2027 outlook and energy sector reassessment likely drawing attention back to refining as geopolitical risk to global oil supply remains elevated heading into the new year.",
   "status": "ok",
   "usage": {
-    "month": "2026-12",
-    "callsThisMonth": 279,
-    "inputTokens": 256060,
-    "outputTokens": 59706,
-    "estimatedCostUsd": 0.55459,
-    "lastCallHour": "2026-12-31T21"
+    "month": "2027-01",
+    "callsThisMonth": 1,
+    "inputTokens": 910,
+    "outputTokens": 191,
+    "estimatedCostUsd": 0.001865,
+    "lastCallHour": "2027-01-01T01"
   }
 }
