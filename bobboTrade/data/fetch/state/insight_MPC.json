@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2027-01-01T09:19:37.096763+00:00",
-  "text": "Marathon Petroleum edged up 0.79% today as oil prices and refinery conditions remained supportive heading into 2027. US crude held steady around $81 per barrel while refineries nationwide ran at 97.3% capacity\u2014near maximum utilization\u2014and diesel inventories stayed relatively tight at 119 million barrels. The stock has climbed 11.35% over the past two weeks, reflecting strength as the year turned.\n\nThe broader backdrop for refiners has shifted sharply: geopolitical tension with Iran, combined with Houthi activity in the Red Sea threatening tanker routes, has lifted oil prices to their strongest year-end in five years. Tighter crude supply and near-capacity refinery operations create a favorable environment for refiner margins, though uncertainty about whether these tensions will ease or escalate in 2027 keeps the outlook unresolved.",
+  "fetchedAt": "2027-01-01T17:57:35.686815+00:00",
+  "text": "Marathon Petroleum ticked up 0.79% today to $379.12, capping a strong two-week run of 11.35%. The move reflects broad strength in oil refining stocks driven by geopolitical tensions that pushed crude prices higher year-end\u2014Trump's reported consideration of new Iran strikes and Houthi mine deployments in the Red Sea both tightened global oil supply expectations. At the same time, U.S. refineries are running at 97.3% capacity with oil storage at multi-year lows (684 million barrels), meaning refiners have limited room to absorb supply shocks and stand to benefit if crude prices stay elevated or tighten further.\n\nThe broader tailwind for refining margins comes from the widening gap between U.S. and global oil prices: WTI crude is $80.90 per barrel while Brent (the global benchmark) sits at $88.09\u2014a $7.19 spread that refiners can exploit since they buy domestic crude and sell into a higher-priced global market. However, the same geopolitical risks driving oil prices higher also create uncertainty heading into 2027, so this strength could prove volatile if tensions ease or crude demand slows.",
   "status": "ok",
   "usage": {
     "month": "2027-01",
-    "callsThisMonth": 2,
-    "inputTokens": 1836,
-    "outputTokens": 381,
-    "estimatedCostUsd": 0.003741,
-    "lastCallHour": "2027-01-01T09"
+    "callsThisMonth": 3,
+    "inputTokens": 2762,
+    "outputTokens": 650,
+    "estimatedCostUsd": 0.006012,
+    "lastCallHour": "2027-01-01T17"
   }
 }
