@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2027-01-02T06:14:30.442682+00:00",
-  "text": "Marathon Petroleum closed up 0.79% today as oil prices held firm and refinery utilization stayed elevated at 97.3%. The stock has gained 11.35% over two weeks, driven largely by crude strength\u2014Brent oil is up sharply for the year on geopolitical tension, particularly uncertainty around potential U.S. military action against Iran, which could disrupt global oil supply. Refiners like Marathon benefit when crude prices rise but demand stays healthy, since they buy cheap oil and sell refined products at relatively stable prices.\n\nThe broader backdrop is supporting the energy sector heading into 2027: refineries are running near full capacity, storage levels are moderate, and oil has posted its biggest annual gain in five years on Iran-related concerns. If tensions escalate or geopolitical risks keep crude elevated, refiners could continue to benefit from the price spread between oil they process and the fuels they produce.",
+  "fetchedAt": "2027-01-02T07:01:13.016057+00:00",
+  "text": "Marathon Petroleum edged up 0.79% today to $379.12, capping a sharp two-week rally of 11.35%. The move reflects broader strength in oil refining driven by geopolitical tension: reports over New Year's that President Trump is weighing military strikes on Iran have pushed crude oil prices higher (Brent now at $88.09/barrel), and refineries are running at 97.3% capacity\u2014near maximum utilization. When oil prices rise and refineries are operating at full stretch, margins improve for companies that turn crude into gasoline and diesel.\n\nThe rally fits a larger 2027 pattern. Oil posted its best annual performance in five years last year partly on Iran war risk, and that anxiety persists into the new year as the U.S. and Iran remain at odds over sanctions and naval blockades with no clear path to resolution. For a major refiner, persistent high oil prices paired with tight refinery capacity and relatively low product storage levels create favorable conditions\u2014though geopolitical reversals could reverse the trade just as quickly.",
   "status": "ok",
   "usage": {
     "month": "2027-01",
-    "callsThisMonth": 6,
-    "inputTokens": 5507,
-    "outputTokens": 1295,
-    "estimatedCostUsd": 0.011982,
-    "lastCallHour": "2027-01-02T06"
+    "callsThisMonth": 7,
+    "inputTokens": 6422,
+    "outputTokens": 1526,
+    "estimatedCostUsd": 0.014052,
+    "lastCallHour": "2027-01-02T07"
   }
 }
