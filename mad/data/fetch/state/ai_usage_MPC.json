@@ -1,8 +1,8 @@
 {
   "month": "2027-01",
-  "callsThisMonth": 1,
-  "inputTokens": 915,
-  "outputTokens": 207,
-  "estimatedCostUsd": 0.00195,
-  "lastCallHour": "2027-01-02T06"
+  "callsThisMonth": 2,
+  "inputTokens": 1830,
+  "outputTokens": 400,
+  "estimatedCostUsd": 0.00383,
+  "lastCallHour": "2027-01-02T07"
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2027-01-02T06:18:10.819479+00:00",
-  "text": "Marathon Petroleum rose nearly 0.8% today to close the year at $379.12, capping a strong two-week rally of 11.4%. The move reflects broader momentum in oil refining: crude prices posted their biggest annual gain in five years, driven largely by geopolitical uncertainty around potential U.S. strikes on Iran, and refineries are running at 97.3% capacity with relatively tight storage levels for both crude and refined products. Higher oil prices and tighter supply conditions typically improve refinery margins\u2014the profit refiners make by turning crude into gasoline and diesel.\n\nThe stock's momentum also fits into year-end positioning, with investors rotating into energy ahead of 2027 amid persistent Iran tensions and uncertainty about how U.S. policy shifts could reshape global oil supply. Refiners like Marathon benefit when crude prices rise faster than the products they sell, and current storage levels suggest limited slack in the system that could absorb supply disruptions.",
+  "fetchedAt": "2027-01-02T07:03:24.640774+00:00",
+  "text": "Marathon Petroleum closed up 0.79% today as oil prices held steady near $81 per barrel, capping a strong two-week rally of 11.35% for the stock. The rally has been driven by geopolitical tension with Iran\u2014reports that President Trump is considering military strikes have kept crude prices elevated, which directly boosts refiner profits on the fuel they produce. US refineries are running at 97.3% capacity, meaning the company is operating near maximum throughput to capitalize on these favorable conditions.\n\nThe broader tailwind here is that oil has posted its biggest annual gain in five years largely on these Iran concerns. While tensions could ease or escalate unpredictably in 2027, the refining sector benefits from higher crude prices as long as they remain, since refiners buy cheap barrel and sell the products\u2014gasoline, diesel\u2014at prices that don't fall as fast.",
   "status": "ok",
   "usage": {
     "month": "2027-01",
-    "callsThisMonth": 1,
-    "inputTokens": 915,
-    "outputTokens": 207,
-    "estimatedCostUsd": 0.00195,
-    "lastCallHour": "2027-01-02T06"
+    "callsThisMonth": 2,
+    "inputTokens": 1830,
+    "outputTokens": 400,
+    "estimatedCostUsd": 0.00383,
+    "lastCallHour": "2027-01-02T07"
   }
 }
