@@ -555,6 +555,7 @@ main.thank-you-page > p{
   main.thank-you-page > p{font-size:26px;}
 }
 html.theme-light main.thank-you-page > p{color:#008C81;}
+footer .footer-tagline-placeholder{visibility:hidden;}
 /* Contact page: more room between the nav and the intro text (was the theme's 32px) - 2026-11-15 */
 @media (min-width:1000px){
   main.template-contact{margin-top:56px;}

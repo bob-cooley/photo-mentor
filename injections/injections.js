@@ -131,11 +131,15 @@
      Homepage only (IO200 marks it main.frontpage).
      =================================================================== */
   function initFooterTagline() {
-    if (!document.querySelector("main.frontpage")) return;
+    // The thank-you page (2027-01-02) gets an invisible copy, so its footer has the same height
+    // and layout as the homepage's and the icons and copyright land in the same place.
+    var thankYou = window.location.pathname.replace(/\/+$/, "") === "/thank-you";
+    if (!document.querySelector("main.frontpage") && !thankYou) return;
     var footer = document.querySelector("footer");
     if (!footer || footer.querySelector(".footer-tagline")) return;
     var p = document.createElement("p");
-    p.className = "footer-tagline";
+    p.className = thankYou ? "footer-tagline footer-tagline-placeholder" : "footer-tagline";
+    if (thankYou) p.setAttribute("aria-hidden", "true");
     p.textContent = "the photographic work of bob cooley";
     footer.insertBefore(p, footer.firstChild);
   }
