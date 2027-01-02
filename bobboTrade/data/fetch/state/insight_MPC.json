@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2027-01-02T04:45:28.309802+00:00",
-  "text": "Marathon Petroleum rose 0.79% today to close at $379.12, continuing a strong rally that has gained 11.35% over the past two weeks. The move reflects broader oil market strength: Brent crude is up sharply on year-end reporting that Trump is weighing military strikes on Iran, which would disrupt global oil supply and support refining margins. U.S. refineries are running at 97.3% capacity with tight crude supplies, a favorable environment for a major refiner's profitability.\n\nThe two-week surge also tracks the year-end oil recovery\u2014crude futures posted their biggest annual gain in five years partly on Iran tensions\u2014and refineries continue operating near peak utilization despite modest storage levels across crude, gasoline, and diesel. Geopolitical risk to Middle Eastern oil supply tends to support refining spreads, since even temporary supply concerns can widen the profit margin between what refiners pay for crude and receive for finished fuel.",
+  "fetchedAt": "2027-01-02T06:14:30.442682+00:00",
+  "text": "Marathon Petroleum closed up 0.79% today as oil prices held firm and refinery utilization stayed elevated at 97.3%. The stock has gained 11.35% over two weeks, driven largely by crude strength\u2014Brent oil is up sharply for the year on geopolitical tension, particularly uncertainty around potential U.S. military action against Iran, which could disrupt global oil supply. Refiners like Marathon benefit when crude prices rise but demand stays healthy, since they buy cheap oil and sell refined products at relatively stable prices.\n\nThe broader backdrop is supporting the energy sector heading into 2027: refineries are running near full capacity, storage levels are moderate, and oil has posted its biggest annual gain in five years on Iran-related concerns. If tensions escalate or geopolitical risks keep crude elevated, refiners could continue to benefit from the price spread between oil they process and the fuels they produce.",
   "status": "ok",
   "usage": {
     "month": "2027-01",
-    "callsThisMonth": 5,
-    "inputTokens": 4592,
-    "outputTokens": 1098,
-    "estimatedCostUsd": 0.010082,
-    "lastCallHour": "2027-01-02T04"
+    "callsThisMonth": 6,
+    "inputTokens": 5507,
+    "outputTokens": 1295,
+    "estimatedCostUsd": 0.011982,
+    "lastCallHour": "2027-01-02T06"
   }
 }

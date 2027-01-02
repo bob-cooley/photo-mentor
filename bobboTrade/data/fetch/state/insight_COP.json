@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2027-01-02T04:44:37.478549+00:00",
-  "text": "ConocoPhillips rose 0.74% today to close at $139.42, capping a strong two-week rally of nearly 13%. The stock is riding a wave of geopolitical tension that's pushing oil prices higher\u2014US crude is trading at $80.90 per barrel, and the broader market is pricing in risk around potential military strikes on Iran, which Trump administration officials are actively discussing. Meanwhile, Houthis are deploying mines in the Red Sea's key shipping lanes, adding to supply-chain uncertainty that typically lifts crude prices and benefits oil producers.\n\nThe two-week gain reflects a broader surge in oil futures over the year-end period, driven by escalating Iran tensions and Middle East instability. When oil prices rise, exploration and production companies like ConocoPhillips benefit directly from higher revenue per barrel they extract and sell\u2014which is why the stock has outpaced the modest daily move today, following the larger trend set by crude markets.",
+  "fetchedAt": "2027-01-02T06:12:58.530871+00:00",
+  "text": "ConocoPhillips rose 0.74% today to close at $139.42, capping a strong two-week rally of 12.85%. The move follows news of potential U.S. military strikes on Iran and ongoing geopolitical tensions in the Middle East\u2014tensions that typically push oil prices higher because they threaten supply. U.S. crude is trading at $80.90 a barrel and Brent crude at $88.09, both elevated by these risks, which directly boosts the earnings outlook for major oil producers like ConocoPhillips.\n\nThe broader backdrop amplifies the move: oil posted its best annual performance in five years in 2026, driven heavily by Iran tensions and Houthi mine deployments in the Red Sea that disrupt shipping routes. For an integrated oil major, geopolitical friction that raises the price floor for crude is a tailwind to both production revenues and refining margins, especially after a year of strong momentum.",
   "status": "ok",
   "usage": {
     "month": "2027-01",
-    "callsThisMonth": 5,
-    "inputTokens": 4386,
-    "outputTokens": 967,
-    "estimatedCostUsd": 0.009221,
-    "lastCallHour": "2027-01-02T04"
+    "callsThisMonth": 6,
+    "inputTokens": 5263,
+    "outputTokens": 1178,
+    "estimatedCostUsd": 0.011153,
+    "lastCallHour": "2027-01-02T06"
   }
 }

@@ -1,7 +1,7 @@
 {
   "payload": {
     "ticker": "MPC",
-    "fetchedAt": "2027-01-01T09:18:18.687420+00:00",
+    "fetchedAt": "2027-01-02T06:13:15.557382+00:00",
     "source": "SEC XBRL company facts (data.sec.gov)",
     "currency": "USD",
     "current": {
