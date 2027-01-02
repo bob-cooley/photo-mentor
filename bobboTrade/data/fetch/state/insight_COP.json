@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2027-01-02T07:06:23.798179+00:00",
-  "text": "ConocoPhillips rose 0.74% today to close at $139.42, capping a strong two-week rally of nearly 13%. The move reflects sustained investor appetite for oil majors driven by geopolitical tension: the UK is withdrawing embassy staff from Iran amid talk of potential U.S. military strikes, and the Houthis continue deploying mines in the Red Sea\u2014a critical oil shipping route. These risks support higher crude prices, with Brent trading around $88 per barrel, which directly improves refining and production economics for large integrated oil companies like ConocoPhillips.\n\nThe broader backdrop is that oil prices posted their biggest annual gain in five years, largely on expectations of renewed Iran conflict. While those tensions remain unresolved and could persist into 2027, the market has already priced in much of the upside; today's small gain suggests the stock is consolidating after its sharp December rally rather than reacting to a new catalyst.",
+  "fetchedAt": "2027-01-02T11:57:12.852311+00:00",
+  "text": "ConocoPhillips rose 0.74% today as oil prices climbed on fresh geopolitical tension with Iran. News that President Trump is weighing major military strikes on Iran pushed crude prices higher\u2014US oil hit $80.90 per barrel and world oil reached $88.09\u2014and the stock has gained 12.85% over the past two weeks as these tensions have escalated and kept energy markets on edge.\n\nThe broader backdrop is that oil had its biggest annual gain in five years largely driven by this same Iran uncertainty. Any actual strike would disrupt global oil supply and likely push prices even higher, which benefits oil producers like ConocoPhillips directly through higher revenues on barrels they sell.",
   "status": "ok",
   "usage": {
     "month": "2027-01",
-    "callsThisMonth": 7,
-    "inputTokens": 6140,
-    "outputTokens": 1391,
-    "estimatedCostUsd": 0.013095,
-    "lastCallHour": "2027-01-02T07"
+    "callsThisMonth": 8,
+    "inputTokens": 7012,
+    "outputTokens": 1545,
+    "estimatedCostUsd": 0.014737,
+    "lastCallHour": "2027-01-02T11"
   }
 }

@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2027-01-02T07:01:13.016057+00:00",
-  "text": "Marathon Petroleum edged up 0.79% today to $379.12, capping a sharp two-week rally of 11.35%. The move reflects broader strength in oil refining driven by geopolitical tension: reports over New Year's that President Trump is weighing military strikes on Iran have pushed crude oil prices higher (Brent now at $88.09/barrel), and refineries are running at 97.3% capacity\u2014near maximum utilization. When oil prices rise and refineries are operating at full stretch, margins improve for companies that turn crude into gasoline and diesel.\n\nThe rally fits a larger 2027 pattern. Oil posted its best annual performance in five years last year partly on Iran war risk, and that anxiety persists into the new year as the U.S. and Iran remain at odds over sanctions and naval blockades with no clear path to resolution. For a major refiner, persistent high oil prices paired with tight refinery capacity and relatively low product storage levels create favorable conditions\u2014though geopolitical reversals could reverse the trade just as quickly.",
+  "fetchedAt": "2027-01-02T11:57:41.195186+00:00",
+  "text": "Marathon Petroleum gained 0.79% today, adding to a remarkable 11.35% surge over the past two weeks. The most concrete driver is the sharp spike in oil prices on Thursday following reports that President Trump is considering major military strikes on Iran \u2014 oil jumped toward $100 a barrel on that news alone. Refineries are running at 97.3% capacity, meaning they're capturing the full benefit of higher crude costs and wider profit margins, which is the core business for a refiner like this one.\n\nThe two-week climb reflects a broader shift: geopolitical tension with Iran and the prospect of disrupted oil supplies have pushed crude prices up roughly 12% in that window (US oil is now at $80.90 per barrel versus lower levels earlier in the holiday period). For a refiner, higher oil prices are a double-edged sword \u2014 crude costs more \u2014 but the real margin comes from the spread between what they pay for crude and what they sell refined products for, and that spread typically widens when crude spikes on supply fears.",
   "status": "ok",
   "usage": {
     "month": "2027-01",
-    "callsThisMonth": 7,
-    "inputTokens": 6422,
-    "outputTokens": 1526,
-    "estimatedCostUsd": 0.014052,
-    "lastCallHour": "2027-01-02T07"
+    "callsThisMonth": 8,
+    "inputTokens": 7338,
+    "outputTokens": 1752,
+    "estimatedCostUsd": 0.016098,
+    "lastCallHour": "2027-01-02T11"
   }
 }
