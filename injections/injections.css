@@ -541,7 +541,7 @@ main.thank-you-page{
   box-sizing:border-box;
 }
 main.thank-you-page > p{
-  max-width:900px;
+  max-width:none;  /* one sentence per line (<br> in the IO200 page): line 2 needs ~1010px at 40px */
   margin:0 auto;
   text-align:center;
   font-family:"Courier Prime", "Courier New", Courier, monospace;
