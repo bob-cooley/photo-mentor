@@ -1,14 +1,14 @@
 {
   "ticker": "COP",
-  "fetchedAt": "2026-12-22T17:51:09.572834+00:00",
-  "text": "ConocoPhillips jumped 2.6% today as oil prices climbed and geopolitical tensions in the Middle East intensified. Over the past week, the stock has gained roughly 10% as crude has risen sharply\u2014US oil moved from around $70 to $77.73 per barrel. The immediate catalyst appears to be ongoing Iran-backed attacks on energy infrastructure in the region, including a strike on a Saudi gas facility yesterday and continued assaults near the Strait of Hormuz, combined with signals that US-Iran tensions remain unresolved, all of which typically push crude prices higher and benefit oil producers.\n\nThe broader trend reinforces this: as geopolitical risk premia build into oil prices and the market prices in potential supply disruptions from Middle Eastern conflict, an integrated oil company like ConocoPhillips\u2014which produces crude and benefits directly from higher prices\u2014tends to outperform. The gap between world oil ($83.33) and US oil ($77.73) widening also suggests global supply concerns are factoring in.",
+  "fetchedAt": "2027-01-02T06:16:30.350832+00:00",
+  "text": "ConocoPhillips gained 0.74% today to close at $139.42, capping a strong two-week rally of nearly 13%. The jump reflects investor appetite for oil exploration and production companies amid rising geopolitical tension: the UK is withdrawing embassy staff from Iran, Trump is considering military strikes against Iran, and Houthis continue laying mines in the Red Sea near a critical oil shipping route. These tensions have pushed crude prices higher\u2014US oil sits at $80.90 per barrel\u2014and the market is pricing in potential supply disruptions that would benefit oil producers.\n\nThe two-week surge also reflects a broader year-end rally in crude itself, which posted its biggest annual gain in five years largely on Iran concerns. ConocoPhillips, as a major upstream producer, gains when oil prices rise and geopolitical risk premiums build into the commodity price.",
   "status": "ok",
   "usage": {
-    "month": "2026-12",
-    "callsThisMonth": 9,
-    "inputTokens": 7581,
-    "outputTokens": 2017,
-    "estimatedCostUsd": 0.017666,
-    "lastCallHour": "2026-12-22T17"
+    "month": "2027-01",
+    "callsThisMonth": 1,
+    "inputTokens": 877,
+    "outputTokens": 191,
+    "estimatedCostUsd": 0.001832,
+    "lastCallHour": "2027-01-02T06"
   }
 }

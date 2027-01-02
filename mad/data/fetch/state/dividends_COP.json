@@ -1,19 +1,27 @@
 {
   "payload": {
     "ticker": "COP",
-    "fetchedAt": "2026-12-22T04:49:55.711761+00:00",
+    "fetchedAt": "2027-01-02T06:16:18.894548+00:00",
     "source": "SEC XBRL company facts (data.sec.gov)",
     "currency": "USD",
     "current": {
-      "quarter": "2026 Q4",
-      "year": 2026,
-      "q": 4,
+      "quarter": "2027 Q1",
+      "year": 2027,
+      "q": 1,
       "perShare": 0.84,
       "exDate": null,
-      "payDate": "2026-12-01",
-      "status": "paid"
+      "payDate": "2027-03-01",
+      "status": "upcoming"
     },
     "history": [
+      {
+        "quarter": "2027 Q1",
+        "year": 2027,
+        "q": 1,
+        "perShare": 0.84,
+        "exDate": null,
+        "payDate": "2027-03-01"
+      },
       {
         "quarter": "2026 Q4",
         "year": 2026,
@@ -165,14 +173,6 @@
         "perShare": 0.46,
         "exDate": null,
         "payDate": "2022-06-01"
-      },
-      {
-        "quarter": "2022 Q1",
-        "year": 2022,
-        "q": 1,
-        "perShare": 0.46,
-        "exDate": null,
-        "payDate": "2022-03-01"
       }
     ]
   }
