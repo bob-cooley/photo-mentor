@@ -489,17 +489,45 @@ z=Math.max(0.75,Math.min(1,z));if(z<1)d.style.zoom=z})();
     }
   }
 
-  /* Thank-you page (2027-01-02): keep "contact" highlighted in the nav, as on the contact page.
-     IO200 marks only the current menu item active, and /thank-you is a hidden link. */
+  /* Thank-you page (2027-01-02): keep "contact" highlighted in the nav, as on the contact page
+     (IO200 marks only the current menu item active, and /thank-you is a hidden link), and give
+     main the homepage's height so the footer sits in the same place on both pages.
+     On the homepage, footer top minus header bottom = the 16:9 slideshow (main's width x 9/16)
+     plus a fixed gap. Gaps measured on the live homepage 2027-01-02 at 1024x768 and 1440x900
+     (61.2 to 61.5px, desktop) and 375x812 (52px, phone). Re-measure if the homepage spacing changes. */
   var THANK_YOU_URL = "/thank-you";
+  var HOME_GAP_DESKTOP = 61.3;
+  var HOME_GAP_PHONE = 52;
 
   function initThankYouNav() {
     if (window.location.pathname.replace(/\/+$/, "") !== THANK_YOU_URL) return;
     var li = document.querySelector("header nav > ul.primary > li.linktemplate-contact");
     if (li) li.classList.add("active");
-    // layout hook: injections.css sets the contact page's column and spacing on main.thank-you-page
     var main = document.querySelector("main.template-page");
-    if (main) main.classList.add("thank-you-page");
+    var header = document.querySelector("header");
+    var footer = document.querySelector("footer");
+    if (!main || !header || !footer) return;
+    main.classList.add("thank-you-page");
+
+    function size() {
+      main.style.minHeight = "";
+      // getBoundingClientRect is in zoomed px; divide by the fit zoom to get CSS px
+      var zoom = parseFloat(document.documentElement.style.zoom) || 1;
+      var gap = window.innerWidth >= FIT_MIN_WIDTH ? HOME_GAP_DESKTOP : HOME_GAP_PHONE;
+      var target = gap + main.getBoundingClientRect().width / zoom * FIT_RATIO;
+      var now = (footer.getBoundingClientRect().top - header.getBoundingClientRect().bottom) / zoom;
+      var mainHeight = main.getBoundingClientRect().height / zoom;
+      if (target > now) main.style.minHeight = (mainHeight + target - now) + "px";
+    }
+    var timer = null;
+    function schedule() {
+      window.clearTimeout(timer);
+      timer = window.setTimeout(size, 80); // after fitPage's 60ms resize pass
+    }
+    size();
+    window.addEventListener("resize", schedule);
+    window.addEventListener("load", schedule);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(schedule);
   }
 
   /* ===================================================================
