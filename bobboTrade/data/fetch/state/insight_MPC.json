@@ -1,14 +1,14 @@
 {
   "ticker": "MPC",
-  "fetchedAt": "2027-01-01T23:15:37.082317+00:00",
-  "text": "Marathon Petroleum gained 0.79% today to close at $379.12, continuing a sharp rally that's lifted the stock 11.35% over just two weeks. The immediate driver is escalating geopolitical tension with Iran\u2014the U.K. withdrew embassy staff on January 1st, and reports indicate Trump is weighing significant military strikes, which sent oil prices higher and boosted refiner valuations heading into year-end. Oil futures posted their biggest annual gain in five years largely on these Iran concerns, and refiners benefit when crude prices rise relative to refined product prices.\n\nThe broader tailwind for Marathon is tighter refining conditions: U.S. refineries are running at 97.3% capacity, and crude oil in storage sits at 684 million barrels\u2014relatively lean for this time of year. When refineries are running hard and crude supply is tight, margins tend to widen, which translates directly to refiner profits. The lingering uncertainty over Iran sanctions and potential military action into 2027 has created an environment where energy investors are rotating back into oil-linked equities.",
+  "fetchedAt": "2027-01-02T04:45:28.309802+00:00",
+  "text": "Marathon Petroleum rose 0.79% today to close at $379.12, continuing a strong rally that has gained 11.35% over the past two weeks. The move reflects broader oil market strength: Brent crude is up sharply on year-end reporting that Trump is weighing military strikes on Iran, which would disrupt global oil supply and support refining margins. U.S. refineries are running at 97.3% capacity with tight crude supplies, a favorable environment for a major refiner's profitability.\n\nThe two-week surge also tracks the year-end oil recovery\u2014crude futures posted their biggest annual gain in five years partly on Iran tensions\u2014and refineries continue operating near peak utilization despite modest storage levels across crude, gasoline, and diesel. Geopolitical risk to Middle Eastern oil supply tends to support refining spreads, since even temporary supply concerns can widen the profit margin between what refiners pay for crude and receive for finished fuel.",
   "status": "ok",
   "usage": {
     "month": "2027-01",
-    "callsThisMonth": 4,
-    "inputTokens": 3677,
-    "outputTokens": 888,
-    "estimatedCostUsd": 0.008117,
-    "lastCallHour": "2027-01-01T23"
+    "callsThisMonth": 5,
+    "inputTokens": 4592,
+    "outputTokens": 1098,
+    "estimatedCostUsd": 0.010082,
+    "lastCallHour": "2027-01-02T04"
   }
 }
