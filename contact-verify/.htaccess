@@ -1,0 +1,5 @@
+# Only send.php is meant to be reached. turnstile-config.php holds the Turnstile secret
+# (it prints nothing when run, but refuse it anyway).
+<Files "turnstile-config.php">
+  Require all denied
+</Files>

@@ -60,6 +60,7 @@ jobs:
             CLAUDE.md
             election/**
             injections/**
+            contact-verify/**
             bobboTrade/**
             mad/**
             ops/**
@@ -84,6 +85,41 @@ jobs:
           protocol: ftps
           server-dir: public_html/bobcooleyphoto/
           local-dir: ./injections/
+          exclude: |
+            **/.git*
+            **/.git*/**
+
+  # Contact form Turnstile gate (2027-01-02): contact-verify/send.php checks the
+  # Turnstile answer, then runs IO200's listener/ContactRequest.php. Same widget and
+  # secret as bobboTrade's gate.php. A missing secret fails the job, because deploying
+  # without the config file would make every contact form send fail.
+  deploy-contact-verify:
+    needs: ftps-guard
+    if: github.event_name != 'schedule' && !inputs.data_only
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Write Turnstile config from secret
+        env:
+          TURNSTILE_SECRET_KEY: ${{ secrets.TURNSTILE_SECRET_KEY }}
+        run: |
+          if [ -z "$TURNSTILE_SECRET_KEY" ]; then
+            echo "::error::TURNSTILE_SECRET_KEY is not set"
+            exit 1
+          fi
+          php -r 'file_put_contents("contact-verify/turnstile-config.php", "<?php\nreturn " . var_export(["secret" => trim(getenv("TURNSTILE_SECRET_KEY"))], true) . ";\n");'
+
+      - name: Deploy contact-verify to bobcooleyphoto.com/contact-verify/
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_HOST }}
+          username: ${{ secrets.FTP_USER }}
+          password: ${{ secrets.FTP_PASS }}
+          protocol: ftps
+          server-dir: public_html/bobcooleyphoto/contact-verify/
+          local-dir: ./contact-verify/
           exclude: |
             **/.git*
             **/.git*/**

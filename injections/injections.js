@@ -401,6 +401,80 @@ z=Math.max(0.75,Math.min(1,z));if(z<1)d.style.zoom=z})();
   }
 
   /* ===================================================================
+     Contact form human check (2027-01-02): Cloudflare Turnstile replaces
+     IO200's "Check box to confirm you are human" checkbox. Any form that
+     posts to IO200's /listener/ContactRequest.php is sent to
+     /contact-verify/send.php instead (photo-mentor repo), which checks the
+     Turnstile answer with Cloudflare and then runs ContactRequest.php.
+     listener/.htaccess refuses direct POSTs to ContactRequest.php, so the
+     check can't be skipped.
+     Runs before DOMContentLoaded (this file is deferred), so the action is
+     changed before the theme's mountForm() reads it for its token request.
+     The widget follows the light/dark toggle: it is redrawn in the other
+     theme when html.theme-light changes, and reset after a failed send
+     (each Turnstile answer works only once). Same widget as bobboTrade.
+     =================================================================== */
+  var TURNSTILE_SITE_KEY = "0x4AAAAAAGHrs-OO26xxrIF2";
+  var CONTACT_GATE_URL = "/contact-verify/send.php";
+
+  function initContactTurnstile() {
+    var forms = document.querySelectorAll('form[action*="/listener/ContactRequest.php"]');
+    if (!forms.length) return;
+    var boxes = [];
+
+    Array.prototype.forEach.call(forms, function (form) {
+      form.setAttribute("action", CONTACT_GATE_URL);
+      var box = document.createElement("div");
+      box.className = "contact-turnstile";
+      var check = form.querySelector('input[name="privacypolicy"]');
+      var holder = check ? check.closest("p") : null;
+      if (holder) {
+        holder.parentNode.replaceChild(box, holder);
+      } else {
+        var submit = form.querySelector("button[type=submit]");
+        var anchor = submit ? (submit.closest("p") || submit) : null;
+        if (anchor) anchor.parentNode.insertBefore(box, anchor);
+        else form.appendChild(box);
+      }
+      boxes.push({ form: form, box: box, id: null });
+    });
+
+    function render(item) {
+      if (!window.turnstile) return;
+      if (item.id !== null) window.turnstile.remove(item.id);
+      item.id = window.turnstile.render(item.box, {
+        sitekey: TURNSTILE_SITE_KEY,
+        theme: isLight() ? "light" : "dark"
+      });
+    }
+
+    window.bcpTurnstileReady = function () {
+      boxes.forEach(render);
+    };
+    var script = document.createElement("script");
+    script.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=bcpTurnstileReady";
+    script.async = true;
+    document.head.appendChild(script);
+
+    // redraw in the other theme when the light/dark toggle changes html.theme-light
+    var light = isLight();
+    new MutationObserver(function () {
+      if (isLight() === light) return;
+      light = isLight();
+      boxes.forEach(render);
+    }).observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
+
+    // after a failed send the theme shows p.js-form-forminfo with span.error: get a fresh answer
+    boxes.forEach(function (item) {
+      new MutationObserver(function () {
+        if (item.id !== null && window.turnstile && item.form.querySelector(".js-form-forminfo .error")) {
+          window.turnstile.reset(item.id);
+        }
+      }).observe(item.form, { childList: true });
+    });
+  }
+
+  /* ===================================================================
      Galleries submenu (2026-12-04), desktop and iPad landscape (>= 1000px).
      The sublinks are IO200 menu items set as "sub link" under Galleries, so
      the phone hamburger lists them with no help from here. On desktop:
@@ -809,6 +883,7 @@ z=Math.max(0.75,Math.min(1,z));if(z<1)d.style.zoom=z})();
     initNavFade();
     initThemeToggle();
     initContactIntro();
+    initContactTurnstile();
   }
 
   if (document.readyState === "loading") {
