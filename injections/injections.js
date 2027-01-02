@@ -472,6 +472,34 @@ z=Math.max(0.75,Math.min(1,z));if(z<1)d.style.zoom=z})();
         }
       }).observe(item.form, { childList: true });
     });
+
+    // Contact page only (2027-01-02): once the server confirms the send, the theme puts
+    // div.infobox with span.success after the form. Go to the thank-you page instead, so the
+    // intro text above the form doesn't stay on screen. /thank-you is an IO200 page reached
+    // through a hidden menu link (Website Menu > Hidden Links), not shown in the nav.
+    var contactForm = document.querySelector("main.template-contact form#js-contactform-form");
+    if (contactForm && contactForm.parentNode) {
+      var watcher = new MutationObserver(function () {
+        if (document.querySelector("main.template-contact .infobox .success")) {
+          watcher.disconnect();
+          window.location.assign(THANK_YOU_URL);
+        }
+      });
+      watcher.observe(contactForm.parentNode, { childList: true, subtree: true });
+    }
+  }
+
+  /* Thank-you page (2027-01-02): keep "contact" highlighted in the nav, as on the contact page.
+     IO200 marks only the current menu item active, and /thank-you is a hidden link. */
+  var THANK_YOU_URL = "/thank-you";
+
+  function initThankYouNav() {
+    if (window.location.pathname.replace(/\/+$/, "") !== THANK_YOU_URL) return;
+    var li = document.querySelector("header nav > ul.primary > li.linktemplate-contact");
+    if (li) li.classList.add("active");
+    // layout hook: injections.css sets the contact page's column and spacing on main.thank-you-page
+    var main = document.querySelector("main.template-page");
+    if (main) main.classList.add("thank-you-page");
   }
 
   /* ===================================================================
@@ -884,6 +912,7 @@ z=Math.max(0.75,Math.min(1,z));if(z<1)d.style.zoom=z})();
     initThemeToggle();
     initContactIntro();
     initContactTurnstile();
+    initThankYouNav();
   }
 
   if (document.readyState === "loading") {

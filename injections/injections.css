@@ -529,6 +529,17 @@ form .contact-turnstile{
   min-height:65px;
   margin:1em 0 0;
 }
+/* Thank-you page (/thank-you, 2027-01-02): same 900px column and nav spacing as the contact
+   page intro. main.thank-you-page is added by injections.js (initThankYouNav). */
+main.thank-you-page > p{
+  max-width:900px;
+  margin-left:auto;
+  margin-right:auto;
+  text-align:left;
+}
+@media (min-width:1000px){
+  main.thank-you-page{margin-top:56px;}
+}
 /* Contact page: more room between the nav and the intro text (was the theme's 32px) - 2026-11-15 */
 @media (min-width:1000px){
   main.template-contact{margin-top:56px;}
